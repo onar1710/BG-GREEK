@@ -1,0 +1,72 @@
+---
+const articles = [
+  {
+    title: "Greek Vegan Moussaka",
+    description: "Plant-based version of the classic layered casserole with lentils and eggplant.",
+    imageBase: "/images/greek-vegan-moussaka",
+    url: "/greek-recipes/greek-vegan-moussaka"
+  },
+  {
+    title: "Greek Vegetarian Pastitsio",
+    description: "Meatless baked pasta with lentils and creamy béchamel sauce.",
+    imageBase: "/images/greek-vegetarian-pastitsio",
+    url: "/greek-recipes/greek-vegetarian-pastitsio"
+  },
+  {
+    title: "Greek Vegan Dolmades",
+    description: "Stuffed grape leaves with rice, herbs, and pine nuts.",
+    imageBase: "/images/greek-vegan-dolmades",
+    url: "/greek-recipes/greek-vegan-dolmades"
+  },
+  {
+    title: "Greek Vegetarian Stuffed Peppers",
+    description: "Gemista with herbed rice, tomatoes, and Mediterranean spices.",
+    imageBase: "/images/greek-vegetarian-stuffed-peppers",
+    url: "/greek-recipes/greek-vegetarian-stuffed-peppers"
+  }
+];
+
+interface Props {
+  maxCards?: number;
+}
+
+const { maxCards = 4 } = Astro.props;
+
+const displayArticles = articles.slice(0, maxCards);
+
+// Helper function to get image with fallback
+const getImage = (base: string) => {
+  return `${base}.png`;
+};
+---
+
+<section class="bg-gray-50 py-16 mt-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Explore Greek Vegetarian & Vegan Recipes</h2>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {displayArticles.map(article => (
+        <a href={article.url} class="group">
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+            <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 relative overflow-hidden">
+              <img 
+                src={getImage(article.imageBase)} 
+                alt={article.title}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3 text-gray-800 group-hover:text-blue-600 transition-colors">
+                {article.title}
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed">
+                {article.description}
+              </p>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,689 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-vegetable-dishes.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Briam — Traditional Greek Roasted Vegetables",
+    "description": "The definitive briam recipe: layered Greek vegetables roasted in extra virgin olive oil until caramelized. Includes three variations, a complete vegetable glossary, and nutrition-per-plate analysis.",
+    "image": "/images/greek-vegetable-dishes.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT25M",
+    "cookTime": "PT1H15M",
+    "totalTime": "PT1H40M",
+    "recipeYield": "6 servings",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "briam, greek roasted vegetables, greek vegetable dishes, healthy greek recipes, mediterranean roasted vegetables, greek vegan recipes",
+    "recipeIngredient": [
+      "3 medium zucchini, sliced ½ cm thick",
+      "2 medium eggplants, sliced ½ cm thick",
+      "4 large potatoes, peeled and sliced ½ cm thick",
+      "3 large ripe tomatoes, sliced",
+      "2 green bell peppers, sliced into rings",
+      "1 large red onion, thinly sliced",
+      "6 cloves garlic, thinly sliced",
+      "1 cup extra virgin olive oil",
+      "¼ cup fresh flat-leaf parsley, chopped",
+      "1 tablespoon dried oregano",
+      "1 teaspoon sweet paprika",
+      "Salt and freshly ground black pepper",
+      "1 teaspoon sugar (optional, to balance acidity)"
+    ],
+    "recipeInstruction": [
+      "Preheat oven to 375°F (190°C). Generously oil a large baking dish or roasting pan.",
+      "Slice all vegetables to approximately ½ cm thickness. Uniform thickness is critical for even cooking.",
+      "Layer potatoes on the bottom. Add eggplant, then zucchini, then peppers and onion. Tuck garlic slices between layers.",
+      "Arrange tomato slices across the top. Drizzle all olive oil evenly over the entire dish. Sprinkle oregano, paprika, parsley, salt, pepper, and optional sugar.",
+      "Cover tightly with parchment paper, then foil. Bake 45 minutes covered.",
+      "Remove coverings. Increase heat to 400°F (200°C). Roast uncovered 25-30 minutes until vegetables are golden at edges and all liquid has reduced.",
+      "Rest 10 minutes before serving. Briam is best at room temperature or slightly warm."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "290 calories",
+      "proteinContent": "5g protein",
+      "fiberContent": "8g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is briam?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Briam is a traditional Greek dish of mixed vegetables — typically potatoes, zucchini, eggplant, tomatoes, peppers, and onions — layered in a baking dish, drizzled generously with extra virgin olive oil, and roasted until tender and caramelized. It is essentially Greece's answer to ratatouille, though the preparation and flavor profile are distinctly different."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the most popular Greek vegetable dishes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most popular Greek vegetable dishes include briam (roasted mixed vegetables), gemista (stuffed tomatoes and peppers), fasolakia (braised green beans in tomato), horta (boiled wild greens with lemon), spanakorizo (spinach rice), and melitzanes papoutsakia (eggplant 'little shoes' with béchamel). Each represents a different cooking technique — roasting, stuffing, braising, boiling, and baking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is briam healthy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Briam is extremely healthy. It is naturally vegan, high in fiber from multiple vegetables, rich in antioxidants from tomatoes and olive oil, and provides a wide range of vitamins and minerals. A typical serving contains roughly 290 calories with 8g of fiber and only 5g of protein — making it an excellent side dish or a light main when paired with bread or legumes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I make briam ahead of time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Briam improves overnight as the vegetables absorb olive oil and seasonings. Assemble and refrigerate unbaked for up to 24 hours, or bake, cool, and refrigerate for up to 4 days. Reheat in a 350°F oven for 15 minutes — avoid microwaving, which makes the texture soggy. Briam also freezes well for up to 3 months."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Vegetable Dishes — The Complete Guide to Briam, Gemista, Fasolakia & More"
+  description="Explore the best Greek vegetable dishes: briam, gemista, fasolakia, horta, spanakorizo. Complete recipes with nutrition analysis, make-ahead tips, and a vegetable pairing glossary."
+  keywords={["greek vegetable dishes", "greek recipes vegetables", "healthy greek recipes", "briam recipe", "greek roasted vegetables", "mediterranean vegetable recipes", "vegan greek recipes", "fasolakia", "gemista"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+
+  <div class="bg-emerald-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Vegetable Dishes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-emerald-200 text-sm font-semibold tracking-widest uppercase mb-4">Complete Guide</p>
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight leading-tight">
+        Greek Vegetable Dishes
+      </h1>
+      <p class="text-lg md:text-xl text-emerald-100 max-w-2xl mx-auto leading-relaxed">
+        From the crispy edges of briam to the silky sweetness of fasolakia — the recipes that make vegetables the star of the Greek table.
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <p class="text-lg leading-relaxed">
+          In Greece, vegetables are not a side dish waiting for the protein to arrive. They are the main event — the reason people sit at the table, the centerpiece of a Sunday lunch, the dish that disappears first at a family gathering. The phrase <em>ladera</em> describes an entire category of Greek cooking where vegetables are braised or roasted in olive oil until they reach a state of silky, concentrated flavor that no meat-based dish can replicate.
+        </p>
+
+        <p>
+          This guide goes beyond the usual "briam is Greek ratatouille" shortcuts you will find on English-language food blogs. We cover the full landscape of Greek vegetable dishes — the cooking techniques behind them, a complete briam recipe with three variations, five other essential dishes you need to know, and a vegetable glossary that tells you exactly which produce works in which preparation. Whether you are cooking for health, for flavor, or for the simple pleasure of eating well, this is where your search ends.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="the-greek-vegetable-tradition">The Greek Vegetable Tradition: Why Vegetables Reign Supreme</h2>
+
+        <p>
+          Greek cuisine developed around what the land provided. Mountainous terrain, an arid climate, and centuries of Orthodox fasting traditions — which prohibited meat for nearly 200 days per year — forced cooks to extract maximum flavor from vegetables, legumes, and olive oil. The result is one of the world's most sophisticated vegetable-based culinary traditions.
+        </p>
+
+        <p>
+          Unlike French or Italian cooking, where vegetables often serve as supporting players, Greek vegetable dishes stand alone as complete meals. <em>Briam</em> feeds a family. <em>Gemista</em> is a main course. <em>Fasolakia</em> with crusty bread constitutes dinner. This is not health food by design — it is health food by tradition, and that distinction matters.
+        </p>
+
+        <div class="bg-emerald-50 border-l-4 border-emerald-400 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-sm font-semibold text-emerald-800 mb-1">The <em>ladera</em> principle</p>
+          <p class="text-sm text-emerald-700">
+            Ladera dishes are defined by generous olive oil — not a tablespoon for sautéing, but enough to confit the vegetables during cooking. The oil becomes part of the dish, not just a cooking medium. If your briam looks dry, you have not used enough oil. This is the single most common mistake in Greek vegetable cooking.
+          </p>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="the-six-pillars">The Six Pillars of Greek Vegetable Cooking</h2>
+
+        <p>
+          Every Greek vegetable dish falls into one of six technique categories. Understanding these gives you the framework to improvise with whatever vegetables are in season.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-emerald-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Technique</th>
+                <th class="px-4 py-3 text-left font-semibold">Key Dishes</th>
+                <th class="px-4 py-3 text-left font-semibold">Oil Ratio</th>
+                <th class="px-4 py-3 text-left font-semibold">Best Vegetables</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Roasting (<em>sto fourno</em>)</td>
+                <td class="px-4 py-3">Briam, patzaria sto fourno</td>
+                <td class="px-4 py-3">High — ¼ to ⅓ cup per dish</td>
+                <td class="px-4 py-3">Potatoes, eggplant, zucchini, peppers</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Braising (<em>kokkinisto</em>)</td>
+                <td class="px-4 py-3">Fasolakia, bamies, hortochontorizo</td>
+                <td class="px-4 py-3">Medium — 3-4 tablespoons</td>
+                <td class="px-4 py-3">Green beans, okra, leeks, chard</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Stuffing (<em>gemista</em>)</td>
+                <td class="px-4 py-3">Gemista, dolmadakia, papoutsakia</td>
+                <td class="px-4 py-3">Medium — poured over stuffed vegetables</td>
+                <td class="px-4 py-3">Tomatoes, peppers, zucchini, eggplant</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Boiling (<em>vrasti/achtsi</em>)</td>
+                <td class="px-4 py-3">Horta, molocha, spanakorizo</td>
+                <td class="px-4 py-3">Low cooking, high finishing oil</td>
+                <td class="px-4 py-3">Wild greens, dandelion, chicory, spinach</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Frying (<em>tiganito</em>)</td>
+                <td class="px-4 py-3">Tomatokeftedes, melitzanokeftedes</td>
+                <td class="px-4 py-3">High — shallow or deep fry</td>
+                <td class="px-4 py-3">Tomatoes, eggplant, zucchini</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Baking with béchamel (<em>me pastitsio</em>)</td>
+                <td class="px-4 py-3">Papoutsakia, moussaka, pastitsio</td>
+                <td class="px-4 py-3">Low oil, béchamel provides richness</td>
+                <td class="px-4 py-3">Eggplant, potatoes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="briam-complete">Briam — The Complete Recipe</h2>
+
+        <p>
+          Briam is the dish that best represents the soul of Greek vegetable cooking. Built from five or six humble vegetables, layered in a baking dish, anointed with olive oil, and roasted until the edges crisp while the centers turn silky — it transforms simple produce into something extraordinary. There are as many versions of briam as there are Greek grandmothers, but the principle remains constant: quality vegetables, generous oil, patience.
+        </p>
+
+        <h3>Ingredients (6 servings)</h3>
+
+        <ul>
+          <li><strong>3 medium zucchini</strong> — sliced ½ cm thick on a slight diagonal</li>
+          <li><strong>2 medium eggplants</strong> — sliced ½ cm thick, salted and drained 20 minutes (optional — see note below)</li>
+          <li><strong>4 large potatoes</strong> — peeled, sliced ½ cm thick</li>
+          <li><strong>3 large ripe tomatoes</strong> — sliced ½ cm thick (or 1 can whole peeled, drained)</li>
+          <li><strong>2 green bell peppers</strong> — sliced into rings</li>
+          <li><strong>1 large red onion</strong> — thinly sliced</li>
+          <li><strong>6 cloves garlic</strong> — thinly sliced</li>
+          <li><strong>1 cup (240 ml) extra virgin olive oil</strong> — yes, a full cup; this is not a typo</li>
+          <li><strong>¼ cup flat-leaf parsley</strong> — chopped</li>
+          <li><strong>1 tablespoon dried oregano</strong></li>
+          <li><strong>1 teaspoon sweet paprika</strong></li>
+          <li><strong>Salt and freshly ground black pepper</strong></li>
+          <li><strong>1 teaspoon sugar</strong> (optional — balances acidity from tomatoes)</li>
+        </ul>
+
+        <h3>Method</h3>
+
+        <p>
+          <strong>1. Preheat and prep.</strong> Set oven to 375°F (190°C). Pour 2 tablespoons of olive oil into a large baking dish (approximately 9×13 inches or similar) and tilt to coat the bottom. Slice all vegetables to uniform ½ cm thickness. Uniformity matters more than precision — if slices vary wildly, some pieces will be mushy while others remain raw.
+        </p>
+
+        <p>
+          <strong>2. Layer strategically.</strong> Place potato slices on the bottom — they take the longest to cook and benefit from direct contact with the oiled pan. Layer eggplant over potatoes, then zucchini, then scatter peppers and onion rings. Tuck garlic slices between layers so they roast without burning on the surface.
+        </p>
+
+        <p>
+          <strong>3. Top and anoint.</strong> Arrange tomato slices across the top in an overlapping pattern. Pour remaining olive oil evenly across the entire surface — do not drizzle in one spot. Sprinkle oregano, paprika, parsley, salt, pepper, and optional sugar across the top.
+        </p>
+
+        <p>
+          <strong>4. Steam first, roast second.</strong> Cover the dish tightly with parchment paper directly on the surface (to prevent sticking), then seal with aluminum foil. Bake covered for 45 minutes. This initial steam softens the potatoes and melds the flavors.
+        </p>
+
+        <p>
+          <strong>5. Caramelize.</strong> Remove both coverings. Increase oven to 400°F (200°C). Return the dish uncovered and roast 25-30 minutes until the edges are golden-brown and slightly charred, and the olive oil is sizzling around the vegetables.
+        </p>
+
+        <p>
+          <strong>6. Rest.</strong> Let briam rest at least 10 minutes before serving. Ideally, serve at room temperature — the flavors continue developing as the dish cools. Briam is one of the rare dishes that tastes better the next day.
+        </p>
+
+        <div class="bg-amber-50 border-l-4 border-amber-400 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-sm font-semibold text-amber-800 mb-1">On salting eggplant</p>
+          <p class="text-sm text-amber-700">
+            Traditional recipes salt eggplant slices and let them drain for 30 minutes to remove bitterness. Modern eggplant varieties are bred to be less bitter, so this step is now optional. However, salting does reduce oil absorption and improve texture — the eggplant holds its shape better during roasting. If your eggplant is large with visible seeds, salt it. If it is small and firm, skip it.
+          </p>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="briam-variations">Three Briam Variations</h2>
+
+        <p>
+          Once you master the basic method, briam becomes a canvas. These three variations are all traditional, each reflecting a different regional or seasonal approach.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-emerald-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Variation</th>
+                <th class="px-4 py-3 text-left font-semibold">Key Changes</th>
+                <th class="px-4 py-3 text-left font-semibold">Best Season</th>
+                <th class="px-4 py-3 text-left font-semibold">Protein per Serving</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Classic village briam</td>
+                <td class="px-4 py-3">All five vegetables, no cheese. Maximum olive oil. Baked in clay pot.</td>
+                <td class="px-4 py-3">Summer — August/September when all vegetables peak simultaneously</td>
+                <td class="px-4 py-3">5g</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Cheese-topped briam (<em>me tyri</em>)</td>
+                <td class="px-4 py-3">Add 150g crumbled feta or grated graviera in the last 15 minutes of baking.</td>
+                <td class="px-4 py-3">Year-round — the cheese makes it heartier for cooler months</td>
+                <td class="px-4 py-3">11g</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Potato-focused briam (<em>patatato</em>)</td>
+                <td class="px-4 py-3">Double the potatoes, omit eggplant. Simpler, starchier, very common in Crete.</td>
+                <td class="px-4 py-3">Winter — when potatoes are fresh and eggplant is out of season</td>
+                <td class="px-4 py-3">4g</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="other-classics">Five Other Classic Greek Vegetable Dishes</h2>
+
+        <p>
+          Briam may be the most famous, but Greek cuisine's vegetable repertoire extends far beyond roasted pans. These five dishes represent the other essential techniques every cook should know.
+        </p>
+
+        <h3>1. Gemista — Stuffed Tomatoes and Peppers</h3>
+        <p>
+          Tomatoes and bell peppers hollowed out and filled with a mixture of rice, fresh herbs (mint and dill are essential), pine nuts, and sometimes currants. Baked in a pool of olive oil with potatoes tucked around the base. The stuffed shells become vessels of concentrated flavor while the surrounding potatoes absorb the tomato-herb oil. Our <a href="/greek-recipes/greek-vegetarian-stuffed-peppers">complete gemista guide</a> covers three filling variations.
+        </p>
+
+        <h3>2. Fasolakia — Braised Green Beans in Tomato</h3>
+        <p>
+          Fresh green beans simmered slowly in a tomato sauce enriched with olive oil, onion, and garlic until they turn silky and the sauce reduces to a glossy coating. The Greek approach differs from Italian green bean preparations: lower heat, longer cooking, more oil. The beans should be tender enough to cut with a fork but not mushy. Served at room temperature with bread and feta.
+        </p>
+
+        <h3>3. Horta — Boiled Wild Greens with Lemon</h3>
+        <p>
+          The simplest and perhaps most ancient Greek vegetable dish. Wild greens — dandelion, chicory, amaranth, or a seasonal mix — boiled until tender, drained, dressed with olive oil and fresh lemon juice. In Greece, <em>horta</em> is the default vegetable side, ordered at nearly every taverna. The combination of bitter greens, bright lemon, and fruity olive oil is elemental Greek cooking at its most refined. See our <a href="/greek-recipes/healthy-greek-recipes">healthy Greek recipes</a> for more on the nutritional benefits of this preparation.
+        </p>
+
+        <h3>4. Spanakorizo — Spinach Rice</h3>
+        <p>
+          Fresh spinach cooked with dill, scallions, and short-grain rice in olive oil with lemon juice. The rice absorbs the spinach liquid and turns a vivid green. It can be served soupy or dry, depending on regional preference. High in iron, folate, and fiber — this dish is a nutritional powerhouse that tastes like comfort food.
+        </p>
+
+        <h3>5. Melitzanes Papoutsakia — Eggplant "Little Shoes"</h3>
+        <p>
+          Eggplant halves topped with a simple tomato-meat sauce and crowned with béchamel, then baked until golden. The name "papoutsakia" (little shoes) comes from the shape of the eggplant base. This dish bridges the vegetable and béchamel traditions — the same béchamel technique used in <a href="/greek-recipes/greek-vegetarian-pastitsio">pastitsio</a> and moussaka, applied to a single-serving format. Vegetarian versions skip the meat and add extra eggplant to the sauce.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="vegetable-glossary">Vegetable Pairing Glossary</h2>
+
+        <p>
+          Not every vegetable works in every Greek preparation. This glossary matches produce to technique so you can build your own combinations with confidence.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-emerald-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Vegetable</th>
+                <th class="px-4 py-3 text-left font-semibold">Best Technique</th>
+                <th class="px-4 py-3 text-left font-semibold">Pairs With</th>
+                <th class="px-4 py-3 text-left font-semibold">Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Zucchini</td>
+                <td class="px-4 py-3">Roasting, stuffing, frying</td>
+                <td class="px-4 py-3">Tomatoes, onion, mint, feta</td>
+                <td class="px-4 py-3">Choose small, firm ones — large zucchini are watery and seedy</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Eggplant</td>
+                <td class="px-4 py-3">Roasting, frying, baking with béchamel</td>
+                <td class="px-4 py-3">Tomatoes, garlic, olive oil, basil</td>
+                <td class="px-4 py-3">Absorbs enormous amounts of oil — this is a feature, not a bug</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Green beans</td>
+                <td class="px-4 py-3">Braising</td>
+                <td class="px-4 py-3">Tomatoes, onion, olive oil, lemon</td>
+                <td class="px-4 py-3">Must be fresh, not frozen — texture difference is significant</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Potatoes</td>
+                <td class="px-4 py-3">Roasting, braising, baking as beds</td>
+                <td class="px-4 py-3">Lemon, oregano, garlic, olive oil</td>
+                <td class="px-4 py-3">The workhorse — absorbs flavors from every dish they accompany</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Tomatoes</td>
+                <td class="px-4 py-3">Raw (salads), roasting (top layer), braising (sauce base)</td>
+                <td class="px-4 py-3">Olive oil, oregano, feta, cucumber</td>
+                <td class="px-4 py-3">Use only ripe, in-season tomatoes raw — out-of-season are mealy</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Wild greens</td>
+                <td class="px-4 py-3">Boiling</td>
+                <td class="px-4 py-3">Lemon, olive oil, garlic</td>
+                <td class="px-4 py-3">Bitter is better — do not overboil trying to remove bitterness</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Okra</td>
+                <td class="px-4 py-3">Braising, stewing</td>
+                <td class="px-4 py-3">Tomatoes, onion, lemon, dill</td>
+                <td class="px-4 py-3">Do not stir during cooking — stirring releases mucilage (slime)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="nutrition">Nutrition-per-Plate Analysis</h2>
+
+        <p>
+          One reason Greek vegetable dishes deserve attention beyond flavor is their nutritional density. Here is a per-serving breakdown of the six main dishes covered in this guide.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-emerald-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Dish</th>
+                <th class="px-4 py-3 text-right font-semibold">Calories</th>
+                <th class="px-4 py-3 text-right font-semibold">Fiber</th>
+                <th class="px-4 py-3 text-right font-semibold">Key Nutrients</th>
+                <th class="px-4 py-3 text-center font-semibold">Vegan?</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Briam (classic)</td>
+                <td class="px-4 py-3 text-right">290</td>
+                <td class="px-4 py-3 text-right">8g</td>
+                <td class="px-4 py-3">Vitamin C, potassium, lycopene</td>
+                <td class="px-4 py-3 text-center">✅</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Briam (with feta)</td>
+                <td class="px-4 py-3 text-right">340</td>
+                <td class="px-4 py-3 text-right">7g</td>
+                <td class="px-4 py-3">Calcium, protein, vitamin C</td>
+                <td class="px-4 py-3 text-center">❌</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Gemista (rice filling)</td>
+                <td class="px-4 py-3 text-right">310</td>
+                <td class="px-4 py-3 text-right">5g</td>
+                <td class="px-4 py-3">Vitamin A, folate, iron</td>
+                <td class="px-4 py-3 text-center">✅</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Fasolakia</td>
+                <td class="px-4 py-3 text-right">220</td>
+                <td class="px-4 py-3 text-right">6g</td>
+                <td class="px-4 py-3">Vitamin K, vitamin C, fiber</td>
+                <td class="px-4 py-3 text-center">✅</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Horta</td>
+                <td class="px-4 py-3 text-right">140</td>
+                <td class="px-4 py-3 text-right">4g</td>
+                <td class="px-4 py-3">Iron, vitamin A, vitamin K, calcium</td>
+                <td class="px-4 py-3 text-center">✅</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Spanakorizo</td>
+                <td class="px-4 py-3 text-right">250</td>
+                <td class="px-4 py-3 text-right">5g</td>
+                <td class="px-4 py-3">Iron, folate, magnesium</td>
+                <td class="px-4 py-3 text-center">✅</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          The pattern is clear: Greek vegetable dishes deliver substantial nutrition at moderate calorie levels. Four of the six are naturally vegan. All are high in fiber. The primary calorie source is olive oil — monounsaturated fat associated with cardiovascular protection — rather than saturated fat or refined carbohydrates.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="troubleshooting">Troubleshooting</h2>
+
+        <div class="space-y-4 my-8">
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Briam is dry and the vegetables are not caramelized
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> Not enough olive oil. The #1 mistake. A standard 9×13 briam needs a minimum of ¾ cup oil — ideally a full cup. The oil should be visible sizzling around the edges during the final uncovered roasting phase. If your dish looks dry when it comes out, it went in dry.
+              <br /><br />
+              <strong>Fix:</strong> Add more oil before the uncovered roasting stage. You can also drizzle additional oil over the top when you remove the foil.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Potatoes are raw while the top is burnt
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> Slices are too thick or uneven. Potatoes must be ½ cm maximum. If your knife skills produce inconsistent slices, use a mandoline.
+              <br /><br />
+              <strong>Fix:</strong> Par-boil potato slices for 5 minutes before layering. This gives them a head start and ensures they finish at the same time as the softer vegetables above.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Fasolakia turned to mush
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> Overcooking or using frozen beans. Fresh green beans hold their shape during braising. Frozen beans have already ruptured at the cellular level and collapse when simmered.
+              <br /><br />
+              <strong>Fix:</strong> Use fresh beans only. Cook covered for 20 minutes, then uncovered for 15 — check tenderness with a fork. Beans should yield to pressure but not fall apart. Remove from heat immediately once done.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Horta is too bitter to eat
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> You are expecting bland, and horta is not bland. Wild greens like dandelion and chicory carry natural bitterness. This is desirable — the lemon and olive oil balance it. However, if the bitterness is overwhelming, you may have used mature, tough greens.
+              <br /><br />
+              <strong>Fix:</strong> Boil greens in plenty of salted water for 10 minutes, drain, then squeeze out excess water. Start with younger, smaller leaves which are less bitter. The lemon juice added at serving should counterbalance remaining bitterness.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Gemista filling is undercooked
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> The rice was not pre-hydrated or the baking time was insufficient. Raw rice needs liquid and time to absorb and expand inside the vegetable shell.
+              <br /><br />
+              <strong>Fix:</strong> Pre-soak rice in hot water for 10 minutes before filling. Ensure the baking dish has 1 cup of water or broth in the bottom to create steam. Cover tightly with foil for the first 40 minutes of baking. Total baking time should be 60-70 minutes.
+            </div>
+          </details>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="make-ahead">Make-Ahead & Freezing Guide</h2>
+
+        <p>
+          Greek vegetable dishes are ideal for meal prep. Most improve with time as the flavors meld and the olive oil penetrates the vegetables.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-emerald-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Dish</th>
+                <th class="px-4 py-3 text-left font-semibold">Fridge Life</th>
+                <th class="px-4 py-3 text-left font-semibold">Freezer Friendly?</th>
+                <th class="px-4 py-3 text-left font-semibold">Best Reheat Method</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Briam</td>
+                <td class="px-4 py-3">4-5 days</td>
+                <td class="px-4 py-3">Yes — up to 3 months</td>
+                <td class="px-4 py-3">Oven 350°F for 15 min — never microwave</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Gemista</td>
+                <td class="px-4 py-3">4 days</td>
+                <td class="px-4 py-3">Yes — up to 3 months</td>
+                <td class="px-4 py-3">Oven 325°F for 20 min with splash of water</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Fasolakia</td>
+                <td class="px-4 py-3">5 days</td>
+                <td class="px-4 py-3">Yes — up to 2 months</td>
+                <td class="px-4 py-3">Stovetop over low heat, stirring gently</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Horta</td>
+                <td class="px-4 py-3">3 days</td>
+                <td class="px-4 py-3">No — texture degrades significantly</td>
+                <td class="px-4 py-3">Serve cold or at room temp with fresh lemon</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Spanakorizo</td>
+                <td class="px-4 py-3">4 days</td>
+                <td class="px-4 py-3">Yes — up to 2 months</td>
+                <td class="px-4 py-3">Microwave with splash of water (this one tolerates it)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-xl p-6 my-8 not-prose">
+          <p class="text-sm font-semibold text-stone-800 mb-1">🍽️ Serving temperature matters</p>
+          <p class="text-sm text-stone-700 leading-relaxed">
+            Unlike most Western cuisines where hot food is the default, many Greek vegetable dishes are traditionally served at room temperature or only slightly warm. Briam, fasolakia, gemista, and horta all fall into this category. This is not laziness — it is intentional. Room temperature allows the olive oil to coat the palate more effectively and lets flavors express more fully. Do not assume your dish failed because you served it warm instead of hot.
+          </p>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8">
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              What is briam?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Briam is a traditional Greek dish of mixed vegetables — typically potatoes, zucchini, eggplant, tomatoes, peppers, and onions — layered in a baking dish, drizzled generously with extra virgin olive oil, and roasted until tender and caramelized. It is essentially Greece's answer to ratatouille, though the preparation and flavor profile are distinctly different.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              What are the most popular Greek vegetable dishes?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              The most popular Greek vegetable dishes include briam (roasted mixed vegetables), gemista (stuffed tomatoes and peppers), fasolakia (braised green beans in tomato), horta (boiled wild greens with lemon), spanakorizo (spinach rice), and melitzanes papoutsakia (eggplant "little shoes" with béchamel). Each represents a different cooking technique — roasting, stuffing, braising, boiling, and baking.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Is briam healthy?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Briam is extremely healthy. It is naturally vegan, high in fiber from multiple vegetables, rich in antioxidants from tomatoes and olive oil, and provides a wide range of vitamins and minerals. A typical serving contains roughly 290 calories with 8g of fiber — making it an excellent side dish or a light main when paired with bread or legumes. For more context, see our <a href="/greek-recipes/healthy-greek-recipes">healthy Greek recipes</a> guide.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Can I make briam ahead of time?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Yes. Briam improves overnight as the vegetables absorb olive oil and seasonings. Assemble and refrigerate unbaked for up to 24 hours, or bake, cool, and refrigerate for up to 4 days. Reheat in a 350°F oven for 15 minutes — avoid microwaving, which makes the texture soggy. Briam also freezes well for up to 3 months.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              What does ladera mean in Greek cooking?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Ladera (λαδερά) refers to dishes cooked with generous amounts of olive oil — typically vegetable-based preparations where the oil serves as both cooking medium and flavor component. The word comes from "ladi" (λάδι), meaning oil. Examples include briam, fasolakia, and bamies. Ladera dishes are distinct from fried foods — the oil is incorporated during slow cooking, not used for deep or shallow frying.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Can I use dried herbs instead of fresh in Greek vegetable dishes?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Dried oregano is actually preferred in most Greek cooking — its flavor concentrates and becomes more complex when dried. However, fresh parsley, dill, and mint should always be used fresh, as dried versions of these herbs lose the brightness that defines the dishes. The rule of thumb: oregano dry, everything else fresh.
+            </div>
+          </details>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2>Conclusion</h2>
+
+        <p>
+          Greek vegetable dishes are not a dietary compromise — they are a culinary choice made by a culture that has spent centuries perfecting how to cook with the sun's bounty and the earth's oil. From the golden edges of a well-roasted briam to the bright acidity of a fasolakia served at room temperature, these dishes deliver satisfaction that transcends their humble ingredients.
+        </p>
+
+        <p>
+          The key insight from this guide is not any single recipe but the underlying system: six cooking techniques matched to specific vegetables, united by olive oil and seasoning. Once you understand this framework, you can improvise endlessly — swap eggplant for pumpkin in briam, replace green beans with okra in a braise, stuff peppers instead of tomatoes. The tradition is flexible; the principles are not.
+        </p>
+
+        <p>
+          Start with the briam recipe. It is the most forgiving, the most scalable, and the dish that best captures what Greek vegetable cooking is about: taking simple produce, treating it with respect, and letting the oven do the rest.
+        </p>
+
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-8 my-12 not-prose">
+          <h3 class="text-lg font-bold text-emerald-800 mb-3">Related Articles</h3>
+          <ul class="space-y-2 text-sm text-emerald-700">
+            <li>→ <a href="/greek-recipes/greek-vegetarian-stuffed-peppers" class="underline hover:text-emerald-900">Greek Vegetarian Stuffed Peppers — Complete Gemista Guide</a></li>
+            <li>→ <a href="/greek-recipes/greek-vegetarian-pastitsio" class="underline hover:text-emerald-900">Greek Vegetarian Pastitsio — Three Filling Approaches</a></li>
+            <li>→ <a href="/greek-recipes/greek-vegan-dolmades" class="underline hover:text-emerald-900">Greek Vegan Dolmades — Stuffed Grape Leaves Without Dairy</a></li>
+            <li>→ <a href="/greek-recipes/healthy-greek-recipes" class="underline hover:text-emerald-900">Healthy Greek Recipes — Nutritious Mediterranean Dishes</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</Layout>

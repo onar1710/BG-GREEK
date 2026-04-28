@@ -1,0 +1,65 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const canonicalURL = new URL('/category/fitness', Astro.site).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Fitness Articles - BG GREEK',
+  description: 'Explore our latest fitness routines, workout plans, and exercise guides on BG GREEK.',
+  url: canonicalURL,
+};
+---
+
+<Layout 
+  title="Fitness Articles - BG GREEK"
+  description="Get fit with our workout routines, exercise plans, and fitness tips for a healthier lifestyle."
+  canonicalURL={canonicalURL}
+  openGraphType="website"
+  jsonLd={jsonLd}
+>
+  <!-- Hero Section -->
+  <section class="relative min-h-[50vh] py-16 md:py-0 flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="/images/mediterranean-weight-loss.png" 
+        alt="Fitness"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-blue-900/90 to-blue-900/20"></div>
+    </div>
+    
+    <div class="container mx-auto px-4 relative z-10 text-white">
+      <nav class="text-sm mb-4 text-blue-200">
+        <a href="/" class="hover:text-white transition-colors">Home</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-medium">Fitness</span>
+      </nav>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 md:mb-6 max-w-4xl leading-tight">
+        Fitness
+      </h1>
+      <p class="text-xl text-blue-100 mb-6 md:mb-8 max-w-2xl">
+        Get fit with our workout routines, exercise plans, and fitness tips for a healthier lifestyle.
+      </p>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <div class="container mx-auto px-4 py-16">
+    <div class="space-y-12">
+      <div class="flex items-center space-x-4 mb-8">
+        <h2 class="text-3xl font-bold text-slate-900">Latest in Fitness</h2>
+        <div class="flex-grow h-px bg-slate-200"></div>
+      </div>
+      
+      <div class="text-center py-20 bg-white rounded-3xl border-2 border-dashed border-slate-200">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-slate-300 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+        </svg>
+        <p class="text-xl text-slate-500 font-medium">No articles found in this category yet.</p>
+        <a href="/" class="mt-6 inline-block text-blue-600 font-bold hover:underline">Return to Home</a>
+      </div>
+    </div>
+  </div>
+</Layout>

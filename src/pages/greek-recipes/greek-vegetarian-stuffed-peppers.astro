@@ -1,0 +1,444 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-vegetarian-stuffed-peppers.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Greek Vegetarian Stuffed Peppers (Gemista)",
+    "description": "Authentic Greek gemista — bell peppers stuffed with herbed rice, pine nuts, and Kalamata olives. Includes three filling variations, potato-bed method, make-ahead guide, and troubleshooting.",
+    "image": "/images/greek-vegetarian-stuffed-peppers.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT30M",
+    "cookTime": "PT1H30M",
+    "totalTime": "PT2H",
+    "recipeYield": "10 stuffed peppers",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "greek stuffed peppers, gemista, vegetarian greek recipes, stuffed peppers vegan, greek recipes meze, rice stuffed peppers",
+    "recipeIngredient": [
+      "10 bell peppers, mixed colors",
+      "2 cups medium-grain rice",
+      "4 medium ripe tomatoes, peeled and chopped, or 2 cans crushed tomatoes",
+      "1 large onion, finely diced",
+      "4 cloves garlic, minced",
+      "1/2 cup fresh mint, chopped",
+      "1/2 cup fresh parsley, chopped",
+      "20 Kalamata olives, pitted and chopped",
+      "1/3 cup pine nuts, lightly toasted",
+      "1/3 cup golden raisins, optional",
+      "1/2 cup extra virgin olive oil, divided",
+      "1 teaspoon sugar",
+      "1 teaspoon salt",
+      "1/2 teaspoon black pepper",
+      "1/2 teaspoon chilli flakes, optional",
+      "4 medium potatoes, cut into wedges",
+      "1 cup vegetable broth or water"
+    ],
+    "recipeInstruction": [
+      "Preheat oven to 375°F (190°C). Wash peppers, cut 1-2 cm off the top, and reserve the tops. Remove seeds and membranes.",
+      "Sauté onion in 3 tablespoons olive oil until soft, about 8 minutes. Add garlic and cook 1 minute.",
+      "In a large bowl, combine rice, sautéed onion and garlic, chopped tomatoes, herbs, olives, pine nuts, raisins (if using), remaining olive oil, sugar, salt, pepper, and chilli flakes. Mix well.",
+      "Sprinkle a pinch of sugar inside each pepper. Fill three-quarters full with rice mixture — leave room for expansion. Replace the pepper tops.",
+      "Arrange stuffed peppers snugly in a baking dish. Tuck potato wedges between and around the peppers. Pour broth over everything. Drizzle remaining olive oil.",
+      "Cover tightly with foil. Bake 45 minutes. Remove foil and bake 45 minutes more until peppers are soft, tops are golden, and rice is fully cooked.",
+      "Cool to room temperature before serving — gemista taste best at room temperature or cold the next day."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "240 calories per pepper",
+      "proteinContent": "5g protein",
+      "fiberContent": "4g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are Greek stuffed peppers called?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Greek, stuffed vegetables are called gemista (γεμιστά), meaning simply 'filled' or 'stuffed.' When specifically referring to stuffed peppers, they are called gemista piperies. The diminutive dolmadakia refers to stuffed vine leaves, not peppers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should stuffed peppers be served hot or cold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Traditional Greek gemista are served at room temperature or even cold, not piping hot. This allows the flavors to settle and the olive oil to coat the rice properly. Making them a day ahead and serving chilled is the most authentic approach. The flavors improve significantly after resting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Greek stuffed peppers be made vegan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The traditional rice-and-herb gemista filling is naturally vegan — no cheese, eggs, or meat in the classic recipe. The dish is one of the most authentically plant-based preparations in Greek cuisine, originating from Orthodox fasting traditions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why are my stuffed peppers dry or the rice is undercooked?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dry stuffed peppers usually mean not enough liquid in the baking dish, or the foil seal was not tight enough during the first 45 minutes. The liquid must create steam to cook the rice through. Ensure broth comes at least one-third up the peppers, and press the foil tightly around the dish edges."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What potatoes go with stuffed peppers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Greek gemista traditionally include potato wedges tucked between the peppers. They absorb the olive oil, tomato juices, and herb flavors from the pan, becoming crispy on the outside and creamy inside. Yukon Gold or any waxy potato works best — they hold their shape during long baking."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Vegetarian Stuffed Peppers (Gemista): The Authentic Recipe"
+  description="Master Greek gemista — bell peppers stuffed with herbed rice, pine nuts, and olives. Three filling variations, the potato-bed method, make-ahead tips, and troubleshooting guide."
+  keywords={["greek stuffed peppers", "gemista", "vegetarian greek recipes", "stuffed peppers vegan", "greek recipes meze", "rice stuffed peppers"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Greek vegetarian stuffed peppers gemista with herbed rice and roasted potatoes"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Vegetarian · Baked · Mediterranean</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Vegetarian Stuffed Peppers (Gemista)</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">Herbed rice, pine nuts, olives, and lemon — inside a roasted pepper</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <div id="intro" class="bg-amber-50 border-l-4 border-amber-800 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-amber-900 leading-relaxed"><strong>Gemista — Greek stuffed peppers — are one of the most naturally vegetarian dishes in the entire Mediterranean repertoire.</strong> While American stuffed peppers drown in ground beef and melted cheese, the Greek version starts from a completely different premise: the pepper is the star, and the filling exists to amplify it. Rice, fresh herbs, olive oil, pine nuts, and Kalamata olives create a filling so flavorful that it doesn't need a single animal product to feel complete. This is not a modern adaptation. <strong>Greek gemista</strong> have been made this way for centuries — born from Orthodox fasting traditions that demanded weeks of plant-based eating and from a landscape where vegetables, not meat, were the everyday center of the table. This guide covers everything: the choice of pepper, three filling variations, the potato-bed technique that defines the dish, and the serving temperature rules that most non-Greek cooks get wrong.</p>
+        </div>
+
+        <h2 id="history">Why Gemista Taste Nothing Like American Stuffed Peppers</h2>
+        <p>The comparison is inevitable, and the disappointment is predictable. If you expect Greek gemista to taste like the ground-beef-and-tomato-sauce version common in American home cooking, you will be confused. These are fundamentally different dishes that share a shape and nothing else.</p>
+        <p>American stuffed peppers treat the pepper as a container — a vessel to hold a meat-and-rice mixture seasoned like a taco filling. The pepper itself is incidental. Greek gemista reverse the relationship entirely. <strong>The pepper is the main ingredient.</strong> It roasts slowly, collapses slightly, concentrates its natural sweetness, and becomes the dominant flavor. The rice filling — fragrant with dill, mint, and lemon — is the supporting element, absorbing juices from the pepper as it cooks.</p>
+        <p>This distinction matters because it changes how you approach every step: the type of pepper you choose, how much filling you pack inside, the temperature you bake at, and — critically — the temperature at which you serve them. Get any of these wrong and you produce something that looks Greek but doesn't taste it.</p>
+
+        <hr />
+
+        <h2 id="peppers">Choosing the Right Peppers</h2>
+        <p>Not all bell peppers work equally well for gemista. Size, shape, and wall thickness all affect the final result.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-amber-100">
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Pepper Type</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Shape</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-amber-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Blocky bell peppers (red, yellow)</td>
+                <td class="py-3 px-4 text-stone-600">Wide, stable base</td>
+                <td class="py-3 px-4 text-stone-600">Standing upright in the baking dish — the most practical choice</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Long sweet peppers</td>
+                <td class="py-3 px-4 text-stone-600">Narrow, elongated</td>
+                <td class="py-3 px-4 text-stone-600">More elegant presentation, but prone to tipping — lean against each other</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Poblano peppers</td>
+                <td class="py-3 px-4 text-stone-600">Flat base, moderate heat</td>
+                <td class="py-3 px-4 text-stone-600">Adds a mild spice dimension — not traditional but delicious</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Small sweet peppers</td>
+                <td class="py-3 px-4 text-stone-600">Petit, compact</td>
+                <td class="py-3 px-4 text-stone-600">Meze-style individual portions — impressive on a platter</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>The Cut: Top-Off vs Halved</h3>
+        <p>The <strong>traditional Greek method</strong> cuts the top 1-2 cm off the pepper and uses the top as a lid during baking. This keeps the filling moist, creates a more elegant presentation, and preserves the pepper's natural cup shape. Do not cut too close to the stem — you want the top intact so it sits back on the pepper like a cap.</p>
+        <p>The halved-pepper method (cutting lengthwise and filling each half) is faster and works well for weeknight cooking, but produces a different result. The filling is exposed to direct heat, creating a slightly drier, more caramelized top surface. Both methods are valid. The top-off method is more traditional.</p>
+
+        <hr />
+
+        <h2 id="three-fillings">Three Filling Variations</h2>
+        <p>The filling defines the character of the dish. Each variation here is authentically Greek and produces a distinct result.</p>
+
+        <h3>Filling 1: Classic Rice and Herb (The Traditional)</h3>
+        <p>This is the filling found in most Greek homes and tavernas. Medium-grain rice, fresh mint and parsley, pine nuts, Kalamata olives, and olive oil. The flavors are bright, herbal, and distinctly Mediterranean. This is the version to make first.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Ingredients (makes 10 peppers)</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>2 cups medium-grain rice</li>
+            <li>4 medium tomatoes, peeled and finely chopped (or 2 cans crushed tomatoes)</li>
+            <li>1 large onion, finely diced</li>
+            <li>4 cloves garlic, minced</li>
+            <li>1/2 cup fresh mint, chopped</li>
+            <li>1/2 cup fresh parsley, chopped</li>
+            <li>20 Kalamata olives, pitted and chopped</li>
+            <li>1/3 cup pine nuts, lightly toasted</li>
+            <li>1/3 cup golden raisins (optional — adds sweetness)</li>
+            <li>1/2 cup extra virgin olive oil, divided</li>
+            <li>1 teaspoon sugar, salt, pepper, chilli flakes</li>
+          </ul>
+        </div>
+
+        <p><strong>The critical technique:</strong> Combine all filling ingredients raw — do not cook the rice first. The rice cooks inside the pepper, absorbing the tomato juices, olive oil, and herb flavors as it hydrates. This is what creates the seamless integration between pepper and filling. Parboiling the rice beforehand produces a dry, disconnected filling.</p>
+        <p>Sauté the onion and garlic until soft before adding to the mixture — this eliminates raw onion bite while preserving the raw rice. Mix everything thoroughly. The filling should be moist but not swimming in liquid. If using fresh tomatoes, drain off excess juice first.</p>
+
+        <h3>Filling 2: Rice with Sun-Dried Tomatoes and Capers</h3>
+        <p>A Southern Greek variation that replaces fresh tomatoes with sun-dried tomatoes. The result is more concentrated, savory, and intensely flavored. Add 1/2 cup chopped sun-dried tomatoes (oil-packed, drained), 3 tablespoons capers, and omit the fresh tomatoes. The olive oil quantity may need to increase slightly since sun-dried tomatoes absorb moisture.</p>
+
+        <h3>Filling 3: Orzo, Spinach, and Feta (The Modern Greek)</h3>
+        <p>This version replaces rice with orzo pasta and adds spinach and feta cheese. It produces a lighter, tangier stuffed pepper that works particularly well as a summer main course. Cook 8 oz orzo to al dente, cool, then toss with 2 cups chopped fresh spinach, 1 cup crumbled feta, 1 cup chopped Kalamata olives, lemon zest and juice, olive oil, and oregano.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-amber-100">
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Filling</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Character</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Vegan?</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Best Season</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-amber-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Classic Rice & Herb</td>
+                <td class="py-3 px-4 text-stone-600">Herbal, bright, traditional</td>
+                <td class="py-3 px-4 text-stone-600">Yes</td>
+                <td class="py-3 px-4 text-stone-600">Summer through fall</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Sun-Dried Tomato & Caper</td>
+                <td class="py-3 px-4 text-stone-600">Concentrated, savory, intense</td>
+                <td class="py-3 px-4 text-stone-600">Yes</td>
+                <td class="py-3 px-4 text-stone-600">Year-round</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Orzo, Spinach & Feta</td>
+                <td class="py-3 px-4 text-stone-600">Tangy, fresh, modern</td>
+                <td class="py-3 px-4 text-stone-600">No</td>
+                <td class="py-3 px-4 text-stone-600">Spring and summer</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr />
+
+        <h2 id="potato-bed">The Potato-Bed Method: What Separates Greek From Everyone Else</h2>
+        <p>This is the technique that most non-Greek recipes omit and that defines authentic gemista. <strong>Potato wedges tucked between and around the peppers</strong> serve three purposes simultaneously:</p>
+        <p><strong>1. Flavor absorption:</strong> The potatoes soak up the olive oil, tomato juices, and herb-infused liquid that collects in the pan. By the end of baking, they are the most flavorful element on the plate — crispy on the exposed surfaces, creamy where they contact the liquid.</p>
+        <p><strong>2. Structural support:</strong> The wedges prop up the peppers, preventing them from tipping over during the long bake. This is why the "snug" arrangement matters — peppers packed tightly with potato wedges between them stay upright without any other intervention.</p>
+        <p><strong>3. Complete meal:</strong> The potatoes transform stuffed peppers from a side dish into a full main course. One tray, everything cooked together, nothing wasted.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Potato-bed method</p>
+          <ul class="text-sm text-stone-700 space-y-2">
+            <li><strong>Cut:</strong> 4 medium potatoes into thick wedges (not too thin — they'll burn before the peppers finish)</li>
+            <li><strong>Season:</strong> Toss with olive oil, salt, pepper, and dried oregano before adding to the pan</li>
+            <li><strong>Arrange:</strong> Tuck wedges between and around the peppers, standing some on their edges</li>
+            <li><strong>Liquid:</strong> Pour broth or water over everything — this creates the steam that cooks the rice</li>
+            <li><strong>Result:</strong> Crispy-edged, herb-infused potatoes that absorb everything the peppers release</li>
+          </ul>
+        </div>
+
+        <hr />
+
+        <h2 id="assembly">Assembly and Baking: The Two-Stage Method</h2>
+        <p>Gemista require a long, slow bake with a critical mid-point adjustment. This two-stage method ensures the rice cooks through without the tops burning.</p>
+
+        <div class="space-y-3 my-6 not-prose">
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Fill and arrange</p>
+              <p class="text-sm text-stone-600">Sprinkle sugar inside each pepper (this caramelizes and balances the acidity). Fill three-quarters full — the rice expands. Replace pepper tops. Arrange snugly in a deep baking dish with potato wedges between them.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Stage 1: covered (45 minutes)</p>
+              <p class="text-sm text-stone-600">Pour broth and olive oil over everything. Cover tightly with foil. The trapped steam cooks the rice and softens the peppers. Do not peek — every time you lift the foil, steam escapes and cooking time increases.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Stage 2: uncovered (45 minutes)</p>
+              <p class="text-sm text-stone-600">Remove foil. The pepper tops brown, the exposed rice crisps slightly, and the remaining liquid evaporates. The potatoes develop their golden edges during this stage.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Rest and serve</p>
+              <p class="text-sm text-stone-600">Cool to room temperature before serving. This is not optional — it's how gemista are meant to be eaten. The flavors settle, the rice firms up, and the olive oil integrates with everything.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Oven Temperature and Timing</h3>
+        <p><strong>375°F (190°C) for the full 90 minutes.</strong> Some recipes use higher heat for a shorter time, but the slow bake produces better results: the peppers collapse gently rather than char, the rice cooks evenly from the center outward, and the potatoes develop crispness gradually without burning. If your peppers are smaller, reduce by 10-15 minutes. Check at the 80-minute mark: the rice should be tender when tested with a fork, and the liquid should be mostly absorbed.</p>
+
+        <hr />
+
+        <h2 id="troubleshooting">Common Problems and Fixes</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The rice is still crunchy"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Not enough liquid in the pan, foil seal was loose, or peppers were overfilled (rice can't expand). <strong>Fix:</strong> Add 1/2 cup hot water, re-cover tightly with foil, and return to the oven for 15-20 minutes. For next time: fill peppers only three-quarters full and ensure broth reaches at least one-third up the peppers.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The peppers collapsed"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Peppers were too thin-walled, cut too close to the base when removing the top, or overfilled. <strong>Fix:</strong> Choose blocky, thick-walled peppers. Cut 1-2 cm from the top — not right at the stem. Fill three-quarters, not to the brim. Arrange snugly so they support each other.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "They taste bland"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Underseasoned filling or missing the key aromatics. <strong>Fix:</strong> The filling should taste slightly overseasoned before going into the peppers — the rice and pepper will dilute it. Ensure you have mint, parsley, olives, and pine nuts. The sugar inside the pepper is not decorative — it caramelizes and balances the tomato acidity.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The bottom burned"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Not enough liquid, or oven too hot. <strong>Fix:</strong> Always add broth — the liquid protects the bottom layer while creating steam. Use a deep baking dish, not a shallow sheet pan. If the bottom is browning too fast, reduce temperature by 10°C and extend the baking time by 10 minutes.</p>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2 id="serving">Serving Temperature: The Rule Most People Break</h2>
+        <p>This is the single most important serving detail, and most non-Greek cooks get it wrong. <strong>Gemista are served at room temperature or cold, not hot.</strong></p>
+        <p>When hot from the oven, the peppers are soft and the rice is still setting. The flavors are individual and sharp — you taste the tomato, the mint, the olive oil as separate elements. After cooling for at least an hour (and ideally overnight in the refrigerator), the flavors meld into a cohesive whole. The olive oil solidifies slightly, coating each grain of rice. The herbs become more integrated. The sweetness of the roasted pepper deepens.</p>
+        <p>This is why gemista are considered ideal for <strong>meal prep and advance preparation</strong>. They genuinely improve with time. A tray made on Sunday afternoon peaks on Monday evening. Serve them on a platter with a generous drizzle of extra virgin olive oil, lemon wedges, and a simple green salad.</p>
+
+        <h3>The Three Serving Temperatures</h3>
+        <ul>
+          <li><strong>Room temperature (traditional):</strong> Remove from the refrigerator 30-60 minutes before serving. This is the most authentic approach and produces the best flavor integration.</li>
+          <li><strong>Cold (summer meze):</strong> Serve directly from the refrigerator as part of a meze spread. Refreshing and intensely flavored. Ideal for hot weather.</li>
+          <li><strong>Warm (acceptable but not ideal):</strong> Reheat in a 300°F oven for 15-20 minutes, covered. The flavor is less integrated but still good. Never microwave — it makes the peppers rubbery and the rice tough.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Make-Ahead and Freezing</h2>
+
+        <h3>Refrigerator (Up to 4 Days)</h3>
+        <p>Cool completely, then cover the baking dish tightly with plastic wrap or transfer peppers to an airtight container. The peppers keep their shape well during refrigeration. Serve cold or bring to room temperature before serving.</p>
+
+        <h3>Freezer (Up to 3 Months)</h3>
+        <p>Freeze baked peppers individually on a baking sheet until solid, then transfer to freezer bags. This prevents sticking and allows you to thaw individual portions. Reheat from frozen in a 300°F oven, covered with foil, for 25-30 minutes. The texture of the pepper softens slightly after freezing — still good, but not quite as pristine as fresh.</p>
+
+        <hr />
+
+        <h2>What to Serve With Greek Stuffed Peppers</h2>
+        <p>Gemista work as a main course or as part of a larger spread. Here's how to build a complete Greek meal around them:</p>
+        <ul>
+          <li><strong><a href="/greek-recipes/greek-vegetarian-vegan-recipes">Greek village salad</a></strong> (horiatiki) — the crisp freshness contrasts the soft, rich peppers.</li>
+          <li><strong><a href="/greek-recipes/greek-vegan-dolmades">Dolmades</a></strong> — the lemony stuffed vine leaves complement the herbal rice filling.</li>
+          <li><strong><a href="/greek-recipes/greek-vegetarian-vegan-recipes">Fasolada</a></strong> — white bean soup as a starter before the stuffed pepper main course.</li>
+          <li><strong>Crusty bread and olive oil</strong> — for soaking up the pan juices. Essential.</li>
+          <li><strong><a href="/greek-recipes/greek-vegan-moussaka">Vegan moussaka</a></strong> — for a plant-based feast featuring two stuffed/layered dishes.</li>
+        </ul>
+
+        <hr />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What are Greek stuffed peppers called?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              In Greek, stuffed vegetables are called gemista (γεμιστά), meaning simply "filled." When specifically referring to stuffed peppers, they are called gemista piperies. The word covers all stuffed vegetables — tomatoes, zucchini, eggplant — each receiving the same rice-based filling.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Should stuffed peppers be served hot or cold?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Room temperature is traditional and optimal. The flavors meld and the olive oil integrates as the peppers cool. Making them a day ahead and serving chilled is the most common approach in Greek households. Hot gemista are acceptable but less refined — the flavors are sharper and less cohesive.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can Greek stuffed peppers be made vegan?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              The classic rice-and-herb gemista filling is already naturally vegan. No cheese, eggs, or meat in the traditional recipe. This makes it one of the most authentically plant-based dishes in Greek cuisine — not a modern adaptation but a centuries-old preparation from Orthodox fasting traditions.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Why are my stuffed peppers dry or the rice is undercooked?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Not enough liquid in the pan, or the foil seal was not tight. The broth must create steam to cook the rice through during the covered stage. Ensure liquid reaches at least one-third up the peppers, and press the foil tightly around the dish edges. If rice is still hard after 90 minutes, add 1/2 cup hot water, re-cover, and bake 15-20 minutes more.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What potatoes go with stuffed peppers?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Any waxy potato works — Yukon Gold, red potatoes, or fingerlings. Cut into thick wedges and tuck between the peppers. They absorb the olive oil, tomato juices, and herb-infused liquid, becoming the most flavorful element on the plate. The potato bed also prevents peppers from tipping over during baking.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can I stuff peppers with raw rice?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes — and you should. The raw rice cooks inside the pepper, absorbing the tomato juices, olive oil, and herb flavors as it hydrates. This is what creates the seamless integration between pepper and filling. Parboiling the rice first produces a drier, more disconnected result. The rice needs enough liquid in the pan and a tight foil seal to cook through completely.
+            </div>
+          </details>
+        </div>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+        <p>Greek vegetarian stuffed peppers are not a meatless compromise. They are one of the oldest, most complete expressions of Greek vegetable cooking — a dish where the pepper, the filling, and the cooking liquid become inseparable through a long, slow bake. The herbs infuse the rice. The rice absorbs the pepper's juices. The potatoes drink up everything else. The result is a tray of food that tastes like more than the sum of its parts.</p>
+        <p>The gemista tradition demonstrates something essential about <strong>vegetarian Greek recipes</strong>: they were never designed as substitutes. They stand alone, complete and satisfying, built on the same principles that define the cuisine's best meat dishes — quality ingredients, simple technique, patience, and the understanding that olive oil and lemon can carry a dish further than most cooks expect.</p>
+        <p>For the full collection of plant-based Greek dishes, visit the <a href="/greek-recipes/greek-vegetarian-vegan-recipes">Greek vegetarian and vegan recipes</a> hub. For more <a href="/greek-recipes">traditional Greek recipes</a>, explore the complete collection organized by category.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

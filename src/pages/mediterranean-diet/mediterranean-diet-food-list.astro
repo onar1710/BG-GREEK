@@ -1,0 +1,508 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/mediterranean-food-list.png";
+---
+
+<Layout 
+  title="Mediterranean Diet Food List - What to Eat and What to Avoid"
+  description="Complete Mediterranean diet food list organized by category. Learn which foods to eat often, in moderation, and limit."
+  showRelatedArticles={true}
+  heroImage="/images/mediterranean-food-list.png"
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Mediterranean Diet Food List" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Mediterranean Diet Food List</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        What to Eat and What to Avoid
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>The Mediterranean diet is built around simple, natural foods that support long-term health and balanced nutrition. Instead of strict calorie counting, this eating pattern focuses on whole foods, healthy fats, and plant-based ingredients that form the foundation of daily meals.</p>
+        
+        <p>Most Mediterranean-style eating patterns emphasize vegetables, fruits, whole grains, legumes, nuts, olive oil, and fish, while limiting processed foods and red meat.</p>
+        
+        <p>This guide provides a complete Mediterranean diet food list, organized into practical categories that make meal planning and grocery shopping easier. If you're new to this eating pattern, our <a href="/mediterranean-diet">Mediterranean Diet guide</a> provides a comprehensive overview of the core principles.</p>
+        
+        <hr />
+        
+        <h2>Mediterranean Diet Food List Overview</h2>
+        
+        <p>The Mediterranean diet encourages eating certain foods more frequently than others.</p>
+        
+        <p>In general:</p>
+        
+        <h3>Eat Most Often</h3>
+        
+        <ul>
+          <li>Vegetables</li>
+          <li>Fruits</li>
+          <li>Whole grains</li>
+          <li>Legumes</li>
+          <li>Nuts and seeds</li>
+          <li>Olive oil</li>
+        </ul>
+        
+        <h3>Eat in Moderation</h3>
+        
+        <ul>
+          <li>Fish and seafood</li>
+          <li>Poultry</li>
+          <li>Eggs</li>
+          <li>Dairy</li>
+        </ul>
+        
+        <h3>Limit</h3>
+        
+        <ul>
+          <li>Red meat</li>
+          <li>Processed foods</li>
+          <li>Sugary foods</li>
+          <li>Refined grains</li>
+        </ul>
+        
+        <p>This balanced structure reflects traditional eating patterns in Mediterranean regions, where minimally processed plant foods make up the majority of daily meals.</p>
+        
+        <hr />
+        
+        <h2>Vegetables to Eat on the Mediterranean Diet</h2>
+        
+        <p>Vegetables are the foundation of the Mediterranean diet and should be included in most meals.</p>
+        
+        <p>Aim to eat vegetables daily, preferably in a variety of colors.</p>
+        
+        <h3>Best Mediterranean Diet Vegetables</h3>
+        
+        <h4>Leafy Greens:</h4>
+        
+        <ul>
+          <li>Spinach</li>
+          <li>Kale</li>
+          <li>Arugula</li>
+          <li>Swiss chard</li>
+          <li>Romaine lettuce</li>
+        </ul>
+        
+        <h4>Cruciferous Vegetables:</h4>
+        
+        <ul>
+          <li>Broccoli</li>
+          <li>Cauliflower</li>
+          <li>Brussels sprouts</li>
+          <li>Cabbage</li>
+        </ul>
+        
+        <h4>Mediterranean Favorites:</h4>
+        
+        <ul>
+          <li>Tomatoes</li>
+          <li>Eggplant</li>
+          <li>Zucchini</li>
+          <li>Bell peppers</li>
+          <li>Cucumbers</li>
+          <li>Onions</li>
+          <li>Garlic</li>
+        </ul>
+        
+        <h4>Root Vegetables:</h4>
+        
+        <ul>
+          <li>Carrots</li>
+          <li>Beets</li>
+          <li>Sweet potatoes</li>
+          <li>Potatoes</li>
+        </ul>
+        
+        <p>Vegetables provide fiber, vitamins, and antioxidants that support digestion, heart health, and immune function.</p>
+        
+        <hr />
+        
+        <h2>Fruits to Include in Your Mediterranean Diet</h2>
+        
+        <p>Fruit is commonly eaten daily and often replaces sugary desserts.</p>
+        
+        <h3>Recommended Fruits</h3>
+        
+        <h4>Fresh Fruits:</h4>
+        
+        <ul>
+          <li>Apples</li>
+          <li>Oranges</li>
+          <li>Pears</li>
+          <li>Grapes</li>
+          <li>Berries</li>
+          <li>Peaches</li>
+          <li>Plums</li>
+          <li>Figs</li>
+          <li>Melons</li>
+        </ul>
+        
+        <h4>Mediterranean Favorites:</h4>
+        
+        <ul>
+          <li>Pomegranates</li>
+          <li>Dates</li>
+          <li>Citrus fruits</li>
+          <li>Olives (botanically a fruit)</li>
+        </ul>
+        
+        <p>Fruits supply natural sweetness along with fiber and antioxidants that support overall health.</p>
+        
+        <hr />
+        
+        <h2>Whole Grains and Cereals</h2>
+        
+        <p>Whole grains provide long-lasting energy and support digestive health.</p>
+        
+        <h3>Healthy Whole Grain Options</h3>
+        
+        <ul>
+          <li>Brown rice</li>
+          <li>Whole wheat bread</li>
+          <li>Whole wheat pasta</li>
+          <li>Oats</li>
+          <li>Barley</li>
+          <li>Bulgur</li>
+          <li>Farro</li>
+          <li>Quinoa</li>
+          <li>Couscous</li>
+        </ul>
+        
+        <p>Whole grains are commonly used in Mediterranean cooking and help maintain stable blood sugar levels.</p>
+        
+        <hr />
+        
+        <h2>Legumes and Beans</h2>
+        
+        <p>Legumes are a major protein source in Mediterranean diets.</p>
+        
+        <p>They are affordable, nutritious, and extremely versatile.</p>
+        
+        <h3>Common Legumes</h3>
+        
+        <ul>
+          <li>Lentils</li>
+          <li>Chickpeas</li>
+          <li>Black beans</li>
+          <li>Kidney beans</li>
+          <li>Cannellini beans</li>
+          <li>Peas</li>
+          <li>Fava beans</li>
+        </ul>
+        
+        <p>These foods provide fiber, plant-based protein, and important nutrients that support heart health and digestion.</p>
+        
+        <hr />
+        
+        <h2>Nuts and Seeds</h2>
+        
+        <p>Nuts and seeds provide healthy fats and are often eaten as snacks or added to meals.</p>
+        
+        <h3>Recommended Nuts and Seeds</h3>
+        
+        <h4>Nuts:</h4>
+        
+        <ul>
+          <li>Almonds</li>
+          <li>Walnuts</li>
+          <li>Pistachios</li>
+          <li>Hazelnuts</li>
+          <li>Cashews</li>
+        </ul>
+        
+        <h4>Seeds:</h4>
+        
+        <ul>
+          <li>Sunflower seeds</li>
+          <li>Pumpkin seeds</li>
+          <li>Sesame seeds</li>
+          <li>Chia seeds</li>
+        </ul>
+        
+        <p>Eating nuts regularly has been associated with improved heart health and reduced inflammation.</p>
+        
+        <hr />
+        
+        <h2>Healthy Fats and Oils</h2>
+        
+        <p>Healthy fats are a defining feature of the Mediterranean diet.</p>
+        
+        <h3>Essential Healthy Fats</h3>
+        
+        <ul>
+          <li>Extra virgin olive oil</li>
+          <li>Olives</li>
+          <li>Avocados</li>
+          <li>Nuts and nut oils</li>
+        </ul>
+        
+        <p>Olive oil is the primary fat source, replacing butter and processed oils in most recipes.</p>
+        
+        <hr />
+        
+        <h2>Fish and Seafood</h2>
+        
+        <p>Fish is a key protein source in Mediterranean-style eating.</p>
+        
+        <p>Experts often recommend eating fish at least twice per week.</p>
+        
+        <h3>Recommended Fish and Seafood</h3>
+        
+        <h4>Fatty Fish:</h4>
+        
+        <ul>
+          <li>Salmon</li>
+          <li>Sardines</li>
+          <li>Mackerel</li>
+          <li>Tuna</li>
+          <li>Trout</li>
+        </ul>
+        
+        <h4>Other Seafood:</h4>
+        
+        <ul>
+          <li>Shrimp</li>
+          <li>Mussels</li>
+          <li>Clams</li>
+          <li>Crab</li>
+          <li>Oysters</li>
+        </ul>
+        
+        <p>Fish provides omega-3 fatty acids that support heart and brain health.</p>
+        
+        <hr />
+        
+        <h2>Poultry and Eggs (Moderate Consumption)</h2>
+        
+        <p>Poultry and eggs are included in moderation.</p>
+        
+        <h3>Examples</h3>
+        
+        <h4>Poultry:</h4>
+        
+        <ul>
+          <li>Chicken</li>
+          <li>Turkey</li>
+          <li>Duck</li>
+        </ul>
+        
+        <h4>Eggs:</h4>
+        
+        <ul>
+          <li>Chicken eggs</li>
+          <li>Quail eggs</li>
+        </ul>
+        
+        <p>These foods provide protein but should be consumed less frequently than plant-based foods.</p>
+        
+        <hr />
+        
+        <h2>Dairy Products (In Moderation)</h2>
+        
+        <p>Dairy is included in smaller amounts compared to Western diets.</p>
+        
+        <h3>Recommended Dairy Options</h3>
+        
+        <ul>
+          <li>Greek yogurt</li>
+          <li>Natural yogurt</li>
+          <li>Feta cheese</li>
+          <li>Parmesan cheese</li>
+          <li>Mozzarella</li>
+        </ul>
+        
+        <p>Fermented dairy products are commonly preferred.</p>
+        
+        <p>They provide calcium and probiotics that support gut health.</p>
+        
+        <hr />
+        
+        <h2>Herbs, Spices, and Flavor Enhancers</h2>
+        
+        <p>Herbs and spices replace excessive salt and improve flavor naturally.</p>
+        
+        <h3>Mediterranean Herbs</h3>
+        
+        <ul>
+          <li>Basil</li>
+          <li>Oregano</li>
+          <li>Rosemary</li>
+          <li>Thyme</li>
+          <li>Mint</li>
+          <li>Parsley</li>
+        </ul>
+        
+        <h3>Other Flavor Ingredients:</h3>
+        
+        <ul>
+          <li>Garlic</li>
+          <li>Lemon juice</li>
+          <li>Vinegar</li>
+        </ul>
+        
+        <p>These ingredients enhance flavor while supporting heart health by reducing sodium intake.</p>
+        
+        <hr />
+        
+        <h2>Foods to Limit on the Mediterranean Diet</h2>
+        
+        <p>Certain foods should be eaten sparingly.</p>
+        
+        <p>These foods are not completely forbidden but should be minimized.</p>
+        
+        <h3>Limit These Foods</h3>
+        
+        <h4>Red Meat:</h4>
+        
+        <ul>
+          <li>Beef</li>
+          <li>Pork</li>
+          <li>Lamb</li>
+        </ul>
+        
+        <h4>Processed Foods:</h4>
+        
+        <ul>
+          <li>Sausages</li>
+          <li>Hot dogs</li>
+          <li>Packaged snacks</li>
+        </ul>
+        
+        <h4>Sugary Foods:</h4>
+        
+        <ul>
+          <li>Candy</li>
+          <li>Pastries</li>
+          <li>Sweetened drinks</li>
+        </ul>
+        
+        <h4>Refined Grains:</h4>
+        
+        <ul>
+          <li>White bread</li>
+          <li>Sugary cereals</li>
+        </ul>
+        
+        <p>Highly processed foods and added sugars are associated with increased risk of chronic disease and should be limited.</p>
+        
+        <hr />
+        
+        <h2>Mediterranean Diet Shopping List (Beginner-Friendly)</h2>
+        
+        <p>This simple shopping list helps beginners get started.</p>
+        
+        <h3>Vegetables</h3>
+        
+        <ul>
+          <li>Tomatoes</li>
+          <li>Spinach</li>
+          <li>Zucchini</li>
+          <li>Bell peppers</li>
+          <li>Onions</li>
+        </ul>
+        
+        <h3>Fruits</h3>
+        
+        <ul>
+          <li>Apples</li>
+          <li>Oranges</li>
+          <li>Berries</li>
+          <li>Grapes</li>
+        </ul>
+        
+        <h3>Pantry Staples</h3>
+        
+        <ul>
+          <li>Olive oil</li>
+          <li>Whole grains</li>
+          <li>Beans</li>
+          <li>Lentils</li>
+          <li>Nuts</li>
+        </ul>
+        
+        <h3>Protein Sources</h3>
+        
+        <ul>
+          <li>Fish</li>
+          <li>Chicken</li>
+          <li>Eggs</li>
+          <li>Yogurt</li>
+        </ul>
+        
+        <p>Stocking your kitchen with these foods makes following the Mediterranean diet much easier. For a more detailed shopping guide, our <a href="/mediterranean-diet/mediterranean-diet-shopping-list">Mediterranean Diet Shopping List</a> page provides comprehensive information.</p>
+        
+        <hr />
+        
+        <h2>Mediterranean Diet Food Pyramid Explained</h2>
+        
+        <p>The Mediterranean diet is often visualized as a pyramid.</p>
+        
+        <p>At the bottom (eat daily):</p>
+        
+        <ul>
+          <li>Vegetables</li>
+          <li>Fruits</li>
+          <li>Whole grains</li>
+          <li>Olive oil</li>
+        </ul>
+        
+        <p>Middle levels:</p>
+        
+        <ul>
+          <li>Fish</li>
+          <li>Poultry</li>
+          <li>Dairy</li>
+        </ul>
+        
+        <p>Top level (eat rarely):</p>
+        
+        <ul>
+          <li>Red meat</li>
+          <li>Sweets</li>
+        </ul>
+        
+        <p>This pyramid structure encourages balance and sustainability in long-term eating habits.</p>
+        
+        <hr />
+        
+        <h2>Tips for Building Mediterranean Meals</h2>
+        
+        <p>Building Mediterranean-style meals becomes easier with practice.</p>
+        
+        <p>Helpful strategies:</p>
+        
+        <ul>
+          <li>Fill half your plate with vegetables</li>
+          <li>Use olive oil instead of butter</li>
+          <li>Choose whole grains instead of refined grains</li>
+          <li>Include legumes regularly</li>
+          <li>Eat fish multiple times per week</li>
+        </ul>
+        
+        <p>These habits support long-term success and make the diet sustainable. For a complete 7-day meal plan using these ingredients, check out our <a href="/mediterranean-diet/mediterranean-diet-meal-plan">Mediterranean Diet Meal Plan</a>.</p>
+        
+        <hr />
+        
+        <h2>Final Thoughts</h2>
+        
+        <p>A Mediterranean diet food list is not about strict rules—it's about creating meals built around fresh, whole, and minimally processed ingredients.</p>
+        
+        <p>By focusing on vegetables, fruits, whole grains, healthy fats, and lean proteins, you can build a sustainable eating pattern that supports heart health, weight management, and long-term wellness.</p>
+        
+        <p>This page should act as your go-to reference whenever you plan meals, shop for groceries, or start transitioning into Mediterranean-style eating.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

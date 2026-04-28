@@ -1,0 +1,274 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GreekVegetarianRecipesGrid from '../../components/greek-vegetarian-recipes-grid.astro';
+
+const heroImage = "/images/greek-vegetarian-recipes.png";
+---
+
+<Layout 
+  title="Greek Vegetarian & Vegan Recipes - Plant-Based Mediterranean Cuisine"
+  description="Discover Greek vegetarian and vegan recipes packed with protein and flavor. From gigantes plaki to gemista, explore plant-based Mediterranean dishes."
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Vegetarian & Vegan Recipes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Vegetarian & Vegan Recipes</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Plant-Based Mediterranean Cuisine
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>Contrary to popular belief, Greek cuisine has always been predominantly plant-based. Before refrigeration made meat a daily staple, Greek villagers built their diets around what the land provided: vegetables, legumes, grains, and olive oil. The meat-heavy restaurant menus familiar to tourists represent a relatively modern development, not the historical reality.</p>
+
+        <p>This collection of <strong>Greek vegetarian recipes</strong> and <strong>vegan Greek recipes</strong> returns to those roots. These are not adaptations or compromises—they are authentic dishes that have sustained generations. From the protein-rich gigantes plaki to the aromatic gemista, these preparations demonstrate how Greek cooks created satisfying, nourishing meals without animal products.</p>
+
+        <p>The Mediterranean diet, recognized by health organizations worldwide for its benefits, derives its power primarily from these plant-based foundations. These dishes represent an important dimension of the broader tradition of <a href="/greek-recipes">traditional Greek recipes</a>, one that emphasizes vegetables, legumes, and olive oil as central rather than peripheral elements.</p>
+
+        <hr />
+
+        <h2>The Plant-Based Foundation of Greek Cuisine</h2>
+
+        <p>Religious fasting traditions shaped Greek cooking in profound ways. Orthodox Christianity prescribes approximately 180 fasting days annually, during which believers abstain from meat, dairy, and eggs. This created an extensive repertoire of vegan dishes that remain central to the cuisine.</p>
+
+        <p>The term <em>nistisimo</em> refers to fasting-appropriate foods, and these preparations are often the most beloved. Fasolada, the white bean soup considered Greece's national dish, is vegan. So are dolmades, gemista, and countless other classics. These are not afterthoughts—they are the cuisine's heart.</p>
+
+        <h3>The Role of Legumes</h3>
+
+        <p>Greek cooking elevates beans and lentils to starring roles. Giant butter beans baked in tomato sauce (gigantes plaki) become creamy and luxurious. Lentil soup (fakes) provides hearty satisfaction. Chickpeas transform into revithosoupa or are roasted until crisp.</p>
+
+        <p>These ingredients offer complete protein profiles when combined with grains, making them nutritionally sound as well as delicious. A meal of beans, bread, and salad provides everything the body needs.</p>
+
+        <h3>Vegetables as Main Courses</h3>
+
+        <p>Greek cooking treats vegetables with the respect other cuisines reserve for meat. Eggplants are stuffed, layered, or simply roasted until meltingly tender. Tomatoes and peppers become vessels for herbed rice. Zucchini, potatoes, and onions slow-braise together in olive oil until they create their own sauce.</p>
+
+        <p>The technique of <em>ladera</em>—cooking in oil—transforms humble vegetables into something extraordinary. The oil carries flavors, creates silky textures, and satisfies in ways that surprise those unfamiliar with the tradition.</p>
+
+        <hr />
+
+        <h2>Essential Vegetarian & Vegan Greek Recipes</h2>
+
+        <h3>Gigantes Plaki (Giant Baked Beans)</h3>
+
+        <p>This dish of giant butter beans baked in rich tomato sauce exemplifies how Greek cooking transforms simple ingredients into something exceptional. The beans become creamy while the sauce reduces and concentrates.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 pound dried giant butter beans (or large lima beans)</li>
+          <li>1/2 cup olive oil</li>
+          <li>1 large onion, diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>2 cans (14 ounces each) crushed tomatoes</li>
+          <li>2 tablespoons tomato paste</li>
+          <li>2 teaspoons dried oregano</li>
+          <li>1 teaspoon smoked paprika</li>
+          <li>2 bay leaves</li>
+          <li>2 carrots, diced (optional)</li>
+          <li>2 celery stalks, diced (optional)</li>
+          <li>Salt and pepper</li>
+          <li>Fresh parsley for garnish</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Soak beans overnight in plenty of water. Drain and cover with fresh water in a large pot. Bring to a boil, then reduce heat and simmer 45-60 minutes until beans are tender but still hold their shape. Drain, reserving cooking liquid.</p>
+
+        <p>Heat olive oil in an oven-safe pot over medium heat. Sauté onion until soft and golden, about 10 minutes. Add garlic and cook 1 minute. Add tomatoes, tomato paste, oregano, paprika, bay leaves, carrots, and celery. Simmer 15 minutes.</p>
+
+        <p>Add beans and enough reserved cooking liquid to create a saucy consistency. Season with salt and pepper. Cover and bake at 350°F for 1 hour. Remove cover and bake 30 minutes more until sauce has thickened. Garnish with fresh parsley.</p>
+
+        <h3>Gemista (Stuffed Vegetables)</h3>
+
+        <p>Tomatoes, peppers, zucchini, and eggplant become edible vessels for herbed rice in this classic preparation. Each vegetable contributes its character to the final dish.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 large ripe tomatoes</li>
+          <li>2 bell peppers</li>
+          <li>2 medium zucchini</li>
+          <li>1.5 cups medium-grain rice</li>
+          <li>1 large onion, finely diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/2 cup fresh parsley, chopped</li>
+          <li>1/4 cup fresh mint, chopped</li>
+          <li>1/4 cup fresh dill, chopped</li>
+          <li>1/3 cup olive oil, plus more for drizzling</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>2 tablespoons tomato paste</li>
+          <li>1 teaspoon sugar</li>
+          <li>2 potatoes, cut into wedges</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Cut tops off tomatoes and peppers, reserving tops. Scoop out seeds and flesh, chopping the tomato flesh and reserving. Cut zucchini in half lengthwise and scoop out centers, chopping the flesh.</p>
+
+        <p>Heat 1/4 cup olive oil in a large skillet. Sauté onion until soft, about 8 minutes. Add garlic and cook 1 minute. Add reserved vegetable flesh, chopped zucchini centers, and rice. Cook 2 minutes, stirring.</p>
+
+        <p>Add crushed tomatoes, tomato paste, half the herbs, sugar, salt, and pepper. Cook 5 minutes. Remove from heat and stir in remaining herbs.</p>
+
+        <p>Fill vegetables three-quarters full with rice mixture. Arrange in a baking dish with potato wedges. Place reserved tops on tomatoes and peppers. Drizzle generously with remaining olive oil. Add water to come halfway up vegetables.</p>
+
+        <p>Cover tightly with foil and bake at 375°F for 45 minutes. Remove cover and bake 30-40 minutes more until vegetables are tender and rice is cooked.</p>
+
+        <h3>Fasolada (White Bean Soup)</h3>
+
+        <p>Many Greeks consider this simple soup their national dish. It demonstrates how humble ingredients become something extraordinary through proper technique.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 pound dried white beans (navy or cannellini)</li>
+          <li>1/2 cup olive oil</li>
+          <li>1 large onion, diced</li>
+          <li>2 carrots, diced</li>
+          <li>2 celery stalks, diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>2 bay leaves</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>Salt and pepper</li>
+          <li>Red wine vinegar for serving</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Soak beans overnight. Drain and rinse. In a large pot, cover beans with fresh water and bring to a boil. Reduce heat and simmer until beans are tender, about 1 hour. Drain, reserving cooking liquid.</p>
+
+        <p>Heat 1/4 cup olive oil in the pot over medium heat. Sauté onion, carrots, and celery until soft, about 10 minutes. Add garlic and cook 1 minute. Add tomatoes, bay leaves, oregano, beans, and enough reserved liquid to cover by 1 inch.</p>
+
+        <p>Simmer 30 minutes until vegetables are tender and flavors meld. Season with salt and pepper. Stir in remaining olive oil just before serving. Pass red wine vinegar at the table.</p>
+
+        <h3>Briam (Greek Roasted Vegetables)</h3>
+
+        <p>This dish of layered, slow-roasted vegetables creates a meltingly tender preparation that improves as it rests.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 large potatoes, sliced</li>
+          <li>2 zucchini, sliced</li>
+          <li>2 eggplants, sliced</li>
+          <li>2 onions, sliced</li>
+          <li>4 tomatoes, sliced</li>
+          <li>1/2 cup olive oil</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/4 cup fresh parsley, chopped</li>
+          <li>2 teaspoons dried oregano</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>1/2 cup water</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Preheat oven to 375°F. Layer vegetables in a baking dish: potatoes, eggplants, zucchini, onions, and tomatoes on top.</p>
+
+        <p>Whisk together olive oil, garlic, parsley, oregano, crushed tomatoes, water, salt, and pepper. Pour over vegetables.</p>
+
+        <p>Cover and bake 1 hour. Remove cover and bake 30-45 minutes more until vegetables are very tender and sauce has thickened. Serve at room temperature.</p>
+
+        <h3>Spanakorizo (Spinach and Rice)</h3>
+
+        <p>This simple dish of spinach and rice demonstrates how Greek cooking creates satisfying meals from minimal ingredients.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 pounds fresh spinach, washed and chopped</li>
+          <li>1.5 cups medium-grain rice</li>
+          <li>1 large onion, diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/3 cup olive oil</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>2 cups vegetable broth or water</li>
+          <li>1/4 cup fresh dill, chopped</li>
+          <li>1 lemon (juice and zest)</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Heat olive oil in a large pot over medium heat. Sauté onion until soft, about 8 minutes. Add garlic and cook 1 minute.</p>
+
+        <p>Add spinach in batches, stirring until wilted. Add rice, tomatoes, broth, dill, salt, and pepper. Bring to a boil, then reduce heat to low.</p>
+
+        <p>Cover and simmer 20-25 minutes until rice is tender and liquid is absorbed. Stir in lemon juice and zest. Let rest 10 minutes before serving.</p>
+
+        <hr />
+
+        <h2>Nutritional Considerations</h2>
+
+        <h3>Protein Sources</h3>
+
+        <p>Greek plant-based cooking provides ample protein through strategic combinations. Legumes offer approximately 15 grams per cooked cup. When combined with grains, they provide complete amino acid profiles. A meal of gigantes with bread delivers complete protein.</p>
+
+        <p>Nuts and seeds appear throughout the cuisine, adding protein, healthy fats, and texture. Pine nuts in gemista, walnuts in sauces, sesame in desserts—all contribute to nutritional balance.</p>
+
+        <h3>Healthy Fats</h3>
+
+        <p>Olive oil provides the primary fat in Greek vegetarian cooking. Its monounsaturated fatty acids support heart health. The quantity used may seem generous by modern standards, but this reflects traditional patterns validated by epidemiological research.</p>
+
+        <h3>Micronutrients</h3>
+
+        <p>The variety of vegetables, herbs, and cooking methods ensures broad micronutrient intake. Dark leafy greens provide iron and folate. Tomatoes offer lycopene. Herbs contribute antioxidants. The diet naturally achieves nutritional diversity without supplementation.</p>
+
+        <hr />
+
+        <h2>Adapting Traditional Recipes</h2>
+
+        <p>Many traditional Greek recipes are naturally vegan. Others require simple modifications. Understanding these adaptations allows broader exploration of the cuisine.</p>
+
+        <h3>Naturally Vegan Dishes</h3>
+
+        <p>Fasolada, gigantes plaki, gemista, briam, dolmades, spanakorizo, and many others require no modification. These form the core of Greek plant-based eating.</p>
+
+        <h3>Simple Adaptations</h3>
+
+        <p>Dishes traditionally containing cheese can often omit it without loss. Horiatiki salad without feta remains delicious—tomatoes, cucumbers, olives, and olive oil need no enhancement. Spanakopita can use tofu or cashew-based fillings.</p>
+
+        <p>Recipes calling for meat in sauces can substitute mushrooms, lentils, or textured vegetable protein while maintaining the essential character of the dish.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Is Greek food vegan-friendly?</h3>
+
+        <p>Extremely. Many traditional dishes are naturally vegan, and Greek restaurants typically offer multiple plant-based options. The fasting tradition ensures vegan cooking is well-developed and respected.</p>
+
+        <h3>How do vegans get enough protein eating Greek food?</h3>
+
+        <p>Legumes, grains, nuts, and seeds provide ample protein. A typical meal combining beans and bread delivers complete protein. The variety of plant-based options ensures nutritional adequacy.</p>
+
+        <h3>Can these recipes be made oil-free?</h3>
+
+        <p>While possible, oil-free preparations sacrifice essential character. Olive oil carries flavor, creates texture, and provides satisfaction. Reducing oil is feasible; eliminating it entirely changes the cuisine fundamentally.</p>
+
+        <h3>Are these dishes suitable for meal prep?</h3>
+
+        <p>Most improve with time. Stews and braises develop deeper flavors overnight. Roasted vegetables remain delicious for days. These qualities make Greek plant-based cooking ideal for batch preparation.</p>
+
+        <h3>What about eating out at Greek restaurants?</h3>
+
+        <p>Most Greek restaurants offer excellent vegan options. Look for ladera (oil-braised vegetables), fasolada, gemista, dolmades, and grilled vegetables. Confirm that dishes are prepared without meat stocks or hidden dairy.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>Greek vegetarian and vegan cooking demonstrates that plant-based eating need not involve compromise or sacrifice. These recipes deliver satisfaction, nutrition, and pleasure through time-honored techniques and quality ingredients.</p>
+
+        <p>The cuisine's emphasis on vegetables, legumes, grains, and olive oil creates meals that nourish both body and spirit. Whether motivated by health, ethics, or environmental concerns, those who explore Greek plant-based cooking discover a rich tradition that supports their choices.</p>
+
+        <p>These recipes provide entry points into a culinary world where vegetables are not side dishes but stars, where legumes become luxurious, and where simple preparations yield extraordinary results.</p>
+      </div>
+    </div>
+  </div>
+
+  <GreekVegetarianRecipesGrid maxCards={4} />
+</Layout>

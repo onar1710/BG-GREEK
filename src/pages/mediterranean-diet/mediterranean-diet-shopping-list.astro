@@ -1,0 +1,461 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/mediterranean-shopping.png";
+---
+
+<Layout 
+  title="Mediterranean Diet Shopping List - For Preparing Healthy Mediterranean Meals"
+  description="Complete Mediterranean diet shopping list with vegetables, fruits, whole grains, legumes, healthy fats, and proteins. Budget-friendly tips included."
+  showRelatedArticles={true}
+  heroImage="/images/mediterranean-shopping.png"
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Mediterranean Diet Shopping List" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Mediterranean Diet Shopping List</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        For Preparing Healthy Mediterranean Meals
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>Walking into a grocery store without a clear plan often leads to buying the wrong foods—or forgetting the ones that actually support healthy meals. This happens frequently when people try to follow a Mediterranean diet for the first time.</p>
+        
+        <p>They understand the idea of eating more vegetables, whole grains, and healthy fats, but they're unsure what that looks like in a shopping cart. If you're new to this eating pattern, our <a href="/mediterranean-diet">Mediterranean Diet guide</a> provides a comprehensive overview of the core principles.</p>
+        
+        <p>That's where a well-structured shopping list becomes useful.</p>
+        
+        <p>Instead of guessing what to buy, this Mediterranean diet shopping list helps you stock your kitchen with ingredients that make everyday meals easier to prepare. It focuses on foods that are practical, widely available, and flexible enough to use in multiple recipes.</p>
+        
+        <p>Over time, having the right foods on hand reduces reliance on processed meals and makes healthy eating feel more natural.</p>
+        
+        <hr />
+        
+        <h2>How to Use This Mediterranean Shopping List</h2>
+        
+        <p>Before filling your cart, it helps to understand how this list is meant to be used.</p>
+        
+        <p>This is not a strict checklist where every item must be purchased. Instead, think of it as a framework that helps you build a balanced kitchen.</p>
+        
+        <p>A useful strategy is:</p>
+        
+        <ul>
+          <li>Choose several vegetables</li>
+          <li>Pick two or three protein sources</li>
+          <li>Select one or two whole grains</li>
+          <li>Add healthy fats</li>
+          <li>Include snacks made from whole foods</li>
+        </ul>
+        
+        <p>With this method, you'll always have ingredients ready to prepare Mediterranean-style meals without unnecessary stress. For a complete guide to the foods you should eat, our <a href="/mediterranean-diet/mediterranean-diet-food-list">Mediterranean Diet Food List</a> provides detailed information.</p>
+        
+        <hr />
+        
+        <h2>Vegetables to Add to Your Shopping Cart</h2>
+        
+        <p>Vegetables are the foundation of Mediterranean cooking. Most meals are built around them, which is why they should take up a significant portion of your grocery list.</p>
+        
+        <p>Rather than buying just one or two vegetables, aim for variety. Different colors often represent different nutrients, making meals more balanced and visually appealing.</p>
+        
+        <h3>Fresh Vegetables to Buy Regularly</h3>
+        
+        <h4>Leafy Greens:</h4>
+        
+        <ul>
+          <li>Spinach</li>
+          <li>Kale</li>
+          <li>Arugula</li>
+          <li>Romaine lettuce</li>
+        </ul>
+        
+        <h4>Mediterranean Favorites:</h4>
+        
+        <ul>
+          <li>Tomatoes</li>
+          <li>Zucchini</li>
+          <li>Eggplant</li>
+          <li>Bell peppers</li>
+          <li>Cucumbers</li>
+        </ul>
+        
+        <h4>Cooking Staples:</h4>
+        
+        <ul>
+          <li>Onions</li>
+          <li>Garlic</li>
+          <li>Carrots</li>
+          <li>Celery</li>
+        </ul>
+        
+        <h4>Cruciferous Vegetables:</h4>
+        
+        <ul>
+          <li>Broccoli</li>
+          <li>Cauliflower</li>
+          <li>Brussels sprouts</li>
+        </ul>
+        
+        <p>Keeping a variety of vegetables in your kitchen makes it easier to prepare salads, soups, roasted dishes, and side meals.</p>
+        
+        <hr />
+        
+        <h2>Fruits to Keep on Hand</h2>
+        
+        <p>Fruit plays an important role in Mediterranean eating patterns. It often replaces processed desserts and provides natural sweetness without refined sugar.</p>
+        
+        <p>When shopping for fruit, freshness matters more than variety. Choose fruits that are in season when possible.</p>
+        
+        <h3>Recommended Fruits</h3>
+        
+        <h4>Daily Options:</h4>
+        
+        <ul>
+          <li>Apples</li>
+          <li>Oranges</li>
+          <li>Bananas</li>
+          <li>Pears</li>
+        </ul>
+        
+        <h4>Mediterranean Favorites:</h4>
+        
+        <ul>
+          <li>Grapes</li>
+          <li>Figs</li>
+          <li>Pomegranates</li>
+          <li>Citrus fruits</li>
+        </ul>
+        
+        <h4>Snack-Friendly Fruits:</h4>
+        
+        <ul>
+          <li>Berries</li>
+          <li>Peaches</li>
+          <li>Melons</li>
+        </ul>
+        
+        <p>Buying fruit that is easy to grab and eat increases the likelihood of choosing healthier snacks.</p>
+        
+        <hr />
+        
+        <h2>Whole Grains That Support Balanced Meals</h2>
+        
+        <p>Whole grains provide long-lasting energy and help maintain fullness between meals.</p>
+        
+        <p>Unlike refined grains, whole grains digest more slowly and support stable blood sugar levels.</p>
+        
+        <h3>Whole Grains to Add to Your Pantry</h3>
+        
+        <ul>
+          <li>Brown rice</li>
+          <li>Oats</li>
+          <li>Quinoa</li>
+          <li>Whole wheat pasta</li>
+          <li>Barley</li>
+          <li>Farro</li>
+          <li>Bulgur</li>
+          <li>Couscous</li>
+        </ul>
+        
+        <p>Buying grains in bulk can be cost-effective and ensures you always have a reliable meal base available.</p>
+        
+        <hr />
+        
+        <h2>Legumes and Beans to Stock Regularly</h2>
+        
+        <p>Legumes are a cornerstone of Mediterranean cooking. They provide plant-based protein and help create satisfying meals without relying heavily on meat.</p>
+        
+        <p>They are also affordable and shelf-stable, making them practical for weekly meal planning.</p>
+        
+        <h3>Essential Legumes</h3>
+        
+        <ul>
+          <li>Lentils</li>
+          <li>Chickpeas</li>
+          <li>Black beans</li>
+          <li>Kidney beans</li>
+          <li>Cannellini beans</li>
+          <li>Split peas</li>
+        </ul>
+        
+        <p>Canned legumes can be convenient, but dried versions often provide better value and longer storage life.</p>
+        
+        <hr />
+        
+        <h2>Healthy Fats to Prioritize</h2>
+        
+        <p>Healthy fats are one of the defining features of Mediterranean cooking.</p>
+        
+        <p>Rather than eliminating fats, this diet focuses on using better-quality sources in moderate amounts.</p>
+        
+        <h3>Must-Have Healthy Fats</h3>
+        
+        <ul>
+          <li>Extra virgin olive oil</li>
+          <li>Olives</li>
+          <li>Nuts (almonds, walnuts, pistachios)</li>
+          <li>Seeds (sunflower, pumpkin, chia)</li>
+          <li>Avocados</li>
+        </ul>
+        
+        <p>Olive oil is particularly important. It is commonly used for cooking, dressing salads, and finishing dishes.</p>
+        
+        <hr />
+        
+        <h2>Protein Sources to Include in Your Weekly Shopping</h2>
+        
+        <p>Protein helps maintain muscle mass and supports fullness after meals.</p>
+        
+        <p>Mediterranean diets rely on a mix of plant-based and lean animal proteins.</p>
+        
+        <h3>Seafood and Fish</h3>
+        
+        <ul>
+          <li>Salmon</li>
+          <li>Sardines</li>
+          <li>Tuna</li>
+          <li>Mackerel</li>
+          <li>Shrimp</li>
+        </ul>
+        
+        <p>Seafood is typically consumed multiple times per week in Mediterranean-style eating.</p>
+        
+        <h3>Poultry</h3>
+        
+        <ul>
+          <li>Chicken</li>
+          <li>Turkey</li>
+        </ul>
+        
+        <p>Poultry is used in moderation and often paired with vegetables.</p>
+        
+        <h3>Eggs</h3>
+        
+        <ul>
+          <li>Chicken eggs</li>
+          <li>Cage-free or organic eggs (optional preference)</li>
+        </ul>
+        
+        <p>Eggs are versatile and easy to prepare.</p>
+        
+        <h3>Dairy Products</h3>
+        
+        <p>Mediterranean diets include moderate amounts of dairy, particularly fermented options.</p>
+        
+        <p>Recommended choices:</p>
+        
+        <ul>
+          <li>Greek yogurt</li>
+          <li>Plain yogurt</li>
+          <li>Feta cheese</li>
+          <li>Parmesan cheese</li>
+        </ul>
+        
+        <p>These products provide protein and calcium.</p>
+        
+        <hr />
+        
+        <h2>Pantry Staples That Make Cooking Easier</h2>
+        
+        <p>Certain ingredients help transform simple foods into flavorful meals.</p>
+        
+        <p>Keeping these items available reduces the need for processed sauces or pre-made meals.</p>
+        
+        <h3>Mediterranean Pantry Essentials</h3>
+        
+        <ul>
+          <li>Garlic</li>
+          <li>Onion powder</li>
+          <li>Dried oregano</li>
+          <li>Basil</li>
+          <li>Thyme</li>
+          <li>Rosemary</li>
+          <li>Black pepper</li>
+          <li>Sea salt</li>
+          <li>Vinegar</li>
+          <li>Lemon juice</li>
+        </ul>
+        
+        <p>Herbs and spices add depth of flavor without adding unnecessary calories.</p>
+        
+        <hr />
+        
+        <h2>Snacks to Keep at Home</h2>
+        
+        <p>Healthy snacks help prevent overeating during meals.</p>
+        
+        <p>Mediterranean-style snacks are usually simple and minimally processed.</p>
+        
+        <h3>Smart Snack Options</h3>
+        
+        <ul>
+          <li>Fresh fruit</li>
+          <li>Mixed nuts</li>
+          <li>Greek yogurt</li>
+          <li>Hummus</li>
+          <li>Vegetable sticks</li>
+          <li>Olives</li>
+        </ul>
+        
+        <p>Keeping nutritious snacks visible increases the likelihood of making healthier choices.</p>
+        
+        <hr />
+        
+        <h2>Foods to Limit When Shopping</h2>
+        
+        <p>Knowing what to avoid is just as important as knowing what to buy.</p>
+        
+        <p>Highly processed foods often interfere with Mediterranean-style eating habits.</p>
+        
+        <h3>Limit These Foods</h3>
+        
+        <ul>
+          <li>Sugary cereals</li>
+          <li>Packaged snacks</li>
+          <li>Processed meats</li>
+          <li>Sugary beverages</li>
+          <li>Refined white bread</li>
+          <li>Frozen processed meals</li>
+        </ul>
+        
+        <p>Reducing these items creates space in your kitchen for healthier alternatives.</p>
+        
+        <hr />
+        
+        <h2>Sample 1-Week Mediterranean Shopping List</h2>
+        
+        <p>This sample list shows what a typical weekly shopping trip might look like.</p>
+        
+        <p>It helps translate theory into real purchasing decisions.</p>
+        
+        <h3>Fresh Produce</h3>
+        
+        <ul>
+          <li>Spinach</li>
+          <li>Tomatoes</li>
+          <li>Zucchini</li>
+          <li>Bell peppers</li>
+          <li>Cucumbers</li>
+          <li>Onions</li>
+          <li>Garlic</li>
+          <li>Carrots</li>
+          <li>Apples</li>
+          <li>Oranges</li>
+          <li>Berries</li>
+        </ul>
+        
+        <h3>Proteins</h3>
+        
+        <ul>
+          <li>Salmon</li>
+          <li>Chicken breast</li>
+          <li>Eggs</li>
+          <li>Greek yogurt</li>
+          <li>Chickpeas</li>
+          <li>Lentils</li>
+        </ul>
+        
+        <h3>Grains</h3>
+        
+        <ul>
+          <li>Brown rice</li>
+          <li>Quinoa</li>
+          <li>Whole wheat pasta</li>
+          <li>Oats</li>
+        </ul>
+        
+        <h3>Healthy Fats</h3>
+        
+        <ul>
+          <li>Extra virgin olive oil</li>
+          <li>Walnuts</li>
+          <li>Almonds</li>
+          <li>Avocados</li>
+        </ul>
+        
+        <h3>Pantry Items</h3>
+        
+        <ul>
+          <li>Olives</li>
+          <li>Dried herbs</li>
+          <li>Vinegar</li>
+          <li>Lemon juice</li>
+        </ul>
+        
+        <p>This list supports several meals throughout the week.</p>
+        
+        <hr />
+        
+        <h2>Budget-Friendly Mediterranean Shopping Tips</h2>
+        
+        <p>Many people assume Mediterranean eating is expensive, but it doesn't have to be.</p>
+        
+        <p>Simple strategies help reduce costs.</p>
+        
+        <ul>
+          <li>Buy seasonal produce</li>
+          <li>Choose store-brand whole grains</li>
+          <li>Purchase dried beans in bulk</li>
+          <li>Limit processed foods</li>
+          <li>Use leftovers creatively</li>
+        </ul>
+        
+        <p>These small adjustments make Mediterranean eating more affordable.</p>
+        
+        <hr />
+        
+        <h2>How to Shop Efficiently for Mediterranean Meals</h2>
+        
+        <p>Shopping without a plan often leads to wasted food.</p>
+        
+        <p>Helpful shopping habits include:</p>
+        
+        <ul>
+          <li>Creating a weekly meal plan</li>
+          <li>Checking pantry items before shopping</li>
+          <li>Sticking to the outer aisles of the store</li>
+          <li>Buying versatile ingredients</li>
+          <li>Avoiding impulse purchases</li>
+        </ul>
+        
+        <p>These habits improve consistency and reduce food waste.</p>
+        
+        <hr />
+        
+        <h2>How This Shopping List Supports Long-Term Success</h2>
+        
+        <p>Many diets fail not because of motivation, but because the right foods aren't available at home.</p>
+        
+        <p>When kitchens are stocked with healthy ingredients:</p>
+        
+        <ul>
+          <li>Meals become easier to prepare</li>
+          <li>Fast-food reliance decreases</li>
+          <li>Healthy habits become automatic</li>
+        </ul>
+        
+        <p>This preparation creates long-term stability rather than short-term change.</p>
+        
+        <hr />
+        
+        <h2>Final Thoughts</h2>
+        
+        <p>A Mediterranean diet shopping list is more than a grocery guide—it's a tool that helps transform daily habits. Having the right ingredients available makes cooking simpler, reduces stress, and supports healthier choices throughout the week.</p>
+        
+        <p>Over time, shopping becomes more intuitive. You begin to recognize which ingredients you use most often and which meals fit your routine best. This gradual learning process is what makes Mediterranean-style eating sustainable for the long term.</p>
+        
+        <p>For a structured approach to meal planning with these ingredients, check out our <a href="/mediterranean-diet/mediterranean-diet-meal-plan">7-Day Mediterranean Diet Meal Plan</a>.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

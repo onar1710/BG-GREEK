@@ -1,0 +1,920 @@
+{
+  "generado_en": "2026-04-26T16:14:13.569Z",
+  "total_fuentes": 9,
+  "instrucciones_para_ia": [
+    "Usa este JSON como base para crear un artículo original.",
+    "Analiza los títulos, subtítulos y párrafos de cada fuente.",
+    "Crea contenido nuevo inspirado en estas fuentes, no copies textualmente.",
+    "Mantén la estructura H1 > H2 > H3 para mejor SEO.",
+    "El artículo debe tener introducción, desarrollo y conclusión."
+  ],
+  "fuentes": [
+    {
+      "url": "https://souvlakiforthesoul.com/traditional-greek-recipes",
+      "titulo": "Traditional Greek Food Recipes - Souvlaki For The SoulCook TimeCook TimeCook TimeCook TimeCook TimeCook TimeCook TimeCook Time",
+      "descripcion": "Discover authentic Greek recipes passed down through generations. From spanakopita to tzatziki and succulent lamb dishes, savor the taste of Greece!",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "Traditional Greek Food Recipes & Greek Cuisine"
+        ],
+        "h2": [
+          "ICONIC",
+          "Prawn Saganaki",
+          "DELICIOUS GREEK DIPS",
+          "CLASSIC OIL BRAISED DISHES - 'LADERA'",
+          "Souvlaki - a Guide to Greece's Iconic Street Food",
+          "TOP 10 GREEK FOOD RECIPES",
+          "ALL TRADITIONAL GREEK RECIPES"
+        ],
+        "h3": []
+      },
+      "parrafos": [
+        "Discover traditional Greek food recipes passed down through generations.",
+        "Here you'll find the classics such as spanakopita - made by my own mother.",
+        "The iconic tzatziki is also featured because tzatziki is life. Also, let's not forget the classic makaronia me kima (Greek spaghetti with a meat sauce).",
+        "And of course, there's the eternally famous Greek roast lamb.",
+        "If you have a sweet tooth, let me tempt you with my kourabiedes - Greek butter cookies and my melomakarona - Greek honey cookies.",
+        "Souvlaki is more than just skewered meat-it's a taste of Greece itself. Learn its history, serving styles, and how to make authentic souvlaki at home."
+      ],
+      "listas": [
+        [
+          "Greek Appetizers",
+          "Greek Main Dishes",
+          "Greek Side Dishes",
+          "Greek Desserts"
+        ],
+        [
+          "Authentic Greek TzatzikiCook Time4 Hours 15 Minutes",
+          "Melitzanosalata Recipe (Greek Eggplant Dip)Cook Time1 Hours 10 Minutes",
+          "Taramasalata Recipe (Greek Fish Roe Dip)Cook Time20 Minutes",
+          "Htipiti - Greek Red Pepper and Feta DipCook Time30 Minutes"
+        ],
+        [
+          "Briam (Greek Roasted Vegetables)Cook Time1 Hours 20 Minutes",
+          "Spanakorizo - Greek Spinach RiceCook Time1 Hours",
+          "Arakas Latheros (Greek Peas With Potatoes)Cook Time45 Minutes",
+          "Greek Cauliflower (Kounoupidi Kapama)Cook Time45 Minutes"
+        ],
+        [
+          "Melopita | Crustless Greek Honey & Cheese Pie",
+          "Prawn Saganaki",
+          "Galatopita - Greek Milk Pie",
+          "Rizogalo - Greek Rice Pudding",
+          "Kolokithopita - Greek Pumpkin Pie",
+          "Portokalopita - Greek Orange Cake",
+          "Keftedes - Greek Meatballs",
+          "Psarosoupa- Greek Style Fish Soup",
+          "Giouvarlakia - Greek Meatball Soup",
+          "Ladenia - With Heirloom Tomatoes"
+        ],
+        [
+          "Maroulosalata (Greek Lettuce Salad)",
+          "Ladolemono Recipe: Authentic Greek Olive Oil Lemon Sauce",
+          "Greek Pita Bread",
+          "Greek Lemon Rice Recipe",
+          "Greek Bread Recipe (Horiatiko Psomi)",
+          "Strapatsada (Greek Scrambled Eggs / Kagianas)",
+          "Biftekia (Greek Burgers)",
+          "Tiropitakia (Greek Cheese Pies)",
+          "Greek Biscotti (Paximadia)",
+          "Ladokouloura (Greek Olive Oil Cookies)",
+          "Beef Stifado (Greek Beef Stew)",
+          "What is Souvlaki? A Guide to Greece’s Iconic Street Food",
+          "25 Traditional Vegan Greek Recipes",
+          "Lagana - Traditional Greek Flatbread Recipe",
+          "Easy Cucumber and Tomato Greek Salad",
+          "Greek Cabbage Salad (Lahanosalata)",
+          "Makaronia Me Kima (Greek Spaghetti With a Meat Sauce)",
+          "Koulourakia (Greek Easter Cookies)",
+          "Greek Halva Recipe (Semolina Pudding)",
+          "Vasilopita (Greek New Years Cake)",
+          "Melomakarona Recipe (Greek Christmas Honey Cookies)",
+          "Easy Skordalia (with walnuts)",
+          "Greek Slow Roasted Lamb",
+          "Tsoureki - Greek Easter Bread",
+          "Patates Sto Fourno (Roasted Greek Potatoes)",
+          "Kourabiedes - Greek Butter Cookies",
+          "Hortopita - Wild Greens Pie",
+          "Baked Feta",
+          "Greek Easter Eggs",
+          "Leek and Cheese Pie",
+          "Greek Lentil Soup - \"Fakes\"",
+          "Fasolakia",
+          "Braised Okra",
+          "Saganaki",
+          "Homemade Spanakopita",
+          "Koulouria-Sesame Bread Rings",
+          "Greek Salad - a Guide to Making This Classic",
+          "Rack of Lamb - Greek Style",
+          "Milopita - Greek Apple Cake",
+          "Tahini Cake Recipe",
+          "Swordfish Souvlaki",
+          "Phyllo and Sesame Pies"
+        ]
+      ],
+      "total_parrafos": 6,
+      "total_palabras": 107
+    },
+    {
+      "url": "https://realgreekrecipes.com",
+      "titulo": "Healthy And Traditional Greek Recipes - Real Greek Recipes",
+      "descripcion": "Explore the health benefits of Greek Cooking with our simple, homemade Greek dishes. Cooked using fresh ingredients & whole foods.",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Latest",
+          "Find what you're looking for:",
+          "Puff Pastry Spinach & Feta Pie",
+          "Soups & Stews",
+          "reader favorites",
+          "Greek Desserts",
+          "Baked Yums"
+        ],
+        "h3": []
+      },
+      "parrafos": [
+        "This Puff pastry spinach and feta pie skips the phyllo and features a truly creamy filling and a deliciously flaky pastry!",
+        "\"This soup quickly moved up the ranks of our favorite soups. It was so bright and comforting. It’s earned a spot in our regular rotation of meals!\" - Abby",
+        "\"I made this dish last night, and it was delicious. We loved it. Thanks for the recipe. It will immediately go in my \"Best recipes\" folder!\" - Mel",
+        "I'm Fotini and I'm so excited you're here. Hope you enjoy my Greek recipes and have fun cooking them! If you want to know more about me click here ⟶"
+      ],
+      "listas": [
+        [
+          "Appetizers & Sides",
+          "Dips & Sauces",
+          "Main Dishes",
+          "Popular Greek Food"
+        ],
+        [
+          "Mussels In Tomato Sauce (quick and easy!)",
+          "Codfish Stew with Tomato and Greens",
+          "Chicken with Peas Stew (Kotopoulo Me Araka)",
+          "Greek Mushroom Stew (Mushroom Stifado)",
+          "Shrimp Orzotto (Saucy, Creamy Shrimp Orzo)",
+          "Chickpea Spinach Soup"
+        ],
+        [
+          "Appetizers & Sides",
+          "Dips & Sauces",
+          "Pies & Breads",
+          "Main Dishes",
+          "Soups & Stews",
+          "Popular Greek Food"
+        ],
+        [
+          "Greek Pork Stew with Leeks, Egg & Lemon",
+          "Easy Meatball Soup With Rice (Youvarlakia Avgolemono)",
+          "Beef Stifado (Greek beef onion stew)",
+          "Greek Beef Stew In Tomato Sauce (Kokkinisto)"
+        ],
+        [
+          "Easy Baklava Cheesecake Recipe",
+          "Greek Baklava Recipe",
+          "Honey Lemon Cake (with filo and yogurt)",
+          "Orange Semolina Cake (with yogurt)"
+        ],
+        [
+          "Crustless Pumpkin Pie with Feta (Batzina)",
+          "Puff Pastry Spinach and Feta Pie (Spanakopita)",
+          "Crustless Cheese Pie (with Feta and Yogurt)",
+          "Traditional Spanakopita Recipe (with homemade phyllo)"
+        ]
+      ],
+      "total_parrafos": 4,
+      "total_palabras": 108
+    },
+    {
+      "url": "https://katerinaskouzina.com/index.html",
+      "titulo": "Katerina's Kouzina - Authentic Greek Recipes and more",
+      "descripcion": "Authentic Greek Recipes & more | Vegetarian, Fish, Meat, Desserts, Drinks, Christmas recipes | The fresh taste of a Greek salad, the smell of moussaka and the joy of tzatziki on toasted bread. Don’t you wish you could take a piece of Greece with you after your holiday there? You can if you visit one of my Greek cooking workshops.",
+      "autor": "Katerina's Kouzina",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "KATERINA'S KOUZINA RECIPES",
+          "Latest Blog News"
+        ],
+        "h3": [
+          "ABOUT KATERINA",
+          "Vegetarian Recipes",
+          "fish Recipes",
+          "Meat Recipes",
+          "Desserts Recipes",
+          "Drinks Recipes",
+          "Christmas Recipes",
+          "Greek CookingWorkshop",
+          "Welcome to Odyssey Cooking Class",
+          "Subscribe to our Newsletter for latest news."
+        ]
+      },
+      "parrafos": [
+        "Hello! My name is Katerina Sakelliou and I am writing to you from the beautiful island of Poros, where I was born. On this blog I will share with you my home, the Odyssey, my food and favorite recipes. I will also have guest bloggers who will be joining me on Poros and who will share our Greek adventures. So put your apron on, get the pots and pans out and start cooking!",
+        "The fresh taste of a Greek salad, the smell of moussaka and the joy of tzatziki on toasted bread. Don’t you wish you could take a piece of Greece with you after your holiday there? You can if you visit one of my Greek cooking workshops.",
+        "At the Odyssey, we have a secret belief: we don’t just offer a place to stay; we offer a place to become...",
+        "The blue waters of the Saronic are changing, and our local community is taking action...",
+        "The dust has settled, the last of the beautiful chaos has cleared, and I’m sitting here at Odyssey Farm,...",
+        "The LALERI Food Festival is now a three-day event, running from Friday, November 21st to Sunday, November 23rd!...",
+        "The best dreams happen when you are awake",
+        "*By subscribing to our newsletter, you are accepting our privacy policy."
+      ],
+      "listas": [
+        [
+          "Start to Enjoy unique flavours Authentic Greek Recipes & more... Get Started Now",
+          "Great tastes to discover Authentic Greek Recipes & more... Get Started Now",
+          "Finally... it's cooking time At Katerina's Kouzina! Get Started Now"
+        ],
+        [
+          "Katerina",
+          "04.04.2026"
+        ],
+        [
+          "Katerina",
+          "23.12.2025"
+        ],
+        [
+          "Katerina",
+          "27.11.2025"
+        ],
+        [
+          "Katerina",
+          "08.11.2025"
+        ]
+      ],
+      "total_parrafos": 8,
+      "total_palabras": 212
+    },
+    {
+      "url": "https://miakouppa.com/traditional-greek-recipes",
+      "titulo": "Traditional Greek recipes - Mia Kouppa, Greek cookingToggle Menu CloseSearch",
+      "descripcion": "Here is a list of 10 traditional Greek recipes for main meals for anyone looking to learn more about Greek cuisine and cooking.",
+      "autor": "miakouppa",
+      "fecha": "2021-06-22T23:18:56+00:00",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Ten Traditional Greek Recipes for main meals for you to enjoy:",
+          "1. Lahanodolmades (Cabbage rolls with an egg lemon sauce)",
+          "2. Moussaka",
+          "3. Roast chicken with Greek-style potatoes",
+          "4. Youvetsi with chicken",
+          "5. Veal kokkinisto with rice",
+          "6. Cod and skordalia",
+          "7. Yemista",
+          "8. Black-eyed peas and spinach",
+          "9. Pastitsio",
+          "10. Biftekia with roasted lemon potatoes",
+          "14 Comments"
+        ],
+        "h3": [
+          "Leave a Reply Cancel reply"
+        ]
+      },
+      "parrafos": [
+        "A compilation of 10 traditional Greek meals for anyone interested in cooking Greek food.",
+        "Παραδοσιακές ελληνικές συνταγές. Anyone interested in learning more about Greek cooking and traditional Greek recipes will welcome this post! We’ve compiled a selection of traditional Greek foods which go beyond the better known, and amazing moussaka and pastitsio (don’t worry, we’ve included those too!). We hope that this will help inspire you to make Greek main meals that you may not have heard of, but that we think you will certainly enjoy.",
+        "Traditional Greek recipes are very regional; depending upon what area of Greece you are living and eating in, recipes will vary. Our parents are from the Peloponnese, Messinia to be more exact. So, some of these recipes, and their specific preparation are specific to that area, and to our family. Some of these recipes are also what we would consider Easy Greek Recipes. We hope that you will enjoy them as much as we do!",
+        "So, here we go, 10 of our most popular traditional Greek recipes for main meals. If you are looking for more delicious meals, along with an assortment of mezes and desserts, be sure to check out our Recipe List.",
+        "These cabbage rolls (or lahanodolmades in Greek) are sure to convert anyone who thinks that they hate cabbage into cabbage lovers. Filled with a delicate and delicious mixture of ground meat, rice and herbs, these cabbage rolls are light, but satisfying. We love to serve them with the rich and tangy egg lemon sauce that is so popular in Greek cooking. Find the recipe for our cabbage rolls with egg lemon sauce by clicking here.",
+        "Everyone probably knows moussaka, but not everyone has felt daring enough to make it themselves. That is really too bad because although time-consuming, our moussaka recipe is easy to follow and fail-proof. This meal of layered eggplant, potatoes, meat sauce and a topping of creamy béchamel sauce is a special occasion meal that all will love. Because we roast our eggplant and prepare our béchamel with olive oil, the result is a moussaka which is light and absolutely delicious. Find the recipe for our moussaka by clicking here.",
+        "Chicken and potatoes is not in and of itself a Greek meal; most families and cultures have a recipe for this classic and simple meal. What makes our recipe Greek however is the reliance on herbs such as oregano and paprika, the liberal use of olive oil, and of course the lemon roasted potatoes that are as important to this meal as the chicken is. Read all about our unique cooking technique and prepare to enjoy the best roast chicken and Greek-style potatoes you have every had! Find the recipe for our roast chicken with Greek-style potatoes by clicking here.",
+        "Classic Greek comfort food! Youvetsi is an oven baked dish which combines protein (in this case chicken thighs) with orzo, all of which is flavoured with seasonings and baked in a rich tomato sauce. There is something absolutely soothing about this Greek favourite. Youvetsi with chicken is the kind of meal you would expect to be served by a Greek yiayia (grandmother) along with a hunk of fresh bread and a lovely Greek village salad. This is humble food that is just amazing. Find the recipe for our youvetsi with chicken by clicking here.",
+        "There is a whole category of traditional Greek recipes called kokkinista. These meals are basically vegetables or animal protein slow cooked in a rich tomato sauce. The result is a flavourful and rich meal that is prepared with only a few ingredients. A classic version of kokkinisto is this one; veal kokkinisto served with plain white rice. Our parents loves to serve their rice in a kouppa, or cup, making for a fancy presentation. Find the recipe for our veal kokkinisto with rice by clicking here.",
+        "This is a meal that is often prepared on Greek Independence Day (March 25th) and Palm Sunday, but it can certainly be enjoyed throughout the year. The use of salted cod means that even when fresh cod is not easily available, this is a meal which can be easily prepared – it just requires some pre-planning so that you can soak the cod and remove the excess salt over a few days. Skordalia is a garlic mashed potato spread that pair just perfectly with the fried cod. This is definitely a recipe that you want to try! Find the recipe for our cod and skordalia by clicking here.",
+        "A vegan meal that even meat-lovers will enjoy. Our recipe for stuffed vegetables is simply amazing. Peppers, tomatoes, zucchini and eggplant are stuffed with a rice filling replete with herbs and vegetables. There is no better way to enjoy summer fresh vegetables than with yemista. The best part is that you can bake a huge tray of yemista and enjoy them for days – they make great leftovers! Our recipe includes lots of helpful hints to ensure that you make the best yemista you have every tasted! Find the recipe for our yemista by clicking here.",
+        "Another amazing vegan option, black-eyed peas and spinach is a regional dish found in the Messinia, Peloponnese. This is a hearty and luxurious meal that comes together easily, inexpensively and with very few ingredients. You’ll be amazing at how rich and delicious it is. We can almost guarantee that our recipe for black-eyed peas and spinach will quickly become a favourite. Find the recipe for our black-eyed peas and spinach by clicking here.",
+        "A classic Greek meal that is often (unfortunately we think) referred to as Greek lasagna. Lasagna is great, but pastitsio is its own thing! Thick noodles layered with the most amazing meat sauce and topped with a creamy béchamel, pastitsio is everyone’s favourite meal. We think that you will love our family recipe for pastitsio; just like with our moussaka, the béchamel is made light by using olive oil and the meat sauce is phenomenal. Although this is an impressive dish, making pastitsio is actually pretty easy. Find the recipe for our pastitsio by clicking here.",
+        "This is an amazing Greek recipe! Biftekia are basically oval shaped hamburgers (or elongated meatballs) which are flavoured with onion, herbs and other great stuff. They are lightly fried and then finished in the oven alongside some roasted lemon potatoes. This is the perfect meal for kids and adults hungry for something simple yet delicious. We would often enjoy this meal after a day at the beach in Greece. Served with a fresh maroulosalata, life was definitely good! Find the recipe for our biftekia with roasted lemon potatoes by clicking here.",
+        "We love hearing from you! If you have made our recipes, or if you have a question or comment, or simply want to say Hi!, please leave a comment below!",
+        "Thanks Dorothy! We figured it would be fun to put together some of our favourite meals 🙂 xox Helen & Billie",
+        "I love Spanakopita, and I am certain you have a wonderful recipe for it! Could you please share it? Many thanks.",
+        "Hi Martha!! Thank you for reaching out!! We actually have several different recipes for spanakopita on our website. Some vegan, some with homemade phyllo, another with store bought phyllo…something for everyone 🙂 To find our recipes go to our website Home page and either enter spanakopita into the Search bar (top right) or go to our Recipe List and scroll through – you will find our Spanakopita recipes under the category Meze / Appetizers. Hope that is helpful!! Let us know if you need anything further xoxo Helen & Billie",
+        "Hello Martha, Thank you for all your lovely recipes….I am thrilled to have found you! Many many moons ago when I was 18-20 I lived in Greece and ate many wonderful recipes made by my friends mother ….they were very nutritious ,….and hey presto you have several of these recipes …I’m so looking forward to making them…..I have always cooked Greek recipes but hankered for these family recipes but I couldn’t remember what they were called…",
+        "Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie",
+        "These traditional recipes are some of my favorite go-to dishes. Kokkanisto is one of my favorite things to eat during the winter!",
+        "Thanks Nick!! Great Greek staples! Can’t go wrong 🙂 xoxo Helen & Billie",
+        "my dad came from gargalianoi and these were the foods of my childhood. I followed his footsteps and even today serve my rice from an oiled cup. γεια σαζ παιδια!",
+        "Hi Ioanna, Love that!! The rice always tasted better when pretty on the plate! So happy that our recipes remind you of your childhood, and your dad 🙂 xoxo Helen & Billie",
+        "So do we 🙂 Hope you find many recipes to love here with us! xoxo Helen & Billie",
+        "My half-Greek wife does not cook. What do you recommend for beginners?",
+        "Hi Dioynisios! Thank you for reaching out! We have several traditional Greek recipes that are just perfect for beginner cooks! We write all our recipes as clearly as possible, taking nothing for granted, so that even someone new in the kitchen knows what to do! One of use has a friend who never cooks, but he tried out our lentil soup (fakes) and our chicken with green peas. They were a hit! Perhaps you can start with those too! Let us know if you have any questions, and thanks for being here with us! xoxo Helen & Billie",
+        "Your email address will not be published. Required fields are marked *",
+        "Save my name, email, and website in this browser for the next time I comment."
+      ],
+      "listas": [
+        [
+          "Facebook696",
+          "Twitter",
+          "Pinterest140"
+        ],
+        [
+          "What a lovely sampler! Reply Thanks Dorothy! We figured it would be fun to put together some of our favourite meals 🙂 xox Helen & Billie Reply",
+          "Thanks Dorothy! We figured it would be fun to put together some of our favourite meals 🙂 xox Helen & Billie Reply",
+          "I love Spanakopita, and I am certain you have a wonderful recipe for it! Could you please share it? Many thanks. Reply Hi Martha!! Thank you for reaching out!! We actually have several different recipes for spanakopita on our website. Some vegan, some with homemade phyllo, another with store bought phyllo…something for everyone 🙂 To find our recipes go to our website Home page and either enter spanakopita into the Search bar (top right) or go to our Recipe List and scroll through – you will find our Spanakopita recipes under the category Meze / Appetizers. Hope that is helpful!! Let us know if you need anything further xoxo Helen & Billie Reply Hello Martha, Thank you for all your lovely recipes….I am thrilled to have found you! Many many moons ago when I was 18-20 I lived in Greece and ate many wonderful recipes made by my friends mother ….they were very nutritious ,….and hey presto you have several of these recipes …I’m so looking forward to making them…..I have always cooked Greek recipes but hankered for these family recipes but I couldn’t remember what they were called… Reply Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie",
+          "Hi Martha!! Thank you for reaching out!! We actually have several different recipes for spanakopita on our website. Some vegan, some with homemade phyllo, another with store bought phyllo…something for everyone 🙂 To find our recipes go to our website Home page and either enter spanakopita into the Search bar (top right) or go to our Recipe List and scroll through – you will find our Spanakopita recipes under the category Meze / Appetizers. Hope that is helpful!! Let us know if you need anything further xoxo Helen & Billie Reply",
+          "Hello Martha, Thank you for all your lovely recipes….I am thrilled to have found you! Many many moons ago when I was 18-20 I lived in Greece and ate many wonderful recipes made by my friends mother ….they were very nutritious ,….and hey presto you have several of these recipes …I’m so looking forward to making them…..I have always cooked Greek recipes but hankered for these family recipes but I couldn’t remember what they were called… Reply Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie",
+          "Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie",
+          "These traditional recipes are some of my favorite go-to dishes. Kokkanisto is one of my favorite things to eat during the winter! Reply Thanks Nick!! Great Greek staples! Can’t go wrong 🙂 xoxo Helen & Billie Reply",
+          "Thanks Nick!! Great Greek staples! Can’t go wrong 🙂 xoxo Helen & Billie Reply",
+          "my dad came from gargalianoi and these were the foods of my childhood. I followed his footsteps and even today serve my rice from an oiled cup. γεια σαζ παιδια! Reply Hi Ioanna, Love that!! The rice always tasted better when pretty on the plate! So happy that our recipes remind you of your childhood, and your dad 🙂 xoxo Helen & Billie Reply",
+          "Hi Ioanna, Love that!! The rice always tasted better when pretty on the plate! So happy that our recipes remind you of your childhood, and your dad 🙂 xoxo Helen & Billie Reply",
+          "I love Greek Food. Reply So do we 🙂 Hope you find many recipes to love here with us! xoxo Helen & Billie Reply",
+          "So do we 🙂 Hope you find many recipes to love here with us! xoxo Helen & Billie Reply",
+          "I love Greek food. My half-Greek wife does not cook. What do you recommend for beginners? Hungry husband in CA! Reply Hi Dioynisios! Thank you for reaching out! We have several traditional Greek recipes that are just perfect for beginner cooks! We write all our recipes as clearly as possible, taking nothing for granted, so that even someone new in the kitchen knows what to do! One of use has a friend who never cooks, but he tried out our lentil soup (fakes) and our chicken with green peas. They were a hit! Perhaps you can start with those too! Let us know if you have any questions, and thanks for being here with us! xoxo Helen & Billie Reply",
+          "Hi Dioynisios! Thank you for reaching out! We have several traditional Greek recipes that are just perfect for beginner cooks! We write all our recipes as clearly as possible, taking nothing for granted, so that even someone new in the kitchen knows what to do! One of use has a friend who never cooks, but he tried out our lentil soup (fakes) and our chicken with green peas. They were a hit! Perhaps you can start with those too! Let us know if you have any questions, and thanks for being here with us! xoxo Helen & Billie Reply"
+        ],
+        [
+          "Thanks Dorothy! We figured it would be fun to put together some of our favourite meals 🙂 xox Helen & Billie Reply"
+        ],
+        [
+          "Hi Martha!! Thank you for reaching out!! We actually have several different recipes for spanakopita on our website. Some vegan, some with homemade phyllo, another with store bought phyllo…something for everyone 🙂 To find our recipes go to our website Home page and either enter spanakopita into the Search bar (top right) or go to our Recipe List and scroll through – you will find our Spanakopita recipes under the category Meze / Appetizers. Hope that is helpful!! Let us know if you need anything further xoxo Helen & Billie Reply",
+          "Hello Martha, Thank you for all your lovely recipes….I am thrilled to have found you! Many many moons ago when I was 18-20 I lived in Greece and ate many wonderful recipes made by my friends mother ….they were very nutritious ,….and hey presto you have several of these recipes …I’m so looking forward to making them…..I have always cooked Greek recipes but hankered for these family recipes but I couldn’t remember what they were called… Reply Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie",
+          "Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie"
+        ],
+        [
+          "Hi Angela! We are thrilled that you have found us! Enjoy the recipes and let us know if you have any questions! Welcome to our Mia Kouppa community 🙂 xoxo Helen & Billie"
+        ],
+        [
+          "Thanks Nick!! Great Greek staples! Can’t go wrong 🙂 xoxo Helen & Billie Reply"
+        ],
+        [
+          "Hi Ioanna, Love that!! The rice always tasted better when pretty on the plate! So happy that our recipes remind you of your childhood, and your dad 🙂 xoxo Helen & Billie Reply"
+        ],
+        [
+          "So do we 🙂 Hope you find many recipes to love here with us! xoxo Helen & Billie Reply"
+        ],
+        [
+          "Hi Dioynisios! Thank you for reaching out! We have several traditional Greek recipes that are just perfect for beginner cooks! We write all our recipes as clearly as possible, taking nothing for granted, so that even someone new in the kitchen knows what to do! One of use has a friend who never cooks, but he tried out our lentil soup (fakes) and our chicken with green peas. They were a hit! Perhaps you can start with those too! Let us know if you have any questions, and thanks for being here with us! xoxo Helen & Billie Reply"
+        ]
+      ],
+      "total_parrafos": 29,
+      "total_palabras": 1630
+    },
+    {
+      "url": "https://www.mygreekdish.com",
+      "titulo": "MyGreekDish | Authentic, traditional, locally sourced Greek recipes and nutritional advice.",
+      "descripcion": "Looking for authentic, traditional and original Greek recipes and nutritional advice? Browse our collection of hundreds, locally sourced, tried and tested Greek recipes with step by step instructions here.",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "My favourite & recent recipes"
+        ],
+        "h3": [
+          "Traditional Greek Baklava Recipe with Walnuts and Honey",
+          "Traditional Moussaka recipe with eggplants (aubergines) and potatoes",
+          "Greek Pastitsio recipe (Greek Lasagna with Béchamel)",
+          "My most popular Greek recipes",
+          "The easiest homemade Pita Bread recipe!",
+          "Lamb Kleftiko Recipe (Greek Lamb Cooked In Parchment Paper)",
+          "Marinated Greek Lamb Souvlaki recipe (Skewers) with Pita and Tzatziki",
+          "Greek Dolmades recipe (Stuffed Vine/ Grape Leaves Dolmathes)",
+          "Beef Stifado recipe (Greek beef stew)",
+          "Crispiest Greek Lemon Potatoes Recipe (Patates Lemonates)",
+          "Saganaki recipe (Pan-seared Greek cheese appetizer)",
+          "Greek Chicken Souvlaki recipe (Skewers) with Tzatziki",
+          "Loukoumades recipe (Greek Donuts with Honey and Walnuts)",
+          "Traditional Moussaka recipe with eggplants (aubergines) and potatoes",
+          "Greek Pastitsio recipe (Greek Lasagna with Béchamel)",
+          "Traditional Greek Galaktoboureko recipe (Greek Custard Pie with Syrup)",
+          "Greek baklava rolls recipe (Saragli)",
+          "Marinated Greek Beef Souvlaki Skewers (Beef Kabobs) recipe",
+          "Chocolate Cake Greek style (Sokolatopita)",
+          "Spanakopita recipe with homemade phyllo (Authentic Greek spinach pie)",
+          "Mini Spanakopita Triangles Recipe (Spanakopitakia / Greek spinach triangles)",
+          "Greek Ekmek Kataifi recipe (Custard and whipped cream pastry with syrup)",
+          "Marinated Greek Lamb Chops with Roast Potatoes (Paidakia)",
+          "Delicious Briam recipe (Greek mixed Roasted Vegetables)",
+          "Homemade Kataifi recipe!",
+          "Traditional Greek Green Beans recipe (Fasolakia Giahni)",
+          "Traditional Greek bean soup recipe (Fasolada)",
+          "Greek lemon Chicken Soup recipe (Kotosoupa Avgolemono)",
+          "Homemade Greek Pork Gyros Souvlaki recipe",
+          "Traditional Greek Meatball Soup (Giouvarlakia/ Youvarlakia) in Egg-lemon sauce recipe",
+          "Gigantes Plaki recipe (Gigandes Greek Baked ‘Giant’ Beans)",
+          "Traditional Greek Orange Cake with Syrup (Portokalopita)",
+          "Authentic Greek Tzatziki sauce recipe (With Video)",
+          "Greek Stuffed Eggplant (Melitzanes Papoutsakia)",
+          "Giouvetsi recipe (Greek Beef stew with Orzo pasta)",
+          "Gemista recipe (Greek Stuffed Tomatoes and Peppers with rice)",
+          "Traditional Greek Salad recipe (Horiatiki / Xoriatiki)",
+          "Greek Meatballs recipe (Keftedes/ Keftethes)",
+          "Baked Feta Pasta recipe",
+          "Greek Lemon Chicken Soup with Orzo (Avgolemono)",
+          "How to make Greek Yogurt (Homemade Greek Yogurt recipe)",
+          "Greek Marinade for Chicken with Yogurt",
+          "Greek Chickpea salad with Feta cheese",
+          "Greek Stuffed Zucchini in Egg Lemon Sauce (Avgolemono)",
+          "Easy Beef Gyro recipe wrapped in Pita bread",
+          "How to cook Halloumi cheese (Pan fried and Grilled Halloumi recipe)",
+          "Easy Greek Potato Salad (Patatosalata)",
+          "Imam Bayildi recipe",
+          "Greek Honey cake (Melopita Sifnos)",
+          "Lamb Stifado recipe (Greek lamb stew)",
+          "Vasilopita Tsoureki recipe (Greek New Years Bread/ Vasilopita bread)",
+          "Easy Greek Spanakopita with puff Pastry",
+          "Chocolate Baklava recipe",
+          "Baklava Cheesecake recipe",
+          "Greek Orzo Salad (Orzo feta salad)",
+          "Greek Meat Pie (Kreatopita)",
+          "Vegan Moussaka with Lentils",
+          "Vegan Tzatziki Sauce Recipe (dairy free)",
+          "Easy Tsoureki in Bread Machine",
+          "Greek Olive Oil Cookies (koulourakia ladiou)",
+          "Greek Bifteki (Baked beef patties) with lemon potatoes",
+          "Feta Saganaki (Pan fried Feta cheese)",
+          "Galaktoboureko with Kataifi (Greek Custard and shredded phyllo pie)",
+          "Grandma’s Tiropitakia (cheese pies) with flour made in 5 minutes!",
+          "Easy Sourdough Bread recipe with starter (prozimi)",
+          "Lazarakia bread recipe (Greek Easter Lazarus breads)",
+          "Greek Omelette recipe with Feta cheese",
+          "Bread machine sourdough bread recipe",
+          "Greek Beef Soup recipe (Kreatosoupa)",
+          "Greek Honey Sesame bars (Pasteli recipe)",
+          "Greek Food ideas for Thanksgiving",
+          "Greek coffee recipe – How to make Greek coffee (Ellinikos Kafes)",
+          "Greek Moustokouloura recipe (Grape must cookies with petimezi)",
+          "Fanouropita recipe (Saint Fanourios cake)",
+          "How to make the Best Greek Frappe coffee (Iced coffee)",
+          "Greek Bread recipe (Village bread/ Horiatiko Psomi)",
+          "Easy Homemade Pizza Dough for Beginners",
+          "Greek Okra stew recipe with Tomatoes (Bamies Laderes)",
+          "Amazing No knead Bread Recipe",
+          "Christopsomo recipe (Greek Christmas Bread with Walnuts)",
+          "Greek Christmas Traditions and Customs",
+          "Chocolate covered Melomakarona (Greek Christmas honey cookies with chocolate)",
+          "Talatouri recipe (Cypriot tzatziki sauce with mint)",
+          "Greek peas and potato stew with tomatoes recipe (Arakas laderos kokkinistos)",
+          "Greek style no bake cheesecake with yogurt",
+          "Sign up to Our Newsletter",
+          "Explore more…"
+        ]
+      },
+      "parrafos": [
+        "Greek baklava rolls (saragli) made to perfection! An amazing combination of crispy golden phyllo wrapped around flavourful nutty filling, bathed in syrup scented with the aromas of lemon cinnamon and […]",
+        "Juicy on the inside and perfectly caramelised and smoky on the outside Greek beef souvlaki skewers! All you need to take your Beef kabobs to the next level is a […]",
+        "A mouthwatering Greek style chocolate cake recipe (Sokolatopita) with ingredients you already have in your kitchen! Greek style Chocolate cake ingredients One thing all Greek chocolate cake recipes have in […]",
+        "The very best traditional Greek spanakopita recipe! Spanakopita (Greek spinach pie) is one of the most popular Greek dishes, that is known and loved around the world. A very versatile and delicious […]",
+        "A super versatile, traditional Greek spanakopita triangles recipe (spanakopitakia)! These little treats are perfect for every time of the day as delicious starter, mid-day snack or light dinner! Discover how to make them to perfection with this traditional Greek recipe here…",
+        "An absolutely delicious Ekmek Kataifi recipe! Discover how to make this traditional Ekmek dish to perfection with my extensive list of hints and tips and detailed preparation photos! Go ahead, indulge yourself!",
+        "Discover all the secrets behind the very best Greek lamb chops with this traditional Greek recipe! Greek lamb chops (paidakia) are a staple dish at most Greek tavernas, where the chops are slow cooked over an open charcoal pit for that extra smokey flavor.",
+        "Simplicity is perfection! This amazing traditional briam recipe (Greek roast vegetables) is the brightest example of how Greek cuisine takes the simplest ingredients and with literally no effort transforms them into a finger licking dish! Discover all the secrets behind this traditional delight here…",
+        "Golden, crispy and amazingly moist! Kataifi is a delicious dessert which like baklava is very popular among Greek, Turkish and Middle Eastern nations. An amazing dessert made with roughly chopped walnuts (and […]",
+        "Hearty, healthy, and bursting with fresh and vibrant colors and flavors. This traditional Greek green beans recipe (Fasolakia giaxni) will certainly amaze you! Green beans, sweet onions, and fresh, juicy […]",
+        "I can imagine of nothing better than a rustic and homely Greek bean soup (fasolada) for a cold winter’s day. Healthy, simple and extra comforting, fasolada is with no doubt the national Greek dish! This is the authentic recipe for Greek bean soup, a trademark dish that has nourished generations!",
+        "The perfect dish for a cold winter’s day! Find out how to make the perfect hearty, delicious and bursting with Mediterranean flavors egg-and-lemon sauce chicken soup.",
+        "Make your own traditional Greek pork souvlaki with gyros with this easy to follow recipe and discover what makes souvlaki Greek’s favourite street food!",
+        "A hearty and delicious traditional Greek recipe, perfect for a cold winter’s day! Youvarlakia or giouvarlakia is a famous Greek meatball soup, full of Mediterranean flavors!",
+        "Filling and super-healthy! Gigantes plaki (Greek baked gigantes) is a classic Greek recipe, consisting of ‘giant’ beans baked in a tomato sauce along with plenty of fresh herbs, which give […]",
+        "Traditional Greek Portokalopita recipe. Find out how to make this tasty Greek phyllo yogurt cake infused with the aromas of fresh oranges and cinnamon here.",
+        "Traditional Greek tzatziki sauce recipe. Find out how to prepare this cool and creamy sauce the traditional Greek way as served in the very best taverns!",
+        "If you’re looking for a simple, delicious meal that’s packed with flavor, then you’ve found it! This Greek stuffed eggplant recipe (aka Melitzanes Papoutsakia) is an easy meal you can […]",
+        "A traditional Greek Giouvetsi (youvetsi) recipe made with orzo pasta and a delicious tomato sauce. This is the perfect dish for your Sunday family dinner!",
+        "Juicy, healthy and bursting with fresh and vibrant colors and flavors! Gemista (which in Greek means ‘filled with’) is a traditional recipe for Greek stuffed tomatoes and/or other vegetables that are baked in a herby tomato-based sauce, until soft and nicely browned. Feel free to experiment with the stuffing, with different types of herbs and varying amount of spices. Your imagination is your limit with this amazing Greek dish!",
+        "The traditional Greek salad recipe! Healthy, simple and absolutely delicious.. For the most delicious Greek salad, the secret is in the ingredients: find some juicy tomatoes, crisp cucumber, creamy feta cheese, good quality extra virgin olive oil and some tangy black olives and you are basically done!",
+        "Discover all the secrets behind the perfect Greek meatballs! Crispy, juicy and absolutely delicious, this dish commonly served as part of a meze platter with some creamy tzatziki sauce and pita breads as the ideal party/finger food!",
+        "Quick and easy Baked Feta pasta! A glorious fusion of creamy feta cheese melting into a bed of juicy cherry tomatoes and perfectly al dente pasta! A symphony of Mediterranean flavors that’s both comforting and refreshing!",
+        "Greek lemon chicken soup with Orzo (Avgolemono) is a traditional Greek soup that combines the tangy flavors of lemon juice and eggs with the heartiness of orzo pasta. This comforting […]",
+        "Unearth the magic of tradition in your own kitchen with this homemade Greek yogurt recipe! It’s thick, creamy, and heavenly refreshing! Packed full of probiotics and nutrients, it’s not just a […]",
+        "All you need to take your chicken to the next level is a simple yet full of Mediterranean flavours marinade! And I have just the perfect Greek marinade for chicken […]",
+        "A super healthy, colourful and absolutely delicious Greek chickpea salad made with chickpeas, cucumbers, tomatoes, onions, olives, feta cheese and a homemade Greek dressing! The perfect side dish for grilled […]",
+        "Experience the classic flavors of Greece with this delicious and hearty Greek Stuffed Zucchini in Egg Lemon Sauce (Avgolemono)! This traditional Greek dish is a great way to enjoy zucchini, […]",
+        "Are you looking for a delicious, homemade meal that is easy to make and cooked in 20 minutes? Look no further than Greek beef gyro with the most flavourful marinade! […]",
+        "If you love the taste of halloumi cheese, you’ll be pleased to know that you can cook it in various ways in no time! From pan fried halloumi to grilled […]",
+        "Looking for a delicious and flavorful side dish or a light meal? This Greek potato salad (Patatosalata) is the answer! This classic Mediterranean dish is perfect for any occasion and […]",
+        "Imam Bayildi (stuffed eggplants) is a simple, delicious vegan dish, packed with so much flavor! An amazing combination of fresh aubergines stuffed with a juicy tomato based filling, caramelised onions, […]",
+        "If you are looking for a sweet treat, then this Greek Honey Cake (Melopita Sifnos) is a simple and delicious cake to make that will satisfy your craving. The sweetness […]",
+        "If you are searching for proper Greek comfort food then Lamb Stifado will be perfect! This Greek lamb stew is easy to make and is ideal for those cooler evenings […]",
+        "Greek cuisine is full of recipes that have meaning and this Vasilopita Tsoureki (Greek New Years bread) is a perfect example. Vasilopita bread is a sweet treat that is served […]",
+        "Spanakopita (Greek spinach pie) is one of those delicious Greek dishes that you might think is a bit complicated to make. But the good news? It isn’t that hard to […]",
+        "Are you a big fan of Baklava but can’t have a dessert without chocolate? Then you’ll love this recipe! This Chocolate Baklava is the perfect combination of the traditional dessert […]",
+        "Everyone loves Baklava but sometimes you want to go a little further with your dessert. That’s where this simple Cheesecake Baklava recipe comes in! It has all the flavors and […]",
+        "Greek Orzo Salad (Orzo feta salad) is one of those super simple dishes that take just so little effort to prepare! Short cooking time, little preparation and you will have […]",
+        "If you are looking for a classic Greek meat pie, then this recipe for Kreatopita will be just what you need! Combining two different types of meat, it is a […]",
+        "So you love moussaka but you are fasting for lent or you are a vegan? That doesn’t mean you have to miss out on your favorite dish anymore! This is […]",
+        "This is my ultimate Vegan Tzatziki recipe! Deliciously creamy, refreshing and, best of all, even though its dairy-free, it tastes just like the original! Perfect if you are following a […]",
+        "Who doesn’t love a deliciously soft tsoureki! This is my super easy tsoureki recipe made using a bread machine. It needs less than 10 minutes hands on time to prepare […]",
+        "If you are looking for a classic Greek biscuit, then look no further than these Greek olive oil cookies or koulourakia ladiou. Cookies with olive oil are a little different […]",
+        "Greek baked bifteki (beef patties) with lemon potatoes! A staple dish in every Greek household! Juicy and well seasoned minced beef, infused with the flavours of parsley, garlic, onions and oregano, […]",
+        "Tangy feta cheese melting inside an extra crispy coating and finished with a touch of lemon! A super quick and easy Greek feta saganaki recipe to impress your guests and […]",
+        "A mouthwatering variation of the traditional Greek galaktoboureko made with kataifi dough (shredded phyllo dough)! Golden crispy kataifi dough wrapped around fluffy aromatic semolina custard and bathed in syrup.. Well one […]",
+        "Golden and crispy on the outside fluffy in the inside and amazingly fragrant! This super easy 5 minute recipe for Grandma’s tiropitakia with flour and feta cheese will become your […]",
+        "Who said homemade sourdough bread needs to be difficult? This is my super easy sourdough bread recipe with starter (psomi me prozimi) for you to make every day with minimal […]",
+        "This Easter try out this super easy and aromatic little Lazarakia (Greek Lazarus breads) recipe and combine tradition with family cooking creating wonderful memories for your family! The tradition of […]",
+        "Add a mediterannean twist to your plate with this flavourful Greek omelette recipe with feta cheese, black olives and tomato! Greek omelette is a very versatile dish one can enjoy […]",
+        "This is my go-to Bread machine sourdough bread recipe. Ever since I bought my bread machine, I was thrilled that I could prepare delicious bread with minimal effort every day. But I […]",
+        "The perfect dish for a cold winter’s day! Hearty, simple, aromatic and extra warming Greek beef soup (Kreatosoupa) with vegetables and potatoes for the whole family to enjoy! As the […]",
+        "If you are looking for a super easy and healthy sweet snack, then this Greek honey sesame bars recipe (Pasteli) will become a family favorite! Pasteli is actually a Greek […]",
+        "If you are tired of preparing the same dishes every year for Thanksgiving, maybe it is time to mix things up a bit and try some of our ideas for […]",
+        "Greek coffee is a strong brew of coffee, which is served with foam on the top (kaimaki) and the grounds at the bottom of the cup. It is a style […]",
+        "An amazing super easy traditional Greek recipe for Moustokouloura (Grape must cookies) made in only 35 minutes from scratch! These Moustokouloura cookies are really delicious and fragrant. While baking them […]",
+        "An amazing moist aromatic Fanouropita / Phanouropita cake scented with the aromas and blends of cinnamon and ground clove, with sweet raisins and chopped walnuts! This is the traditional recipe for […]",
+        "Greek frappe is with no doubt the most popular coffee throughout Greece especially at summer time, when you need a cold and refreshing drink. Some call frappe Greek National drink […]",
+        "A super easy Greek village bread recipe (Horiatiko Psomi) that will amaze you! This is a Greek rustic bread recipe, that I’m absolutely certain all you bread lovers will enjoy for its simplicity. For […]",
+        "A super easy pizza dough recipe that rivals even the best Italian restaurants! Over the years I’ve tried many homemade pizza dough recipes but none of them managed to give […]",
+        "A delicious and super healthy Greek okra stew recipe (Bamies Laderes) with potatoes, cooked in rich aromatic tomato sauce! Okra is an ingredient that is often under appreciated, but if you cook it the right way it’s definitely worth giving it a try.",
+        "An amazing no knead bread recipe for you to make your own homemade bread with literally no effort! This recipe requires no special equipment, mixer or technique. You will only […]",
+        "If you haven’t tried Christopsomo (Greek Christmas bread) before, then you are certainly missing out! Soft, fluffy, with a beautiful crust and unique flavour.. This is the most delicious Christopsomo […]",
+        "A mother’s melodic lullaby, granddad’s legends, Christmas carols, Cretan serenades, traditional dances and many others. Centuries old customs and Greek traditions that have accompanied us in every facet of our […]",
+        "For all the chocolate lovers, this one is for you! Chocolate covered Melomakarona! Incredibly moist Greek Christmas cookies, soaked in an aromatic honey syrup and dipped in melted chocolate.. Who can really resist?",
+        "Mint or no mint? Everyday we receive messages from our readers, asking if the traditional Tzatziki recipe is using mint or not, and if lemon juice or vinegar. So we decided to write about this traditional Cypriot dip, that is called Talatouri, which is also a yogurt based sauce very similar to Greek tzatziki.",
+        "Healthy, delicious and comforting Greek peas and potato stew with tomatoes (Arakas laderos kokkinistos). A traditional Greek dish that is a staple in every household and with this super easy recipe you can recreate it from scratch, just like yiayia used to make it!",
+        "A delicious Greek style no bake cheesecake recipe! Creamy, rich and refreshing with a crunchy biscuit base and a delicious jam topping.. This quick and easy Greek cheesecake recipe with yogurt will become your newest favorite!",
+        "Thank you for signing up to our newsletter! You will shortly receive an email from Eli asking you to confirm your email address!",
+        "Over the past 8 years you have made My Greek Dish the number one destination for anyone searching for authentic Greek recipes! For that I cannot thank you enough!",
+        "It all started with an idea… To collate and publish all those recipes that I loved when I was young, the ones I made with so much love for my children and grand children!",
+        "So go ahead, explore my delicious collections and don’t forget to leave me a comment, connect with me on Facebook or Instagram and sign up to my mailing list so you never miss out on my latest creations!"
+      ],
+      "listas": [
+        [
+          "Traditional Greek Baklava Recipe with Walnuts and Honey Read More",
+          "Traditional Moussaka recipe with eggplants (aubergines) and potatoes Read More",
+          "Greek Pastitsio recipe (Greek Lasagna with Béchamel) Read More"
+        ],
+        [
+          "The easiest homemade Pita Bread recipe!",
+          "Lamb Kleftiko Recipe (Greek Lamb Cooked In Parchment Paper)",
+          "Marinated Greek Lamb Souvlaki recipe (Skewers) with Pita and Tzatziki",
+          "Greek Dolmades recipe (Stuffed Vine/ Grape Leaves Dolmathes)",
+          "Beef Stifado recipe (Greek beef stew)",
+          "Crispiest Greek Lemon Potatoes Recipe (Patates Lemonates)",
+          "Saganaki recipe (Pan-seared Greek cheese appetizer)",
+          "Greek Chicken Souvlaki recipe (Skewers) with Tzatziki",
+          "Loukoumades recipe (Greek Donuts with Honey and Walnuts)",
+          "Traditional Moussaka recipe with eggplants (aubergines) and potatoes",
+          "Greek Pastitsio recipe (Greek Lasagna with Béchamel)",
+          "Traditional Greek Galaktoboureko recipe (Greek Custard Pie with Syrup)"
+        ]
+      ],
+      "total_parrafos": 73,
+      "total_palabras": 2419
+    },
+    {
+      "url": "https://www.splendidtable.org/recipes/categories/greek-recipes",
+      "titulo": "Greek Recipes | The Splendid Table",
+      "descripcion": "Recipes from The Splendid Table",
+      "autor": "",
+      "fecha": "",
+      "idioma": "",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "Greek Recipes"
+        ],
+        "h2": [
+          "Recent Stories"
+        ],
+        "h3": [
+          "Mediterranean Meatloaf",
+          "Mushroom Chickpea Tigania with Soy Sauce and Honey",
+          "Eggplants Stuffed with Onions, Raisins, and Grape Molasses",
+          "Tuna Salad with Yogurt, Capers, and Za'atar",
+          "Winter Roasted Greek Salad",
+          "Fish Keftedes in Mustard and Dill",
+          "Chicken Gyro with Tahini and Scallion Yogurt",
+          "Greek Lemon Chicken, Grain & Feta Salad with Tzatziki",
+          "Cucumber Yogurt Dip (Tzatziki)",
+          "Carrot Keftedes",
+          "Summer Cooking with Carla Lalli Music",
+          "Off the Beaten Path – Exploring Southern France with authors Steve Hoffman and Rebekah Peppler",
+          "Summer Salad with Cured Fish and White Kimchi",
+          "3 Junes",
+          "Real world seafood cooking with Genevieve Ko and Jennifer Bushman",
+          "The Splendid Table Tour: Celebrating 30 Years"
+        ]
+      },
+      "parrafos": [
+        "Growing up in a Greek community on Long Island, I did not eat meatloaf as a kid because that was always thought to be very much an American dish. But as an adult, it’s one that I have really adopted as my own, and I love it as an easy, high-protein main dish for weeknights. I also think it’s a perfect vessel for Greek flavors like Kalamata olives, feta, and oregano, with tzatziki served on the side. As a nod to the classic, I give you the option of an American-style, ketchup-based glaze, which I am partial to, but it’s easy to leave out, based on your preferences.",
+        "Tigania, from tigani, the word for “frying pan,” usually refers to a dish of quickly seared small pork cubes finished with wine that is one of Greece’s favorite carnivorous mezedes. But vegetarians and vegans are having their day in Athens, too, and despite the incredible wealth of traditional plant-based dishes that are part of Greek cuisine, there’s also a move toward redesigning the classics to appeal to a growing audience of vegetarians. This dish in so many ways represents the new Athens: Greek but international, too, culled from tradition but changed, a mix of well-known Greek ingredients like honey, with newcomers like soy sauce, which would have been an unthinkable, even unknowable, addition a generation ago.",
+        "These deliciously sweet, totally vegan stuffed eggplants from season 2 of My Greek Table are a riff on a classic dish, Imam Bayldi, eggplants stuffed with onions and tomatoes. It’s one of the great ladera (olive-oil-based) dishes of Greece, and one of my favorite stuffed vegetable dishes. If you have access to a wood-fired oven, try baking it in there, which is what I like to do in our village on Ikaria in the summers, when the eggplant harvest from our garden overflows.",
+        "This is our spin on a classic American tuna salad. It can be enjoyed plain, with crackers, on a sandwich, or over a bed of crisp lettuce as a salad.",
+        "Who says Greek salad is only for summer? By using winter veggies, but keeping the same feta-oregano flavour profile, you can easily extend this salad’s seasonality and eat it year-round. I love the combo of bitter leafy radicchio with the sharp, creamy cheese and fragrant, anise- like flavour of the fennel. Almond feta is a vegan nut cheese (sourced from speciality organic shops) - even if you’re not vegan, it’s a delicious swap in any dish requiring a soft white cheese.",
+        "Not an authentic keftedes recipe, but (a hugely popular) one I developed for my half pescatarian family. It combines the Greek love of fritters and meatballs with mustard sauce – a common addition to souvlakia or gyro.",
+        "They know us by name at Mr. Gyro’s here in Seattle. I love its falafel sandwich and the kids all love the chicken gyro. For dinner one evening, I completely wowed my family by making my own version of their favorite takeout. It has since been requested for birthdays and dinners on a regular basis. The whole thing freezes beautifully, so consider doubling the recipe while you’re going through the process. This recipe usually lasts us a couple of meals. Fried up in the morning with a side of soft scrambled eggs is our favorite.",
+        "Sometimes we feel like a substantial salad that is a meal in itself with all the elements of good food—plenty of greens, crunchy raw pepper, and loads of flavor. This is also a great way to use up leftover chicken or turkey. Serve with a tzatziki dressing and tomato salad. This is our friend Anne Hudson’s method of preparing the wonderful Greek yogurt and cucumber dip, which she learned to make the local way when living in Greece. You can also enjoy the tzatziki with bread or as a dip for vegetables. (Gluten-free if using quinoa or brown rice.)",
+        "Greeks use this condiment, known as tzatziki, on just about everything. It's one seriously flavorful and healthy sauce.",
+        "Normally, keftedes are made with ground meat (they're basically meatballs). These vegetarian alternatives are packed with flavor."
+      ],
+      "listas": [
+        [
+          "Mediterranean MeatloafGrowing up in a Greek community on Long Island, I did not eat meatloaf as a kid because that was always thought to be very much an American dish. But as an adult, it’s one that I have really adopted as my own, and I love it as an easy, high-protein main dish for weeknights. I also think it’s a perfect vessel for Greek flavors like Kalamata olives, feta, and oregano, with tzatziki served on the side. As a nod to the classic, I give you the option of an American-style, ketchup-based glaze, which I am partial to, but it’s easy to leave out, based on your preferences.",
+          "Mushroom Chickpea Tigania with Soy Sauce and HoneyTigania, from tigani, the word for “frying pan,” usually refers to a dish of quickly seared small pork cubes finished with wine that is one of Greece’s favorite carnivorous mezedes. But vegetarians and vegans are having their day in Athens, too, and despite the incredible wealth of traditional plant-based dishes that are part of Greek cuisine, there’s also a move toward redesigning the classics to appeal to a growing audience of vegetarians. This dish in so many ways represents the new Athens: Greek but international, too, culled from tradition but changed, a mix of well-known Greek ingredients like honey, with newcomers like soy sauce, which would have been an unthinkable, even unknowable, addition a generation ago.",
+          "Eggplants Stuffed with Onions, Raisins, and Grape MolassesThese deliciously sweet, totally vegan stuffed eggplants from season 2 of My Greek Table are a riff on a classic dish, Imam Bayldi, eggplants stuffed with onions and tomatoes. It’s one of the great ladera (olive-oil-based) dishes of Greece, and one of my favorite stuffed vegetable dishes. If you have access to a wood-fired oven, try baking it in there, which is what I like to do in our village on Ikaria in the summers, when the eggplant harvest from our garden overflows.",
+          "Tuna Salad with Yogurt, Capers, and Za'atarThis is our spin on a classic American tuna salad. It can be enjoyed plain, with crackers, on a sandwich, or over a bed of crisp lettuce as a salad.",
+          "Winter Roasted Greek SaladWho says Greek salad is only for summer? By using winter veggies, but keeping the same feta-oregano flavour profile, you can easily extend this salad’s seasonality and eat it year-round. I love the combo of bitter leafy radicchio with the sharp, creamy cheese and fragrant, anise- like flavour of the fennel. Almond feta is a vegan nut cheese (sourced from speciality organic shops) - even if you’re not vegan, it’s a delicious swap in any dish requiring a soft white cheese.",
+          "Fish Keftedes in Mustard and DillNot an authentic keftedes recipe, but (a hugely popular) one I developed for my half pescatarian family. It combines the Greek love of fritters and meatballs with mustard sauce – a common addition to souvlakia or gyro.",
+          "Chicken Gyro with Tahini and Scallion YogurtThey know us by name at Mr. Gyro’s here in Seattle. I love its falafel sandwich and the kids all love the chicken gyro. For dinner one evening, I completely wowed my family by making my own version of their favorite takeout. It has since been requested for birthdays and dinners on a regular basis. The whole thing freezes beautifully, so consider doubling the recipe while you’re going through the process. This recipe usually lasts us a couple of meals. Fried up in the morning with a side of soft scrambled eggs is our favorite.",
+          "Greek Lemon Chicken, Grain & Feta Salad with TzatzikiSometimes we feel like a substantial salad that is a meal in itself with all the elements of good food—plenty of greens, crunchy raw pepper, and loads of flavor. This is also a great way to use up leftover chicken or turkey. Serve with a tzatziki dressing and tomato salad. This is our friend Anne Hudson’s method of preparing the wonderful Greek yogurt and cucumber dip, which she learned to make the local way when living in Greece. You can also enjoy the tzatziki with bread or as a dip for vegetables. (Gluten-free if using quinoa or brown rice.)",
+          "Cucumber Yogurt Dip (Tzatziki)Greeks use this condiment, known as tzatziki, on just about everything. It's one seriously flavorful and healthy sauce.",
+          "Carrot KeftedesNormally, keftedes are made with ground meat (they're basically meatballs). These vegetarian alternatives are packed with flavor."
+        ],
+        [
+          "Summer Cooking with Carla Lalli Music",
+          "Off the Beaten Path – Exploring Southern France with authors Steve Hoffman and Rebekah Peppler",
+          "Summer Salad with Cured Fish and White Kimchi",
+          "3 Junes",
+          "Real world seafood cooking with Genevieve Ko and Jennifer Bushman",
+          "The Splendid Table Tour: Celebrating 30 Years"
+        ]
+      ],
+      "total_parrafos": 10,
+      "total_palabras": 684
+    },
+    {
+      "url": "https://www.thehungrybites.com/best-greek-foods",
+      "titulo": "50 Best Traditional Greek Foods to Cook or Order When in Greece - The Hungry Bites",
+      "descripcion": "Travelers, home cooks and food lovers! These are the best traditional Greek foods we actually eat in Greece and proudly serve to friends.",
+      "autor": "Makos",
+      "fecha": "2025-08-31T08:59:04+00:00",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "🫒 Meze - Appetizers",
+          "🥗 Salads",
+          "🍲 Main Dishes",
+          "🍯 Desserts and sweets",
+          "More Greek Appetizer & Meze Recipes"
+        ],
+        "h3": [
+          "1. Stuffed Grape Vine Leaves with Meat",
+          "2. Tzatziki Sauce",
+          "3. Spanakopita (Spinach Pie)",
+          "4. Tirokafteri (Greek Spicy Feta Dip)",
+          "5. Keftedes (Greek Meatballs)",
+          "6. Melitzanosalata (Eggplant Dip)",
+          "7. Bouyiourdi (Baked feta)",
+          "8. Taramosalata (fish roe dip)",
+          "9. Tiropita (Cheese Pie with Phyllo)",
+          "10. Zuchinni Chips",
+          "11. Saganaki (Fried Cheese)",
+          "12. Kolokithokeftedes (zucchini fritters)",
+          "13. Dakos Salad",
+          "14. Greek Salad (Horiatiki)",
+          "15. Horta",
+          "16. Lahanosalata (Greek Cabbage Salad)",
+          "Vegetarian Main dishes",
+          "Main dishes with meat",
+          "Fish and Sea Food",
+          "41. Galaktoboureko (Greek Custard Dessert)",
+          "42. Portokalopita (Greek Orange Cake)",
+          "43. Greek Baklava",
+          "44. Bougatsa (Greek Custard Pie)",
+          "45. Rizogalo (Greek Rice Pudding)",
+          "46. Semolina Halva",
+          "47. Greek yogurt with honey and walnuts",
+          "48. Loukoumades",
+          "49. Amygdalota (Greek Almond Cookies)",
+          "50. Tsoureki (Sweet Greek Easter Bread)",
+          "Leave a Reply Cancel reply"
+        ]
+      },
+      "parrafos": [
+        "Travelers, home cooks and unapologetic food lovers! This guide with the best traditional Greek foods (with recipes) is for you. These are the foods we actually eat in Greece and proudly serve to friends.",
+        "You haven't truly been to Greece until you've eaten like a Greek.",
+        "Sure, the Acropolis is breathtaking, the sunsets in Santorini are dreamy and the beaches are the stuff of postcards.... But the real magic is served on a plate.",
+        "As someone who grew up in Crete and now lives in Athens, I can tell you that Greek food isn't just about taste. It's about stories, tradition and the way we gather around the table. From fresh village salads to slow cooked lamb that falls off the bone, every bite carries centuries of history and a whole lot of heart.",
+        "In this guide (with recipes), I'll take you through 50 of the best traditional Greek foods we actually cook at home, order at taverns and proudly serve to friends. Whether you're planning a trip to Greece or just want to bring a little Mediterranean sunshine into your kitchen, these dishes are your passport to eating like a true local.",
+        "So, grab a fork and maybe some extra Greek village bread (horiatiko) for dipping. let's feast!",
+        "These stuffed grape leaves with meat and rice (dolmadakia) are one of the best Greek foods. In Crete we make them for every celebration, because they're a labor of love. And of course, every time I visit my mom in Crete, she makes them for me because it's my most favorite food!",
+        "If you love the vegetarian version, make sure to check these dolmades without meat (yalantzi).",
+        "Greek tzatziki is probably the most famous Greek sauce and it's inextricably linked with gyro. It's a healthy, yogurt-based sauce with grated cucumber and minced garlic. Though you can use it as a sauce for many dishes, it can also be served as a dip with fresh vegetable sticks and pita bread.",
+        "A Greek spinach pie with crisp layers of phyllo and a creamy filling with feta, spinach and herbs. Spanakopita can be made with or without feta cheese, depending on your preference. It can be served warm or cold and you can enjoy it any time of the day!",
+        "Tirokafteri (or Tyrokafteri) means spicy cheese. You may also know it as Htipiti, which means whipped because in order to make it, you have to whip the feta with some Greek yogurt to give it a creamy texture. With a creamy but never runny texture, this irresistible red pepper and feta cheese spread is bound to make your taste buds dance with delight!",
+        "Greek Keftedes are not your average meatballs. Absolutely tender and full of flavor, they're the most loved food in my country! Whether you're invited to a party, a simple gathering with friends, or planning a picnic, keftedes are always on the menu.",
+        "Celebrate the smoky (or not) flavor and tender texture of the eggplant with this simple but luscious Greek eggplant dip called Politiki Melitzanosalata. The traditional version calls for eggplants roasted over an open fire until charred and mixed with the best extra virgin olive oil, garlic, and red wine vinegar.",
+        "Say goodbye to bland appetizers and try this this delicious feta dish baked with tomatoes , olive oil and peppers. After visiting more than 11 Greek taverns, I unlocked the secret for the best Bouyiourdi recipe which you can make in less than 30 minutes! Must serve with fresh bread or homemade pita bread.",
+        "Taramasalata (also spelled taramosalata) is a traditional Greek dip made from tarama (fish roe), usually cod or carp. It's also known as Greek caviar dip or Greek pink sauce. Its silky texture and tangy flavor make it a standout. Plus, it's incredibly versatile - perfect as a spread on warm Lagana bread or as a dip for fresh veggies.",
+        "The most popular pie or pita in Greece is the tiropita or as you may know it: Greek cheese pie with phyllo and a creamy feta filling. While spanakopita is equally popular, tiropita is the preferred pie for all times of the day and most often for breakfast. It is not uncommon to see signs in coffee places advertising a breakfast combo of coffee and tiropita .",
+        "Skip the French fries and order this dish instead! If you've ever been to a Greek tavern then you've probably seen these fried zucchini chips on the menu. Zucchini chips is a very popular appetizer of the Mediterranean cuisine and goes amazingly well with homemade tzatziki sauce or a simple Greek yogurt dip and a glass of chilled white wine or ouzo.",
+        "Simple but delicious! Cheese saganaki is a thick slice of firm Greek cheese (usually kefalotyri, kasseri, or graviera) that's lightly dredged in flour and pan-fried in olive oil until golden and crispy on the outside, soft and melty inside. Always finished with a squeeze of lemon.",
+        "A staple in many Greek restaurants, these kolokithokeftedes pair perfectly with a glass of ouzo. Kolokithi' means zucchini, whereas 'Keftedes' means meatballs. So the literal combination of the two, 'kolokithokeftedes,' is translated to Zucchini meatballs, or loosely Zucchini Fritters. What really distinguishes these zucchini fritters is the incorporation of tangy feta and fresh herbs.",
+        "Dakos (ντάκος) is a traditional Cretan salad that combines the freshness of ripe tomatoes and the creaminess of feta with the rustic crunch of barley rusks. It's sometimes called Cretan bruschetta because of its layered style, but the flavors are distinctively Greek.",
+        "Greek salad, called Horiatiki or Greek village salad, is one of the most popular summer salad recipes in Greece and one of the most iconic dishes of Greek cuisine. Greek salad is usually served as a side dish next to the main course, but you can also have it for lunch or as a light dinner. To make it more satiating you can definitely add 1-2 barley rusks which will soak up all the juices.",
+        "The word horta in Greek describes a wide variety of leafy greens. Dandelion greens are a very common type of horta served in many taverns. They are cooked simply by boiling and then serving with plenty of extra virgin olive oil, lemon juice and salt. Enjoy as a meal with bread, olives and feta or serve as a vegetable side dish.",
+        "Lahanosalata is never missing from my dinner table during the winter. Green and red shredded cabbage, some grated carrots and an simple dressing with olive oil and wine vinegar (or lemon juice), are the basic ingredients for a healthy, crunchy salad that satisfies me and helps me feel full.",
+        "This easy Gemista recipe is the traditional, vegetarian version of Greek stuffed peppers and tomatoes. And it comes straight from my yiayia's kitchen! No need to cook the filling ahead of time! Just mix uncooked rice with fresh herbs, tomato juices, and a splash of olive oil, then stuff your veggies and let the oven do the rest. It's simple, healthy, and full of that classic Mediterranean flavor.",
+        "Make any chickpea hater love chickpeas in 4 hours! This is how long this life-changing Revithada needs to bake in the oven. An out of the ordinary, but very easy and simple Greek chickpeas recipe that will rock your world.",
+        "Greek giant beans (Gigantes Plaki) are baked to perfection in a rich tomato sauce until tender and creamy inside with a lightly charred exterior that's irresistible! Learn all the traditional secrets and an easy method for the best beans you can make in the oven.",
+        "Briam is a Greek vegetarian dish, simple to prepare which highlights the Greek way of cooking vegetables. Not only is it delicious but I can guarantee you'll be cooking your summer veggies this way again and again.",
+        "This healthy yellow split pea recipe is known as Fava in Greece. In most households it's served as a main dish but in Greek taverns it's usually served as a dip or spread next to seafood.",
+        "Fasolada is sometimes called the 'national food' of Greeks because it is so popular. There are also loads of variations you can add to make it just as you love it. It is a simple recipe that focuses on the beans and a few extra ingredients for extra flavor.",
+        "Don't miss this delicious baked pasta with ground beef and bechamel sauce, the Greek version of lasagna! The easy step-by-step guide for this Pastitsio recipe by a Greek cook, will make you an expert in Greek cuisine in no time.",
+        "Imagine the fluffiest, most tender baked beef patties, seasoned to perfection and paired with golden, roasted potatoes. This comforting Greek dish with ground beef hugs you from the inside out-and it's easier to make than you think!",
+        "Youvetsi is a flavorful traditional Greek beef stew with orzo pasta and gets its name from the homonymous baking dish usually made of clay. This hearty and flavorful Greek stew is a traditional dish usually made for Sunday dinner.",
+        "Make this outrageously delicious moussaka recipe with layers of perfectly seasoned ground beef, veggies, and creamy, fluffy béchamel. The fried veggies pair perfectly with the rich, meaty layer and the pillowy béchamel top! Drooling yet?",
+        "What makes this Greek beef stew so unforgettable? It's not just the tender beef. It's the sweet pearl onions, the red wine, and the slow simmer that turns simple ingredients into pure magic.",
+        "If you've never tried Gemista, you're missing one of Greece's most beloved comfort foods. These Greek stuffed vegetables with rice and meat taste like summer in a Greek village!",
+        "If you've never tried Soutzoukakia Smyrneika (pronounced soot-zoo-KAH-kee-ah smeer-NAY-kah), you're in for a treat! These Greek meatballs in tomato sauce are juicy, aromatic, and packed with Mediterranean spices.",
+        "What's the difference between souvlaki (pork skewers) and gyros? One is grilled, the other spins! But both are pure Greek street food bliss! Juicy meat, smoky from the grill, wrapped in warm pita with tangy tzatziki… it's love at first bite.",
+        "Calling all comfort food lovers: If you've ever dreamed of a dish that tastes like a cozy hug from a Greek yiayia, this kokkinisto is for you. This beef stew in tomato sauce is a classic Greek recipe that turns humble ingredients into something deeply satisfying.",
+        "This classic Greek dish of baked chicken and potatoes is pure comfort food. Simple to make, full of flavor, and guaranteed to come out perfect every time! You can use chicken legs, drumsticks, thighs, or even a whole chicken cut into pieces.",
+        "Why is Greek roasted lamb the centerpiece of every celebration? It's not just the meat, it's the herbs, the lemon, and the slow roasting that makes it unforgettable.",
+        "This one pan slow roasted goat leg recipe with pomegranate glaze, served with baked potatoes is so good, that every year is featured in our top best Mediterranean recipes! You can also make it with lamb leg.",
+        "This easy Greek rabbit stew recipe in red wine and tomato sauce is a popular dish especially in the region of Crete. If you're a hunter, you can also use hare.",
+        "This Greek fish soup recipe with potatoes is about to change everything. Psarosoupa isn't just another fish soup, it's comfort in a bowl. With white fish, silky avgolemono (Greek lemon-egg sauce), and the perfect balance of Mediterranean flavors, this might just be the best fish soup recipe in the world.",
+        "I've heard that Greek seafood tastes better because the Mediterranean sea is saltier than the ocean. I don't know if this is the real reason but Greek octopus is one of the tastiest dishes in the world! You can find it in many Greek taverns, either grilled or with red wine vinegar.",
+        "This easy, foolproof recipe for tender baked octopus in the oven is another, easier way to prepare it.",
+        "Tired of boring shrimp dishes? Shrimp Saganaki brings bold flavors, rich tomato sauce, and creamy feta together, in a dish that tastes like Greece in every bite.",
+        "If you've ever eaten freshly caught fish by the sea, with the sun on your salty skin and the scent of lemon and olive oil in the air, you know there's nothing quite like it. This easy Greek sea bream recipe (tsipoura) uses the broiler and whole sea bream fish to capture that exact feeling. In less than 30 minutes you'll be enjoying crispy skin, juicy flesh, and the bold flavors of the Mediterranean in every bite.",
+        "A classic Greek meze or appetizer is fried calamari rings. Calamari tubes are cut into rings and then lightly floured before being fried until crispy and perfect. Done right, they are never greasy. Squeeze on some fresh lemon juice and enjoy!",
+        "Cuttlefish when prepared right, is one of the most flavorfull dishes. This easy, simple Greek recipe for cooked cuttlefish in wine sauce will give you delicious and tasty cuttlefish every time! Serve with rice or potatoes.",
+        "Few Greek desserts make people smile the way they smile when they hear the word Galaktoboureko. If you want to learn how to make the best galaktoboureko, the famous Greek custard dessert, just follow this easy, step-by-step recipe.",
+        "This traditional recipe for Greek orange cake with crumbled phyllo and yogurt is super moist, thanks to a fragrant syrup, and bursts with orange flavor. Always served with a scoop of vanilla ice cream on top!",
+        "This traditional Greek baklava recipe with walnuts and honey is the perfect dessert for any occasion. Follow all my foolproof tips and learn how to make the best homemade baklava every time - it's so easy!",
+        "Bougatsa is a popular Greek custard pie with phyllo and creamy custard filling. It's often served for breakfast, but honstly, you can have it whenever you need something sweet and satisfying. Dusted it with icing sugar and cinnamon it's Greece in every bite.",
+        "For an easier but equally delicious recipe see this Lazy Bougatsa Recipe.",
+        "This easy Greek Rice pudding is one of the most popular Greek desserts. It can be made vegan if you use almond or coconut milk. Serve it warm or cold but always with lots of ground cinnamon on top!",
+        "A beloved Greek treat, semolina halva is often served in seaside taverns. Warm, sweet, and fragrant with cinnamon, it's the perfect ending to any meal. You can easilly make this at home as it requires only 4 basic ingredients and some aromatics such as cinnamon and cloves.",
+        "This Greek dish is called Yiaourti Me Meli - Greek yogurt with honey. They serve it at many Greek restaurants. If you've never tried the flavor combination, you're in for a real treat.",
+        "Loukoumades are often called Greek doughnuts! These pastries are round balls of fried dough, soft, airy and utterly delicious. After they are fried they're drizzled with honey and dusted with cinnamon.",
+        "Greece has many maygdalota recipes, especially the Aegean islands. Some are baked while others are raw. These Amygdalota or (Αμυγδαλωτά in Greek) are a classic Greek almond cookie made with almond flour and egg whites. They're crispy on the outside but soft on the inside. They are one of my favourite cookies; very flavourful, just sweet enough, and amazing served with a delicious cup of Greek coffee.",
+        "Tsoureki is a Greek Easter bread similar to Brioche or Challah with a soft, stringy texture and amazing taste because of a spice called Mahlab. This is an easy recipe with sweetened condensed milk for a perfect, moist and fluffy result.",
+        "Your email address will not be published. Required fields are marked *",
+        "Notify me of follow-up comments by email.",
+        "This site uses Akismet to reduce spam. Learn how your comment data is processed."
+      ],
+      "listas": [
+        [
+          "🫒 Meze - Appetizers",
+          "🥗 Salads",
+          "🍲 Main Dishes",
+          "🍯 Desserts and sweets"
+        ],
+        [
+          "Flaxseed crackers (with chia seeds)",
+          "Dolmades: Greek Stuffed Grape Leaves with Rice",
+          "BEST Dolma: Stuffed Grape Vine Leaves with Meat",
+          "How to pick and preserve grape leaves for dolma🌿"
+        ]
+      ],
+      "total_parrafos": 63,
+      "total_palabras": 2598
+    },
+    {
+      "url": "https://www.reddit.com/r/GREEK/comments/itjutn/authentic_greek_food_recipes",
+      "titulo": "Reddit - Please wait for verification",
+      "descripcion": "",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [],
+        "h3": []
+      },
+      "parrafos": [],
+      "listas": [],
+      "total_parrafos": 0,
+      "total_palabras": 1
+    },
+    {
+      "url": "https://souvlakiforthesoul.com",
+      "titulo": "Traditional Greek Recipes & Greek Food - Souvlaki For The Soul",
+      "descripcion": "Discover the best of Greek food! Explore traditional Greek recipes and plan your next delicious feast with Souvlaki For The Soul.",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Traditional Greek Recipes & Greek Food for Everyone",
+          "Traditional Greek Recipes",
+          "Hi! I'm Peter!",
+          "It's Spring Time!",
+          "Get Recipes Directly in Your Inbox",
+          "Top 10 Recipes",
+          "Strapatsada",
+          "Recently Updated",
+          "Find what you're looking for:",
+          "I Love Pies!",
+          "Souvlaki - a Guide to Greece's Iconic Street Food",
+          "Greek Dips",
+          "Salad Recipes",
+          "Baking Recipes",
+          "Delicious Greek Appetizers",
+          "Check out my YouTube!",
+          "Latest Recipes"
+        ],
+        "h3": []
+      },
+      "parrafos": [
+        "Enjoy some traditional Greek recipes - easy and delicious!",
+        "I consider Greek food to be the best food in the world. Let me show you how easy it is to prepare traditional and modern Greek recipes in your kitchen.",
+        "Join me for a blend of personal stories and lively discussions about the recipes I'm working on!",
+        "The current most popular recipes on the site. You guys are loving:",
+        "Use the best tomatoes and eggs for this classic Greek dish.",
+        "Check out what which posts have recently been updated:",
+        "Enjoy a selection of Greek pies. Baking at home is the best!",
+        "Souvlaki is more than just skewered meat-it's a taste of Greece itself. Learn its history, serving styles, and how to make authentic souvlaki at home.",
+        "Enjoy a selection of salad recipes - they're good for you!",
+        "Need a little inspiration for your next baking project? I have you covered!",
+        "Get your taste buds ready with a selection of Greek appetizers!"
+      ],
+      "listas": [
+        [
+          "Traditional Greek Food Recipes",
+          "Greek Appetizers",
+          "Greek Main Dishes",
+          "Greek Side Dishes",
+          "Healthy Greek Vegetarian Recipes",
+          "Greek Desserts"
+        ],
+        [
+          "Maroulosalata (Greek Lettuce Salad)",
+          "Ladolemono Recipe: Authentic Greek Olive Oil Lemon Sauce",
+          "Briam (Greek Roasted Vegetables)",
+          "Greek Pita Bread",
+          "Greek Lemon Rice Recipe",
+          "Authentic Greek Tzatziki",
+          "Greek Bread Recipe (Horiatiko Psomi)",
+          "Strapatsada (Greek Scrambled Eggs / Kagianas)"
+        ],
+        [
+          "Arakas Latheros (Greek Peas With Potatoes)",
+          "Grilled Asparagus in Foil",
+          "Roasted Asparagus with Feta",
+          "Greek Slow Roasted Lamb",
+          "Easy Parsley Pesto with Walnuts & Lemon",
+          "Psarosoupa- Greek Style Fish Soup"
+        ],
+        [
+          "Greek Yogurt Flatbread",
+          "Greek Slow Roasted Lamb",
+          "Greek Lemon Rice Recipe",
+          "Prawn Saganaki",
+          "Authentic Greek Tzatziki",
+          "Taramasalata Recipe (Greek Fish Roe Dip)",
+          "Beef Stifado (Greek Beef Stew)",
+          "Melopita | Crustless Greek Honey & Cheese Pie",
+          "Greek Cabbage Salad (Lahanosalata)",
+          "Maroulosalata (Greek Lettuce Salad)"
+        ],
+        [
+          "Roasted Brussels Sprouts with Honey and Peanuts",
+          "Greek Salad Dressing (with a Splash of Ouzo)",
+          "Lemon Ricotta Cake (Light, Moist and Easy)",
+          "Anzac Biscuits (Crispy Edges, Chewy Centre)",
+          "Ground Beef Stuffed Mushrooms",
+          "Ouzo Cocktail (Coffee & Citrus Greek Drink)"
+        ],
+        [
+          "Homemade Spanakopita",
+          "Kolokithopita - Greek Pumpkin Pie",
+          "Galatopita - Greek Milk Pie",
+          "Melopita | Crustless Greek Honey & Cheese Pie"
+        ],
+        [
+          "Taramasalata Recipe (Greek Fish Roe Dip)",
+          "Melitzanosalata Recipe (Greek Eggplant Dip)",
+          "Htipiti - Greek Red Pepper and Feta Dip",
+          "Authentic Greek Tzatziki"
+        ],
+        [
+          "Tomato and Halloumi Salad",
+          "Easy Cucumber and Tomato Greek Salad",
+          "Heirloom Tomato Salad",
+          "Roasted Cauliflower Chickpea Salad (With a Tahini Dressing)"
+        ],
+        [
+          "Cakes",
+          "Bread",
+          "Pies",
+          "Pastry"
+        ],
+        [
+          "Tiropitakia (Greek Cheese Pies)",
+          "Lagana - Traditional Greek Flatbread Recipe",
+          "Keftedes - Greek Meatballs",
+          "Baked Feta"
+        ],
+        [
+          "Greek Easter Traditions",
+          "Orange Pistachio Cake",
+          "Chocolate Almond Cookies",
+          "Greek Lentil Salad"
+        ]
+      ],
+      "total_parrafos": 11,
+      "total_palabras": 160
+    }
+  ]
+}

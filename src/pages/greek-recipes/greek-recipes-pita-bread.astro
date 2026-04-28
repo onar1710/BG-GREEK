@@ -1,0 +1,274 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GreekPitaRecipesGrid from '../../components/greek-pita-recipes-grid.astro';
+
+const heroImage = "/images/greek-pita-recipes.png";
+---
+
+<Layout 
+  title="Greek Recipes with Pita & Bread - Homemade Flatbreads & Wraps"
+  description="Learn to make Greek pita bread at home and create authentic wraps. From homemade gyro to souvlaki sandwiches, master Mediterranean flatbread recipes."
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Recipes with Pita & Bread" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Recipes with Pita & Bread</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Homemade Flatbreads & Wraps
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>Walk through any Greek neighborhood and the smell of baking bread fills the air. From corner bakeries turning out fresh loaves to street vendors warming pita on griddles, bread anchors every Greek meal. It serves as plate, utensil, and foundation—sometimes all three simultaneously.</p>
+
+        <p>Mastering <strong>Greek recipes with pita bread</strong> opens possibilities that store-bought versions cannot match. Warm, pillowy flatbread fresh from the skillet transforms simple ingredients into something extraordinary. These preparations represent an essential component of the broader tradition of <a href="/greek-recipes">traditional Greek recipes</a>, one that emphasizes the foundational role of bread in Mediterranean dining.</p>
+
+        <p>This guide covers the essential bread-making techniques of Greek cuisine. From the pocketless flatbread that cradles souvlaki to the crusty country loaves that accompany meals, these recipes connect home cooks to traditions stretching back millennia.</p>
+
+        <hr />
+
+        <h2>The Role of Bread in Greek Cuisine</h2>
+
+        <p>Bread in Greece transcends mere accompaniment. It functions as edible plateware, soaking sauces and juices that would otherwise be lost. It serves as utensil, used to scoop dips and stews. It provides the structural foundation for portable meals eaten while walking through Athens or island-hopping across the Aegean.</p>
+
+        <h3>Pita: The Universal Wrapper</h3>
+
+        <p>Greek pita differs from Middle Eastern versions in crucial ways. It is softer, thicker, and typically pocketless. Rather than splitting open, it wraps around fillings or serves as a base for toppings. This structural difference reflects distinct culinary traditions.</p>
+
+        <p>Fresh pita possesses subtle sweetness from its wheat flour, a slight chew from proper gluten development, and the characteristic blistered surface that comes from high-heat cooking. These qualities diminish within hours of baking, making homemade versions worth the effort.</p>
+
+        <h3>Horiatiko Psomi: Village Bread</h3>
+
+        <p>Beyond flatbread, Greek baking encompasses crusty country loaves that accompany sit-down meals. These hearty breads, often made with whole grains or mixed flours, develop complex flavors through long fermentation. They require more time and skill than pita but reward the effort with results impossible to purchase commercially.</p>
+
+        <h3>Phyllo: Paper-Thin Possibilities</h3>
+
+        <p>While technically pastry rather than bread, phyllo deserves mention in any discussion of Greek flour-based preparations. The tissue-thin sheets create spanakopita, baklava, and countless savory and sweet pies. Mastering phyllo extends the bread-maker's skills into new territories.</p>
+
+        <hr />
+
+        <h2>Homemade Greek Pita Bread</h2>
+
+        <p>Creating pita at home requires no special equipment—just a hot skillet and attention to technique. The results surpass anything available commercially.</p>
+
+        <h3>Classic Greek Pita</h3>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 teaspoons active dry yeast</li>
+          <li>1 teaspoon sugar</li>
+          <li>2/3 cup warm water (110°F)</li>
+          <li>1/2 cup warm milk (110°F)</li>
+          <li>2 tablespoons olive oil, plus more for the bowl</li>
+          <li>1 1/4 teaspoons salt</li>
+          <li>3 cups bread flour, plus more as needed</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>In a large bowl, dissolve yeast and sugar in warm water. Let stand 5 minutes until foamy. Add warm milk, olive oil, salt, and 1 1/2 cups flour. Stir until smooth.</p>
+
+        <p>Gradually add remaining flour, kneading until dough becomes smooth and elastic—about 8 minutes by hand or 5 minutes with a mixer. The dough should be soft but not sticky.</p>
+
+        <p>Place in an oiled bowl, turning to coat. Cover and let rise in a warm place until doubled, about 1 1/2 hours.</p>
+
+        <p>Punch down dough and divide into 6-8 pieces. Roll each into a ball, then flatten into rounds approximately 1/4 inch thick and 7-8 inches in diameter.</p>
+
+        <p>Heat a heavy skillet or griddle over medium-high heat. Cook each pita 1-2 minutes per side until puffed and lightly browned. Wrap cooked pitas in a clean towel to keep warm and soft.</p>
+
+        <h3>Whole Wheat Pita</h3>
+
+        <p>For a heartier version, substitute 1 1/2 cups whole wheat flour for an equal amount of bread flour. The whole wheat adds nuttiness and nutrition while maintaining the essential character of the bread. These pitas pair particularly well with robust fillings like grilled lamb or spicy sausages.</p>
+
+        <hr />
+
+        <h2>Greek Wraps and Sandwiches</h2>
+
+        <p>With fresh pita in hand, countless Greek street foods become possible at home.</p>
+
+        <h3>Chicken Souvlaki Pita Wrap</h3>
+
+        <p>This iconic street food combines grilled marinated chicken with fresh vegetables and cooling tzatziki.</p>
+
+        <p><strong>For the chicken:</strong></p>
+        <ul>
+          <li>2 pounds boneless chicken thighs, cut into 1 1/2-inch pieces</li>
+          <li>1/4 cup olive oil</li>
+          <li>1/4 cup lemon juice</li>
+          <li>4 cloves garlic, minced</li>
+          <li>2 teaspoons dried oregano</li>
+          <li>1 teaspoon salt</li>
+          <li>1/2 teaspoon black pepper</li>
+        </ul>
+
+        <p><strong>For assembly:</strong></p>
+        <ul>
+          <li>6-8 warm pita breads</li>
+          <li>1 cup tzatziki</li>
+          <li>2 tomatoes, diced</li>
+          <li>1 red onion, thinly sliced</li>
+          <li>1/2 cup fresh parsley, chopped</li>
+          <li>Lemon wedges</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Combine olive oil, lemon juice, garlic, oregano, salt, and pepper. Add chicken and marinate at least 2 hours, preferably overnight.</p>
+
+        <p>Thread chicken onto skewers. Grill over medium-high heat, turning occasionally, until cooked through and lightly charred—about 12-15 minutes.</p>
+
+        <p>Warm pita briefly on the grill. Spread with tzatziki, add chicken, tomatoes, onion, and parsley. Squeeze lemon over top, wrap, and serve immediately.</p>
+
+        <h3>Greek Gyro</h3>
+
+        <p>While traditional gyro uses vertical rotisserie, this home version captures the essential flavors.</p>
+
+        <p><strong>For the meat:</strong></p>
+        <ul>
+          <li>1 pound ground lamb</li>
+          <li>1 pound ground beef</li>
+          <li>1 onion, finely grated</li>
+          <li>4 cloves garlic, minced</li>
+          <li>2 teaspoons dried oregano</li>
+          <li>1 1/2 teaspoons ground cumin</li>
+          <li>1 teaspoon salt</li>
+          <li>1/2 teaspoon black pepper</li>
+          <li>1/4 teaspoon ground cinnamon</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Combine all ingredients thoroughly. Form into a loaf and place on a baking sheet. Bake at 375°F for 45-50 minutes until internal temperature reaches 165°F.</p>
+
+        <p>Let rest 10 minutes, then slice thinly. For authentic texture, sear slices in a hot skillet until edges crisp.</p>
+
+        <p>Serve on warm pita with tzatziki, tomatoes, onions, and french fries tucked inside—the traditional Greek presentation.</p>
+
+        <h3>Greek Pita Sandwich (Vegetarian)</h3>
+
+        <p>A lighter option highlighting fresh vegetables and Mediterranean flavors.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 pita breads, warmed</li>
+          <li>2 cups fresh spinach, chopped</li>
+          <li>1 cucumber, diced</li>
+          <li>1 cup cherry tomatoes, halved</li>
+          <li>1/2 cup Kalamata olives, pitted and sliced</li>
+          <li>1/2 red onion, thinly sliced</li>
+          <li>1/2 cup feta cheese, crumbled</li>
+          <li>1/2 cup hummus</li>
+          <li>Fresh basil leaves</li>
+        </ul>
+
+        <p><strong>For the dressing:</strong></p>
+        <ul>
+          <li>3 tablespoons olive oil</li>
+          <li>2 tablespoons lemon juice</li>
+          <li>1 clove garlic, minced</li>
+          <li>1/2 teaspoon dried oregano</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Whisk dressing ingredients together. Toss vegetables with dressing. Spread hummus inside each pita, fill with vegetable mixture, and serve.</p>
+
+        <hr />
+
+        <h2>Advanced Bread: Horiatiko Psomi</h2>
+
+        <p>For those ready to expand beyond flatbread, Greek country bread offers satisfying complexity.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 1/2 cups warm water</li>
+          <li>2 teaspoons active dry yeast</li>
+          <li>1 teaspoon honey</li>
+          <li>4 cups bread flour</li>
+          <li>1 cup whole wheat flour</li>
+          <li>2 teaspoons salt</li>
+          <li>3 tablespoons olive oil</li>
+          <li>Additional flour for dusting</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Dissolve yeast and honey in warm water. Let stand 10 minutes until foamy.</p>
+
+        <p>Combine flours and salt in a large bowl. Make a well and add yeast mixture and olive oil. Stir until dough forms.</p>
+
+        <p>Knead 10 minutes until smooth and elastic. The dough should pass the windowpane test—stretch a small piece thin enough to see light through without tearing.</p>
+
+        <p>Place in an oiled bowl, cover, and let rise until doubled—about 2 hours.</p>
+
+        <p>Punch down and shape into a round loaf. Place on a cornmeal-dusted baking sheet. Cover and let rise 45 minutes.</p>
+
+        <p>Preheat oven to 450°F with a baking stone or heavy baking sheet inside. Slash the top of the loaf with a sharp knife. Slide onto the preheated stone. Bake 10 minutes, then reduce heat to 400°F and bake 25-30 minutes more until crust is deep golden and internal temperature reaches 200°F.</p>
+
+        <p>Cool completely on a wire rack before slicing.</p>
+
+        <hr />
+
+        <h2>Tips for Bread-Making Success</h2>
+
+        <h3>Temperature Matters</h3>
+
+        <p>Yeast activates best between 105-115°F. Too cool and rising slows dramatically. Too hot and yeast dies. Use a thermometer until you can judge by touch.</p>
+
+        <h3>Humidity Affects Flour</h3>
+
+        <p>Flour absorbs moisture from the air. On humid days, you may need extra flour. In dry climates, slightly less. Learn to judge dough by feel rather than measuring precisely.</p>
+
+        <h3>The Windowpane Test</h3>
+
+        <p>Properly kneaded dough stretches thin enough to see light through without tearing. This indicates developed gluten that will trap gas during rising and create good texture.</p>
+
+        <h3>Steam Creates Crust</h3>
+
+        <p>For crusty loaves, introduce steam during the first minutes of baking. Place a cast-iron pan in the oven while preheating and add ice cubes when loading the bread. The steam delays crust formation, allowing maximum oven spring.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can I make pita without yeast?</h3>
+
+        <p>Yes, though the texture differs. Flatbreads made with baking powder or sourdough starter produce acceptable results. However, yeast-raised pita offers the authentic chew and flavor that define the bread.</p>
+
+        <h3>Why doesn't my pita puff?</h3>
+
+        <p>Proper puffing requires sufficient heat and moisture. Ensure your skillet or griddle is hot enough that dough sizzles immediately upon contact. Roll dough evenly—thin spots prevent proper puffing. Fresh dough works better than refrigerated.</p>
+
+        <h3>Can I freeze homemade pita?</h3>
+
+        <p>Absolutely. Cool completely, stack with parchment between layers, and freeze in airtight bags. Reheat directly from frozen in a hot skillet or wrapped in foil in a 350°F oven. Quality remains excellent for 2-3 months.</p>
+
+        <h3>What's the difference between gyro and souvlaki?</h3>
+
+        <p>Souvlaki features cubed meat grilled on skewers. Gyro uses seasoned ground meat formed into a loaf and sliced. Both traditionally serve in pita with similar toppings, but the meat preparation differs fundamentally.</p>
+
+        <h3>Is bread flour necessary?</h3>
+
+        <p>Bread flour's higher protein content develops stronger gluten, producing better texture. All-purpose flour works in a pinch, but results are less chewy and satisfying. For best results, use bread flour as specified.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>Bread-making connects cooks to fundamental processes that have sustained human civilization. In Greek cuisine, this connection feels particularly strong—the same techniques, the same ingredients, the same satisfaction have characterized Mediterranean baking for millennia.</p>
+
+        <p>Whether producing a quick batch of pita for weeknight wraps or dedicating a weekend afternoon to country bread, these recipes reward the effort with results that transcend the ordinary. The aroma of baking bread, the satisfaction of tearing into a warm loaf, the pleasure of sharing homemade food with others—these experiences justify learning traditional techniques.</p>
+
+        <p>Start with simple pita. Master the basic technique. Then expand into more complex preparations as confidence grows. The journey into Greek bread-making offers rewards at every stage.</p>
+      </div>
+    </div>
+  </div>
+
+  <GreekPitaRecipesGrid maxCards={4} />
+</Layout>

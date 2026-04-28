@@ -1,0 +1,282 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import EasyGreekRecipesGrid from '../../components/easy-greek-recipes-grid.astro';
+
+const heroImage = "/images/easy-greek-recipes.png";
+---
+
+<Layout 
+  title="Easy Greek Recipes - Simple Mediterranean Dishes for Busy Cooks"
+  description="Discover easy Greek recipes perfect for weeknight dinners. From quick souvlaki to one-pan meals, learn simple techniques for authentic Mediterranean flavors."
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Easy Greek Recipes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Easy Greek Recipes</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Simple Mediterranean Dishes for Busy Cooks
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>The cuisine of Greece has a reputation for complexity, with dishes like moussaka and pastitsio requiring hours of preparation. However, much of Greek home cooking consists of straightforward recipes that come together quickly and deliver exceptional flavor with minimal effort.</p>
+
+        <p>These <strong>easy Greek recipes</strong> demonstrate that authentic Mediterranean flavors do not require advanced techniques or hard-to-find ingredients. From quick weeknight dinners to <strong>simple Greek recipes</strong> perfect for beginners, this collection focuses on accessible preparations that respect traditional flavors while accommodating modern schedules.</p>
+
+        <p>Whether seeking <strong>easy Greek recipes for dinner</strong> after a long workday or wanting to explore Mediterranean cooking without intimidation, these dishes provide an ideal starting point. They represent one approach within the broader world of <a href="/greek-recipes">traditional Greek recipes</a>, offering a gentler entry into this rich culinary tradition.</p>
+
+        <hr />
+
+        <h2>The Philosophy of Simple Greek Cooking</h2>
+
+        <p>Greek village cooking has always emphasized simplicity. Home cooks in Greece traditionally worked with what was available locally, preparing meals that highlighted quality ingredients rather than complicated techniques. This approach remains relevant today.</p>
+
+        <p>The key to <strong>Greek recipes easy</strong> enough for daily cooking lies in understanding a few fundamental principles. Master these, and countless variations become possible.</p>
+
+        <h3>Quality Over Complexity</h3>
+
+        <p>A Greek salad requires no cooking—only exceptional tomatoes, good feta, and quality olive oil. Grilled souvlaki needs nothing more than meat, lemon, garlic, and oregano. The ingredients do the work.</p>
+
+        <p>This principle guides all easy Greek preparations. Rather than masking ingredients with heavy sauces or elaborate techniques, simple recipes allow each component to contribute its natural character.</p>
+
+        <h3>The Power of the Marinade</h3>
+
+        <p>Many quick Greek recipes rely on marinades to develop flavor. The classic combination of olive oil, lemon juice, garlic, and oregano transforms basic proteins into something special with minimal active cooking time.</p>
+
+        <p>Marinating can happen while attending to other tasks. Fifteen minutes provides noticeable improvement; two to four hours yields restaurant-quality results. The hands-on time remains minimal regardless.</p>
+
+        <h3>One-Pan Efficiency</h3>
+
+        <p>Greek cuisine includes numerous one-pan dishes that minimize cleanup while maximizing flavor. Chicken and potatoes roasted together in lemon and oregano. Shrimp with tomatoes and feta baked until bubbling. These preparations require little attention during cooking.</p>
+
+        <hr />
+
+        <h2>Essential Ingredients for Easy Greek Cooking</h2>
+
+        <p>Keeping a small collection of Greek pantry staples enables quick Mediterranean meals any night of the week.</p>
+
+        <h3>Olive Oil</h3>
+
+        <p>Extra virgin olive oil is non-negotiable. It serves as cooking medium, flavoring agent, and finishing oil. A single quality bottle replaces multiple lesser oils.</p>
+
+        <h3>Lemons</h3>
+
+        <p>Fresh lemons appear in virtually every category of Greek cooking. The juice provides acidity; the zest contributes aromatic oils. Keep several on hand at all times.</p>
+
+        <h3>Dried Oregano</h3>
+
+        <p>Greek oregano has a distinctive pungency that defines the cuisine. Purchase dried oregano on the branch when possible, crushing leaves between your palms before use.</p>
+
+        <h3>Feta Cheese</h3>
+
+        <p>Authentic Greek feta—made from sheep's milk or sheep and goat's milk—adds instant Mediterranean character to any dish. Crumble over salads, stuff into peppers, or serve alongside roasted vegetables.</p>
+
+        <h3>Garlic</h3>
+
+        <p>Fresh garlic provides the aromatic foundation for countless Greek dishes. Keep a bulb or two in the pantry; it stores well and sees constant use.</p>
+
+        <h3>Tomatoes</h3>
+
+        <p>Good quality canned whole tomatoes provide better flavor than out-of-season fresh tomatoes. They form the base for quick sauces, soups, and braises.</p>
+
+        <hr />
+
+        <h2>Quick Greek Recipes for Weeknight Dinners</h2>
+
+        <p>The following recipes require thirty minutes or less of active cooking time, making them ideal for busy evenings.</p>
+
+        <h3>Quick Greek Chicken Souvlaki Skewers</h3>
+
+        <p>This streamlined version delivers authentic souvlaki flavor without lengthy preparation.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1.5 pounds boneless, skinless chicken thighs, cut into chunks</li>
+          <li>3 tablespoons olive oil</li>
+          <li>2 tablespoons lemon juice</li>
+          <li>3 cloves garlic, minced</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>1/2 teaspoon salt</li>
+          <li>1/4 teaspoon black pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Combine olive oil, lemon juice, garlic, oregano, salt, and pepper in a bowl. Add chicken chunks and toss to coat. While the grill or broiler heats, thread chicken onto skewers.</p>
+
+        <p>Cook over medium-high heat for 12-15 minutes, turning occasionally, until chicken reaches 165°F and develops light charring. Serve with warm pita and store-bought tzatziki for a complete meal.</p>
+
+        <h3>One-Pan Greek Lemon Chicken and Potatoes</h3>
+
+        <p>This classic preparation requires minimal hands-on time while delivering impressive results.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 chicken thighs</li>
+          <li>1 pound small potatoes, halved</li>
+          <li>1/3 cup olive oil</li>
+          <li>1/4 cup lemon juice</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>1/2 teaspoon paprika</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Preheat oven to 425°F. Whisk olive oil, lemon juice, garlic, oregano, paprika, salt, and pepper in a large roasting pan. Add potatoes and toss to coat.</p>
+
+        <p>Nestle chicken thighs among the potatoes, skin-side up. Roast for 40-45 minutes until chicken is golden and potatoes are tender. No basting required—the oven does the work.</p>
+
+        <h3>Quick Greek Village Salad (Horiatiki)</h3>
+
+        <p>The ultimate no-cook Greek dish comes together in ten minutes.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 ripe tomatoes, cut into wedges</li>
+          <li>1 cucumber, sliced thickly</li>
+          <li>1/2 red onion, sliced</li>
+          <li>1 green bell pepper, sliced</li>
+          <li>1/2 cup Kalamata olives</li>
+          <li>8 ounces Greek feta cheese</li>
+          <li>1/4 cup extra virgin olive oil</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>Salt to taste</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Combine tomatoes, cucumber, onion, pepper, and olives in a large bowl. Place the block of feta on top rather than crumbling it.</p>
+
+        <p>Drizzle with olive oil and sprinkle generously with oregano. Add salt sparingly—the feta provides plenty of saltiness. Serve immediately with crusty bread.</p>
+
+        <h3>15-Minute Greek Shrimp with Feta</h3>
+
+        <p>This impressive dish requires minimal effort but delivers maximum flavor.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 pound large shrimp, peeled and deveined</li>
+          <li>1 can (14 ounces) diced tomatoes</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/4 cup olive oil</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>1/2 teaspoon red pepper flakes</li>
+          <li>4 ounces feta cheese, crumbled</li>
+          <li>Fresh parsley for garnish</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Heat olive oil in a large oven-safe skillet over medium heat. Add garlic and sauté for 30 seconds until fragrant. Add tomatoes, oregano, and red pepper flakes. Simmer for 5 minutes.</p>
+
+        <p>Add shrimp to the sauce and cook for 3-4 minutes until pink. Top with crumbled feta and place under the broiler for 2-3 minutes until feta softens slightly. Garnish with parsley and serve.</p>
+
+        <h3>Quick Greek Lentil Soup (Fakes)</h3>
+
+        <p>This hearty soup comes together in about thirty minutes and requires minimal attention.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 cup brown or green lentils</li>
+          <li>1 onion, diced</li>
+          <li>2 carrots, diced</li>
+          <li>2 stalks celery, diced</li>
+          <li>3 cloves garlic, minced</li>
+          <li>1 can (14 ounces) diced tomatoes</li>
+          <li>4 cups vegetable broth</li>
+          <li>1/4 cup olive oil</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>2 bay leaves</li>
+          <li>Salt and pepper</li>
+          <li>Red wine vinegar for serving</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Rinse lentils and check for stones. Heat 2 tablespoons olive oil in a pot over medium heat. Sauté onion, carrots, and celery for 5 minutes until softened. Add garlic and cook for 1 minute.</p>
+
+        <p>Add lentils, tomatoes, broth, oregano, and bay leaves. Bring to a boil, then reduce heat and simmer for 25-30 minutes until lentils are tender. Season with salt and pepper.</p>
+
+        <p>Stir in remaining olive oil just before serving. Pass red wine vinegar at the table for diners to add to taste.</p>
+
+        <hr />
+
+        <h2>Time-Saving Tips for Greek Cooking</h2>
+
+        <h3>Prep Ahead</h3>
+
+        <p>Marinate proteins the night before. Chop vegetables in advance. Cook grains in large batches. These simple preparations make weeknight cooking nearly effortless.</p>
+
+        <h3>Embrace Store-Bought Helpers</h3>
+
+        <p>Quality store-bought tzatziki, hummus, and pita bread allow assembly of authentic Greek meals without making every component from scratch. Focus homemade efforts on the main dish.</p>
+
+        <h3>Master the Sheet Pan</h3>
+
+        <p>Many Greek dishes adapt beautifully to sheet pan cooking. Protein and vegetables cook together, flavors meld, and cleanup is minimal. The oven does the work while you attend to other tasks.</p>
+
+        <h3>Keep It Simple</h3>
+
+        <p>A properly dressed Greek salad with good bread constitutes a complete meal. Grilled protein with lemon and oregano needs no elaborate sauce. Resist the urge to overcomplicate.</p>
+
+        <hr />
+
+        <h2>Building a Greek Pantry for Quick Meals</h2>
+
+        <p>A well-stocked Greek pantry enables spontaneous Mediterranean cooking. Keep these items on hand:</p>
+
+        <ul>
+          <li><strong>Proteins:</strong> Chicken thighs, shrimp (frozen), canned chickpeas, feta cheese</li>
+          <li><strong>Vegetables:</strong> Tomatoes, cucumbers, onions, potatoes, spinach (frozen)</li>
+          <li><strong>Pantry:</strong> Olive oil, lemons, garlic, dried oregano, canned tomatoes, rice, orzo</li>
+          <li><strong>Helpers:</strong> Store-bought tzatziki, pita bread, olives, capers</li>
+        </ul>
+
+        <p>With these ingredients available, a Greek-inspired meal is always within reach.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can authentic Greek food be quick?</h3>
+
+        <p>Absolutely. Many traditional Greek dishes are inherently simple. The cuisine emphasizes quality ingredients prepared straightforwardly. Complex dishes like moussaka exist, but they represent special occasion cooking rather than daily fare.</p>
+
+        <h3>What makes a recipe "easy"?</h3>
+
+        <p>For the purposes of this collection, easy recipes require thirty minutes or less of active cooking time, use readily available ingredients, and do not demand advanced techniques. They are achievable for cooks of all skill levels.</p>
+
+        <h3>Do easy recipes sacrifice authenticity?</h3>
+
+        <p>Not at all. These recipes respect traditional flavor profiles while streamlining techniques. The results taste genuinely Greek because they use authentic ingredients and proper seasoning.</p>
+
+        <h3>What is the quickest Greek dish to prepare?</h3>
+
+        <p>Greek village salad requires no cooking and comes together in ten minutes. Grilled souvlaki takes about twenty minutes total. Both deliver full Mediterranean flavor with minimal effort.</p>
+
+        <h3>Can these recipes be made ahead?</h3>
+
+        <p>Many improve with time. Marinated proteins can wait a day. Lentil soup and stews taste better the next day. Salads should be dressed just before serving, but components can be prepped in advance.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>Greek cooking does not require elaborate preparation or extensive time commitments. The recipes in this collection demonstrate that authentic Mediterranean flavors are accessible to busy home cooks.</p>
+
+        <p>By focusing on quality ingredients, simple techniques, and proper seasoning, these easy preparations deliver results that honor Greek culinary traditions while fitting modern lifestyles.</p>
+
+        <p>The journey into Greek cooking begins with these accessible recipes. As confidence grows, more complex preparations become approachable. But these simple dishes remain valuable—perfect for weeknight dinners, casual entertaining, and any occasion requiring excellent food without extensive effort.</p>
+      </div>
+    </div>
+  </div>
+
+  <EasyGreekRecipesGrid maxCards={4} />
+</Layout>

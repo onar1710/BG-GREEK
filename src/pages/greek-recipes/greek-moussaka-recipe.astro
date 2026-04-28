@@ -1,0 +1,287 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-moussaka-recipe.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Moussaka",
+  "description": "Authentic Greek moussaka with layers of fried eggplant, potatoes, spiced meat sauce, and thick béchamel. Includes make-ahead tips and troubleshooting for clean slices every time.",
+  "image": "/images/greek-moussaka-recipe.png",
+  "author": { "@type": "Organization", "name": "BG Greek" },
+  "prepTime": "PT60M",
+  "cookTime": "PT60M",
+  "totalTime": "PT2H30M",
+  "recipeYield": "8 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": "traditional greek recipes, authentic greek moussaka, moussaka recipe, greek eggplant casserole",
+  "recipeIngredient": [
+    "2 large eggplants, sliced 1/3-inch thick",
+    "2 pounds russet potatoes, sliced 1/4-inch thick",
+    "1.5 pounds ground lamb or beef",
+    "2 large onions, finely diced",
+    "4 cloves garlic, minced",
+    "1 cup tomato sauce",
+    "1/2 cup dry red wine",
+    "1 teaspoon ground cinnamon",
+    "1/2 teaspoon allspice",
+    "2 tablespoons fresh parsley, chopped",
+    "Salt and pepper to taste",
+    "6 tablespoons butter",
+    "6 tablespoons all-purpose flour",
+    "3 cups whole milk, warmed",
+    "3 egg yolks",
+    "6 ounces kefalotyri or kasseri cheese, grated",
+    "Olive oil for frying"
+  ],
+  "recipeInstructions": [
+    { "@type": "HowToStep", "text": "Salt eggplant slices and let sit 30 minutes. Rinse, pat dry, and fry in batches until golden. Drain well." },
+    { "@type": "HowToStep", "text": "Fry potato slices until lightly golden. Drain on paper towels." },
+    { "@type": "HowToStep", "text": "Cook onions and garlic in olive oil until soft. Add ground meat and brown. Add wine, cook until evaporated. Add tomato sauce, cinnamon, allspice, salt, pepper. Simmer 30 minutes until thick." },
+    { "@type": "HowToStep", "text": "Make béchamel: melt butter, whisk in flour, gradually add warm milk until thick. Cool slightly, whisk in egg yolks and half the grated cheese." },
+    { "@type": "HowToStep", "text": "Layer: potatoes on bottom, eggplant, meat sauce, remaining eggplant, béchamel on top. Sprinkle remaining cheese." },
+    { "@type": "HowToStep", "text": "Bake at 375°F for 45-50 minutes until golden. Rest 20-30 minutes before slicing." }
+  ]
+};
+---
+
+<Layout 
+  title="Greek Moussaka Recipe - Authentic Layers with Perfect Slices Every Time"
+  description="Traditional Greek moussaka with fried eggplant, spiced lamb, and thick béchamel. Timeline, make-ahead tips, and troubleshooting for clean slices."
+  keywords={["traditional greek recipes", "authentic greek moussaka", "moussaka recipe", "greek eggplant casserole", "greek moussaka"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-violet-900 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img src={heroImage} alt="Greek Moussaka with Golden Béchamel" class="absolute inset-0 w-full h-full object-cover opacity-30" />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Moussaka</h1>
+      <p class="text-xl md:text-2xl text-violet-100 max-w-3xl mx-auto leading-relaxed">
+        The Authentic Recipe That Holds Its Shape When Sliced
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p><strong>Greek moussaka</strong> is the dish that separates casual Greek cooking from the real thing. Layers of fried eggplant, thinly sliced potatoes, a deeply spiced meat sauce, and a thick béchamel that bakes into a golden crust. When it works, each slice holds its shape and you see distinct, beautiful layers on the plate. When it does not work, you get a soggy, sliding pile that tastes good but looks like a disaster.</p>
+
+        <p>The difference is not talent or experience. It is moisture control at every stage. Every step in this recipe exists to remove or manage water: salting the eggplant, reducing the meat sauce until thick, making the béchamel dense enough to set, and resting the finished dish long enough for the layers to bond. Once you understand the <em>why</em> behind each step, the technique becomes intuitive. For more <a href="/greek-recipes">traditional Greek recipes</a>, visit the main hub.</p>
+
+        <hr />
+
+        <h2>Why Most Moussaka Falls Apart</h2>
+
+        <p>Online moussaka recipes share three recurring problems:</p>
+
+        <ul>
+          <li><strong>Watery meat sauce:</strong> The sauce is cooked until "done" but not reduced enough. Excess liquid seeps into the layers during baking and the structure collapses.</li>
+          <li><strong>Skip the eggplant prep:</strong> Unsalted eggplant holds water that releases during baking, creating steam between layers.</li>
+          <li><strong>Thin béchamel:</strong> A sauce-like béchamel cannot support the weight above it. It needs to be thick enough to hold its shape when poured.</li>
+        </ul>
+
+        <p>This recipe addresses every one of these problems with specific, non-negotiable techniques. Follow them in order and you will get clean, restaurant-quality slices.</p>
+
+        <hr />
+
+        <h2>The Real Timeline</h2>
+
+        <p>Every recipe says "1 hour." That is the baking time, not the total time. Here is an honest breakdown:</p>
+
+        <ul>
+          <li><strong>Prep (eggplant salting, potato slicing, onion dicing):</strong> 30 minutes</li>
+          <li><strong>Meat sauce simmering:</strong> 45-60 minutes</li>
+          <li><strong>Frying eggplant and potatoes:</strong> 25-30 minutes (can overlap with meat sauce)</li>
+          <li><strong>Making béchamel:</strong> 10 minutes</li>
+          <li><strong>Assembly:</strong> 10 minutes</li>
+          <li><strong>Baking:</strong> 45-50 minutes</li>
+          <li><strong>Resting (non-negotiable):</strong> 20-30 minutes</li>
+        </ul>
+
+        <p><strong>Total realistic time: 2.5 to 3 hours.</strong> This is a weekend or special occasion dish. Do not attempt it on a Tuesday evening. The good news: most components can be made the day before.</p>
+
+        <hr />
+
+        <h2>The Complete Recipe</h2>
+
+        <h3>Ingredients</h3>
+
+        <p><strong>Eggplant and Potatoes:</strong></p>
+        <ul>
+          <li>2 large eggplants, sliced into 1/3-inch rounds</li>
+          <li>2 pounds russet potatoes, peeled and sliced into 1/4-inch rounds</li>
+          <li>Kosher salt for sweating eggplant</li>
+          <li>Olive oil for shallow frying</li>
+        </ul>
+
+        <p><strong>Meat Sauce:</strong></p>
+        <ul>
+          <li>1.5 pounds ground lamb or beef (or a 50/50 mix)</li>
+          <li>2 large onions, finely diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/2 cup dry red wine</li>
+          <li>1 cup tomato sauce</li>
+          <li>1 teaspoon ground cinnamon</li>
+          <li>1/2 teaspoon allspice</li>
+          <li>2 tablespoons fresh parsley, chopped</li>
+          <li>3 tablespoons olive oil</li>
+          <li>Salt and pepper to taste</li>
+        </ul>
+
+        <p><strong>Thick Béchamel:</strong></p>
+        <ul>
+          <li>6 tablespoons butter</li>
+          <li>6 tablespoons all-purpose flour</li>
+          <li>3 cups whole milk, warmed</li>
+          <li>3 large egg yolks</li>
+          <li>3 ounces kefalotyri or kasseri cheese, grated (for béchamel)</li>
+          <li>Pinch of nutmeg</li>
+          <li>Salt to taste</li>
+        </ul>
+
+        <p><strong>Assembly:</strong></p>
+        <ul>
+          <li>3 ounces kefalotyri or kasseri cheese, grated (for topping)</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p><strong>Step 1: Sweat the Eggplant (30 minutes)</strong></p>
+        <p>Lay eggplant slices in a colander. Sprinkle generously with kosher salt on both sides. Let sit for 30 minutes. You will see beads of moisture on the surface. This is the water that would otherwise steam your moussaka from the inside. Rinse the slices under cold water and pat thoroughly dry with paper towels. Do not skip this step.</p>
+
+        <p><strong>Step 2: Fry the Vegetables (25-30 minutes)</strong></p>
+        <p>Heat olive oil in a large skillet over medium-high heat. Fry eggplant slices in batches, 2-3 minutes per side, until golden and tender. Drain on a wire rack or paper towels. Fry the potato slices in the same oil until lightly golden, about 2 minutes per side. Drain well. The vegetables should be cooked through but not falling apart.</p>
+
+        <p><em>Healthier alternative:</em> Brush slices with olive oil and roast on a sheet pan at 400°F for 20-25 minutes, flipping once. This reduces oil absorption but sacrifices some of the traditional texture.</p>
+
+        <p><strong>Step 3: Make the Meat Sauce (45-60 minutes)</strong></p>
+        <p>Heat olive oil in a deep skillet over medium heat. Cook onions for 5-6 minutes until softened. Add garlic, cook 30 seconds. Add the ground meat and break it up with a wooden spoon. Cook until browned, about 5 minutes.</p>
+
+        <p>Pour in the wine. Let it simmer until fully evaporated. Add the tomato sauce, cinnamon, allspice, salt, and pepper. Stir well. Reduce heat to low and simmer uncovered for 30-45 minutes, stirring occasionally. The sauce is ready when a spoon dragged through the bottom of the pan leaves a trail that does not immediately fill back in. If the sauce is wet enough to pour, it is not done. Stir in parsley and remove from heat.</p>
+
+        <p><strong>Step 4: Make the Thick Béchamel (10 minutes)</strong></p>
+        <p>Melt butter in a saucepan over medium heat. Whisk in flour and cook for 1 minute (this is the roux). Gradually pour in the warm milk, whisking constantly. Continue cooking and whisking until the sauce thickens enough to coat the back of a spoon heavily. Remove from heat. Let cool for 3-4 minutes. Whisk in the egg yolks one at a time, then stir in 3 ounces of grated cheese and the nutmeg. The béchamel should be thick, creamy, and hold its shape when spooned. If it is pourable like cream, it is too thin.</p>
+
+        <p><strong>Step 5: Assemble</strong></p>
+        <p>Oil a 9x13-inch baking dish. Layer in this exact order:</p>
+        <ol>
+          <li><strong>Potatoes:</strong> Single layer covering the entire bottom</li>
+          <li><strong>Half the eggplant:</strong> Slightly overlapping slices</li>
+          <li><strong>All the meat sauce:</strong> Spread evenly</li>
+          <li><strong>Remaining eggplant:</strong> Even layer on top of the meat</li>
+          <li><strong>Béchamel:</strong> Spread thickly and evenly to the edges</li>
+          <li><strong>Cheese:</strong> Sprinkle remaining 3 ounces over the béchamel</li>
+        </ol>
+
+        <p><strong>Step 6: Bake (45-50 minutes)</strong></p>
+        <p>Bake at 375°F (190°C) for 45-50 minutes until the béchamel is deeply golden on top and the edges are bubbling. The top should have patches of dark golden brown, not just a pale yellow. If the top is still pale after 40 minutes, increase the oven temperature to 425°F for the final 5-10 minutes.</p>
+
+        <p><strong>Step 7: Rest (20-30 minutes)</strong></p>
+        <p>Remove from the oven and let the moussaka rest at room temperature for at least 20 minutes, ideally 30. This is where most people fail. Cutting too early releases steam and the layers separate. Resting allows the starches and proteins in the béchamel to set, bonding the layers together. The moussaka will still be warm when properly rested.</p>
+
+        <hr />
+
+        <h2>The Cheese Question: Kefalotyri vs Kasseri vs Parmesan</h2>
+
+        <p>Traditional Greek moussaka uses <strong>kefalotyri</strong>, a hard, salty sheep's milk cheese. It is not always available outside Greece. Here is how to substitute:</p>
+
+        <ul>
+          <li><strong>Kefalotyri (first choice):</strong> Authentic, salty, sharp. Available at Greek or Mediterranean grocery stores.</li>
+          <li><strong>Kasseri (second choice):</strong> Slightly milder and more elastic than kefalotyri. Wider availability. Excellent results.</li>
+          <li><strong>Parmesan + Pecorino blend:</strong> Mix equal parts Parmigiano-Reggiano and Pecorino Romano. The Pecorino adds the sheep's milk tang that Parmesan alone lacks.</li>
+          <li><strong>Avoid:</strong> Pre-grated Parmesan from a container. It does not melt properly and has a dusty texture. Always grate from a block.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Make-Ahead Strategy</h2>
+
+        <p>Moussaka is one of the best make-ahead dishes in Greek cooking. The flavors deepen significantly when prepared in stages.</p>
+
+        <h3>The Night Before</h3>
+        <ul>
+          <li>Make the meat sauce completely. Refrigerate overnight. The spices meld and the sauce becomes richer.</li>
+          <li>Salt and slice the eggplant. Store in an airtight container in the refrigerator.</li>
+          <li>Slice the potatoes. Submerge in cold water in the refrigerator to prevent browning.</li>
+        </ul>
+
+        <h3>Day Of</h3>
+        <ul>
+          <li>Fry the eggplant and potatoes (30 minutes)</li>
+          <li>Make the béchamel (10 minutes)</li>
+          <li>Assemble and bake</li>
+        </ul>
+
+        <p>This splits the work into manageable sessions and reduces active time on serving day to about 40 minutes.</p>
+
+        <h3>Freezing</h3>
+        <p>Assembled but unbaked moussaka freezes well for up to 3 months. Wrap tightly with plastic wrap and foil. Thaw overnight in the refrigerator before baking. Add 10-15 minutes to the baking time if starting from cold.</p>
+
+        <hr />
+
+        <h2>Troubleshooting</h2>
+
+        <h3>The Slices Collapse When Cut</h3>
+        <p>You did not rest it long enough. The minimum is 20 minutes; 30 is better. The béchamel needs time to set. If the moussaka is still actively bubbling when you cut it, the internal structure has not bonded yet.</p>
+
+        <h3>The Top Is Pale After Baking</h3>
+        <p>The béchamel layer may be too thin, or the oven temperature is low. Increase to 425°F for the final 5-10 minutes. Some recipes add a final dusting of cheese and broil for 2-3 minutes to achieve the golden crust.</p>
+
+        <h3>The Layers Are Watery</h3>
+        <p>The meat sauce was not reduced enough, or the eggplant was not properly salted and dried. Both issues stem from excess moisture. The meat sauce must be thick enough to hold a spoon trail. The eggplant must be patted completely dry after salting.</p>
+
+        <h3>The Béchamel Has Lumps</h3>
+        <p>The milk was added too quickly, or the milk was cold. Always warm the milk first and add it gradually while whisking. If lumps form, use an immersion blender for 30 seconds. They will dissolve.</p>
+
+        <h3>The Eggplant Is Greasy</h3>
+        <p>The oil was not hot enough when you added the slices. Oil below 350°F is absorbed instead of searing the surface. Work in smaller batches so the oil temperature recovers between batches. Drain on a wire rack instead of paper towels for better airflow.</p>
+
+        <hr />
+
+        <h2>What to Serve With Moussaka</h2>
+
+        <p>Moussaka is rich and complete on its own, but these sides balance the plate:</p>
+
+        <ul>
+          <li><a href="/greek-recipes/greek-chicken-recipes"><strong>Greek village salad (Horiatiki):</strong></a> The fresh tomatoes and crisp cucumber contrast the richness of the casserole</li>
+          <li><strong>Crusty bread:</strong> For soaking up any juices on the plate</li>
+          <li><strong>Tzatziki:</strong> A cool, tangy counterpoint to the warm, spiced meat</li>
+          <li><strong>Simple rice pilaf:</strong> Absorbs the sauce and extends the meal</li>
+        </ul>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can I use ground beef instead of lamb?</h3>
+        <p>Yes. Beef is milder and leaner than lamb. A 50/50 mix of lamb and beef gives the best balance of richness and accessibility. All beef works but tastes less traditionally Greek.</p>
+
+        <h3>Can I skip the potatoes?</h3>
+        <p>Yes. Omit the potato layer entirely for a lighter version. The eggplant becomes both the base and the body. Increase the eggplant by one-third to compensate for the missing layer.</p>
+
+        <h3>Is moussaka the same as lasagna?</h3>
+        <p>No. Moussaka uses eggplant and potatoes instead of pasta sheets. The meat sauce is spiced with cinnamon and allspice rather than Italian herbs. The béchamel is thicker and egg-enriched. They look similar but taste completely different.</p>
+
+        <h3>Can I assemble it the morning of and bake at dinner?</h3>
+        <p>Yes. Assemble the full dish, cover tightly, and refrigerate for up to 8 hours before baking. Add 5-10 minutes to the baking time since the dish starts cold.</p>
+
+        <h3>What makes this a traditional Greek recipe versus Turkish or Middle Eastern?</h3>
+        <p>The béchamel layer is the defining difference. Greek moussaka features a thick, egg-enriched béchamel on top, introduced by chef Nikolaos Tselementes in the 1920s. Turkish and Middle Eastern versions omit the béchamel entirely and are more stew-like. For more traditional dishes, see the <a href="/greek-recipes/authentic-traditional-greek-recipes">authentic traditional Greek recipes</a> collection.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p><strong>Greek moussaka</strong> demands time, but it does not demand skill. The three principles are straightforward: remove moisture from every component, reduce the meat sauce until thick, and rest the finished dish before cutting. Follow these rules and the layers hold, the béchamel sets into a golden crust, and each slice presents clean, distinct strata of flavor.</p>
+
+        <p>This is weekend cooking at its best. Make the meat sauce on Saturday, assemble and bake on Sunday, and serve it to a table that will remember the meal long after the dishes are cleared. For more dishes in this tradition, explore the full <a href="/greek-recipes/authentic-traditional-greek-recipes">authentic traditional Greek recipes</a> collection, or visit the main <a href="/greek-recipes">Greek recipes</a> hub.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

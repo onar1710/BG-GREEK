@@ -1,0 +1,178 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import { pickAuthorBySeed } from '../../data/authors';
+
+const CATEGORY_ORDER = [
+	'Recipes',
+	'Diet',
+	'Health',
+	'Fitness',
+	'Exercises',
+	'Rehabilitation',
+	'Appliances',
+] as const;
+
+const normalizeCategory = (value: string) => {
+	const found = CATEGORY_ORDER.find((c) => c.toLowerCase() === value.toLowerCase());
+	return found ?? value;
+};
+
+const getArticleDate = (article: CollectionEntry<'articles'>) => {
+	return (article.data.pubDate ?? article.data.date);
+};
+
+const getArticleImage = (article: CollectionEntry<'articles'>) => {
+	return (article.data.heroImage ?? article.data.image);
+};
+
+export async function getStaticPaths() {
+	const articles = await getCollection('articles');
+
+	const normalizeCategory = (value: string) => {
+		const found = CATEGORY_ORDER.find((c) => c.toLowerCase() === value.toLowerCase());
+		return found ?? value;
+	};
+
+	const getArticleCategory = (article: CollectionEntry<'articles'>) => {
+		if (article.data.category) return article.data.category;
+		const fromId = article.id.split('/')[0];
+		return normalizeCategory(fromId);
+	};
+
+	return articles.map((article) => {
+		const category = getArticleCategory(article).toLowerCase();
+		const slug = article.id.split('/').pop()!;
+		return {
+			params: { category, slug },
+			props: article,
+		};
+	});
+}
+
+type Props = CollectionEntry<'articles'>;
+
+const article = Astro.props;
+let Content: Awaited<ReturnType<typeof render>>['Content'];
+try {
+	({ Content } = await render(article));
+} catch (err) {
+	({ Content } = await render(article));
+}
+
+const categoryLabel = normalizeCategory(Astro.params.category ?? (article.data.category ?? article.id.split('/')[0]));
+const pubDate = getArticleDate(article) ?? new Date();
+const heroImage = getArticleImage(article);
+
+const keywords = article.data.tags;
+
+const authorProfile = pickAuthorBySeed(`${Astro.params.category ?? ''}/${Astro.params.slug ?? article.id}`);
+
+const canonicalURL = new URL(`/${Astro.params.category}/${Astro.params.slug}`, Astro.site).href;
+
+const isAppliances = categoryLabel.toLowerCase() === 'appliances';
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Article',
+	headline: article.data.title,
+	description: article.data.description,
+	image: heroImage
+		? (heroImage.startsWith('http') ? heroImage : new URL(heroImage, Astro.site).href)
+		: undefined,
+	datePublished: pubDate.toISOString(),
+	dateModified: (article.data.updatedDate ?? pubDate).toISOString(),
+	author: {
+		'@type': 'Person',
+		name: authorProfile.name,
+		description: authorProfile.description,
+		url: authorProfile.url,
+		image: new URL(authorProfile.imagePath, Astro.site).href,
+	},
+	mainEntityOfPage: {
+		'@type': 'WebPage',
+		'@id': canonicalURL,
+	},
+};
+---
+
+<Layout
+	title={`${article.data.title} - BG GREEK`}
+	description={article.data.description}
+	image={heroImage}
+	canonicalURL={canonicalURL}
+	openGraphType="article"
+	jsonLd={jsonLd}
+	keywords={keywords ? [...keywords, categoryLabel, authorProfile.name] : [categoryLabel, authorProfile.name]}
+	authorName={authorProfile.name}
+	authorUrl={authorProfile.url}
+>
+	<article class="container mx-auto px-4 py-12 max-w-4xl">
+		<div class="mb-8 text-center">
+			<span class="inline-block bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-bold uppercase tracking-wider mb-4">
+				{categoryLabel}
+			</span>
+			<h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4 leading-tight">
+				{article.data.title}
+			</h1>
+			<div class="flex items-center justify-center space-x-4 text-slate-500 text-sm">
+				<span class="font-medium text-slate-900">{authorProfile.name}</span>
+				<span>•</span>
+				<time datetime={pubDate.toISOString()}>
+					{pubDate.toLocaleDateString('en-US', {
+						month: 'long',
+						day: 'numeric',
+						year: 'numeric'
+					})}
+				</time>
+			</div>
+			<div class="mt-3 text-sm text-slate-600">{authorProfile.education}</div>
+		</div>
+
+		{heroImage && (
+			<img
+				src={heroImage}
+				alt={article.data.title}
+				class={isAppliances
+					? "w-full h-[400px] object-contain bg-slate-50 p-6 rounded-3xl shadow-lg mb-12"
+					: "w-full h-[400px] object-cover rounded-3xl shadow-lg mb-12"}
+			/>
+		)}
+
+		<div class="prose prose-lg prose-blue max-w-none 
+			prose-headings:text-slate-900 prose-headings:font-bold
+			prose-p:text-slate-600 prose-p:leading-relaxed
+			prose-li:text-slate-600
+			prose-img:rounded-2xl prose-img:shadow-md
+			prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline">
+			<Content />
+		</div>
+
+		<div class="mt-16 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+			<div class="flex space-x-4">
+				<button class="bg-blue-600 text-white px-6 py-2 rounded-full text-sm font-bold hover:bg-blue-700 transition-colors">
+					Share on Twitter
+				</button>
+				<button class="bg-slate-100 text-slate-700 px-6 py-2 rounded-full text-sm font-bold hover:bg-slate-200 transition-colors">
+					Share on Facebook
+				</button>
+			</div>
+			<a href="/" class="text-blue-600 font-bold hover:text-blue-800 transition-colors">
+				&larr; Back to Home
+			</a>
+		</div>
+	</article>
+</Layout>
+
+<style is:global>
+  /* Custom prose styles for a more professional look */
+  .prose h2 {
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.5em;
+  }
+  .prose p {
+    margin-bottom: 1.5em;
+  }
+</style>

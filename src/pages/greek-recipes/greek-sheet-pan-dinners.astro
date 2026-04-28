@@ -1,0 +1,348 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-sheet-pan-dinners.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Sheet Pan Chicken with Potatoes and Vegetables",
+  "description": "One-pan Greek chicken thighs roasted with lemon, oregano, potatoes, and vegetables. A complete dinner with built-in sides, ready in 40 minutes with minimal cleanup.",
+  "image": "/images/greek-sheet-pan-dinners.png",
+  "author": {
+    "@type": "Organization",
+    "name": "BG Greek"
+  },
+  "prepTime": "PT10M",
+  "cookTime": "PT30M",
+  "totalTime": "PT40M",
+  "recipeYield": "4 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": "easy greek recipes, greek recipes for dinner, greek sheet pan dinner, one pan greek chicken",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "485 calories",
+    "proteinContent": "36g",
+    "fatContent": "22g",
+    "carbohydrateContent": "38g"
+  },
+  "recipeIngredient": [
+    "8 bone-in, skin-on chicken thighs",
+    "1.5 pounds Yukon Gold potatoes, cut into 1-inch wedges",
+    "1 large zucchini, cut into 1-inch half-moons",
+    "1 red bell pepper, cut into 1-inch pieces",
+    "1 red onion, cut into thick wedges",
+    "1 cup cherry tomatoes",
+    "1/3 cup extra virgin olive oil",
+    "1/4 cup fresh lemon juice",
+    "6 cloves garlic, minced",
+    "2 tablespoons dried oregano",
+    "1 teaspoon dried thyme",
+    "1.5 teaspoons salt",
+    "1/2 teaspoon black pepper",
+    "1 lemon, sliced",
+    "1/2 cup crumbled feta cheese",
+    "1/3 cup kalamata olives",
+    "Fresh parsley for garnish"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Whisk olive oil, lemon juice, garlic, oregano, thyme, salt, and pepper in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add potato wedges and toss to coat. Spread on a sheet pan in a single layer. Roast at 425°F for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss chicken thighs with remaining marinade. Nestle among the potatoes skin-side up. Add zucchini, bell pepper, and red onion around the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roast 25-30 minutes until chicken skin is golden and internal temperature reaches 165°F. Add cherry tomatoes in the last 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top with feta, olives, and lemon slices. Rest 5 minutes before serving with pan juices and fresh parsley."
+    }
+  ]
+};
+---
+
+<Layout 
+  title="Greek Sheet Pan Dinners - One-Pan Chicken, Potatoes, and Vegetables"
+  description="Greek sheet pan dinners with chicken thighs, potatoes, and roasted vegetables in lemon-oregano marinade. Complete dinner, one pan, 40 minutes, minimal cleanup."
+  keywords={["easy greek recipes", "greek recipes for dinner", "greek sheet pan dinner", "one pan greek chicken", "greek chicken and potatoes"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-indigo-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Sheet Pan Dinner with Chicken, Potatoes, and Vegetables" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Sheet Pan Dinners</h1>
+      <p class="text-xl md:text-2xl text-indigo-100 max-w-3xl mx-auto leading-relaxed">
+        One Pan. 40 Minutes. Complete Dinner. Minimal Cleanup.
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p>The appeal of <strong>Greek sheet pan dinners</strong> is simple: everything cooks on one pan, the oven does the work, and the lemon-oregano-olive oil combination transforms basic chicken and vegetables into something that tastes like it came from a Mediterranean kitchen. Most online versions stop there. This one goes further by explaining how to cut vegetables so they finish at the same time, how to build a proper pan sauce from the drippings, and how to turn leftovers into three completely different meals the next day.</p>
+
+        <p>This is one of the most practical <a href="/greek-recipes/easy-greek-recipes">easy Greek recipes</a> in the collection because it delivers a complete dinner: protein, starch, and vegetables, from a single sheet pan with 10 minutes of hands-on prep. If you are working through <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a> and need a weeknight workhorse, this is it.</p>
+
+        <hr />
+
+        <h2>Why This Version Works Better Than Most</h2>
+
+        <p>Most Greek sheet pan recipes online share the same flaw: they throw everything on the pan at the same time and hope for the best. Potatoes need 15 minutes more than zucchini. Chicken thighs need 25-30 minutes. Cherry tomatoes burst in 10. If you ignore these differences, you get mushy zucchini, undercooked potatoes, or both.</p>
+
+        <p>This recipe staggers the vegetables by cooking time. Potatoes go in first for a head start. Dense vegetables join with the chicken. Tomatoes go in at the end. The result: every component finishes at the same moment, properly cooked.</p>
+
+        <p>The second advantage is the pan sauce. The marinade, chicken drippings, and potato starch concentrate on the sheet pan during roasting. Most people scrape this into the trash. That is the best part. Spoon it over the plated chicken and potatoes before serving. It is a free sauce that requires zero extra work.</p>
+
+        <hr />
+
+        <h2>The Complete Recipe</h2>
+
+        <h3>Ingredients</h3>
+
+        <p><strong>For the Chicken:</strong></p>
+        <ul>
+          <li>8 bone-in, skin-on chicken thighs (about 3 pounds)</li>
+          <li>1.5 teaspoons salt</li>
+          <li>1/2 teaspoon black pepper</li>
+        </ul>
+
+        <p><strong>For the Lemon-Oregano Marinade:</strong></p>
+        <ul>
+          <li>1/3 cup extra virgin olive oil</li>
+          <li>1/4 cup fresh lemon juice</li>
+          <li>6 cloves garlic, minced</li>
+          <li>2 tablespoons dried oregano</li>
+          <li>1 teaspoon dried thyme</li>
+        </ul>
+
+        <p><strong>For the Vegetables:</strong></p>
+        <ul>
+          <li>1.5 pounds Yukon Gold potatoes, cut into 1-inch wedges</li>
+          <li>1 large zucchini, cut into 1-inch half-moons</li>
+          <li>1 red bell pepper, cut into 1-inch pieces</li>
+          <li>1 red onion, cut into thick wedges (root end intact to hold layers together)</li>
+          <li>1 cup cherry tomatoes, left whole</li>
+        </ul>
+
+        <p><strong>For Finishing:</strong></p>
+        <ul>
+          <li>1 lemon, thinly sliced</li>
+          <li>1/2 cup crumbled feta cheese</li>
+          <li>1/3 cup kalamata olives, halved</li>
+          <li>Fresh parsley, chopped</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p><strong>Step 1: Make the Marinade</strong></p>
+        <p>Whisk the olive oil, lemon juice, minced garlic, oregano, thyme, salt, and pepper in a large bowl. This single mixture seasons everything on the pan: chicken, potatoes, and vegetables.</p>
+
+        <p><strong>Step 2: Par-Roast the Potatoes (15 minutes)</strong></p>
+        <p>Toss the potato wedges with about one-third of the marinade. Spread in a single layer on a large sheet pan. Roast at 425°F for 15 minutes. This head start ensures the potatoes are tender and golden by the time the chicken finishes. Without this step, you end up with undercooked potatoes or overcooked chicken.</p>
+
+        <p><strong>Step 3: Add the Chicken and Dense Vegetables (25-30 minutes)</strong></p>
+        <p>While potatoes roast, toss the chicken thighs with the remaining marinade. Remove the sheet pan from the oven. Push the potatoes to the edges. Nestle the chicken thighs skin-side up in the center and on top of some potatoes. Scatter the zucchini, bell pepper, and red onion around the chicken. Tuck lemon slices between the pieces. The chicken skin should sit above the vegetables, not touching liquid, so it roasts rather than steams.</p>
+
+        <p>Return to the oven. Roast 25-30 minutes until the chicken skin is deeply golden and an instant-read thermometer inserted into the thickest thigh reads 165°F. The potatoes should be fork-tender and the vegetables should have some caramelized edges.</p>
+
+        <p><strong>Step 4: Add Tomatoes (Last 10 minutes)</strong></p>
+        <p>Scatter the whole cherry tomatoes over the pan during the last 10 minutes of cooking. They burst and release juices that mingle with the pan sauce, adding sweetness and acidity. Adding them earlier makes them disintegrate.</p>
+
+        <p><strong>Step 5: Finish and Serve</strong></p>
+        <p>Remove from the oven. Immediately crumble feta over the hot chicken and vegetables. Scatter kalamata olives. Sprinkle with fresh parsley. Spoon the concentrated pan juices from the bottom of the sheet pan over everything. This is your sauce: olive oil, lemon, garlic, chicken drippings, and potato starch, all concentrated into a rich, savory liquid.</p>
+
+        <hr />
+
+        <h2>Vegetable Cutting Guide: How to Cut for Even Cooking</h2>
+
+        <p>The single most important technique in sheet pan cooking is cutting vegetables to sizes that match their cooking time. This table eliminates the guesswork.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Vegetable</th>
+              <th>Cut Size</th>
+              <th>Cooking Time</th>
+              <th>When to Add</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Potatoes</strong></td>
+              <td>1-inch wedges</td>
+              <td>40 min total</td>
+              <td>Start (par-roast)</td>
+            </tr>
+            <tr>
+              <td><strong>Red onion</strong></td>
+              <td>Thick wedges, root intact</td>
+              <td>30 min</td>
+              <td>With chicken</td>
+            </tr>
+            <tr>
+              <td><strong>Bell pepper</strong></td>
+              <td>1-inch pieces</td>
+              <td>25-30 min</td>
+              <td>With chicken</td>
+            </tr>
+            <tr>
+              <td><strong>Zucchini</strong></td>
+              <td>1-inch half-moons</td>
+              <td>20-25 min</td>
+              <td>With chicken</td>
+            </tr>
+            <tr>
+              <td><strong>Cherry tomatoes</strong></td>
+              <td>Whole, uncut</td>
+              <td>10 min</td>
+              <td>Last 10 min</td>
+            </tr>
+            <tr>
+              <td><strong>Green beans</strong></td>
+              <td>Trimmed, whole</td>
+              <td>15-20 min</td>
+              <td>With chicken</td>
+            </tr>
+            <tr>
+              <td><strong>Broccoli</strong></td>
+              <td>Small florets</td>
+              <td>15-20 min</td>
+              <td>With chicken</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>The principle: denser vegetables need more time and go in earlier. Watery vegetables need less time and go in later. If you are substituting vegetables, match them to the time column above.</p>
+
+        <hr />
+
+        <h2>Vegetable Substitutions</h2>
+
+        <p>This recipe works with nearly any Mediterranean vegetable. Swap based on what you have, using the timing guide above.</p>
+
+        <h3>Direct Swaps (Same Timing)</h3>
+        <ul>
+          <li><strong>Zucchini → yellow squash:</strong> Identical cooking time and texture</li>
+          <li><strong>Bell pepper → poblano pepper:</strong> Slightly more heat, same roasting time</li>
+          <li><strong>Red onion → yellow onion:</strong> Slightly sweeter when roasted, same timing</li>
+          <li><strong>Cherry tomatoes → grape tomatoes:</strong> Interchangeable</li>
+        </ul>
+
+        <h3>Different Timing (Adjust Placement)</h3>
+        <ul>
+          <li><strong>Potatoes → sweet potatoes:</strong> Cut slightly smaller (3/4 inch) because they cook faster. Add with the chicken, not in the par-roast step.</li>
+          <li><strong>Green beans:</strong> Add with the chicken. They char nicely at the edges after 20-25 minutes.</li>
+          <li><strong>Broccoli:</strong> Cut into small florets. Add with the chicken. The floret edges crisp while the stems stay tender.</li>
+          <li><strong>Eggplant:</strong> Cut into 1-inch cubes. Salt for 10 minutes first to draw out moisture, then add with the chicken.</li>
+        </ul>
+
+        <h3>What Not to Use</h3>
+        <ul>
+          <li><strong>Leafy greens (spinach, kale):</strong> They wilt to nothing at high heat. Add fresh after roasting instead.</li>
+          <li><strong>Mushrooms:</strong> They release too much water and steam the other vegetables. Roast them on a separate small pan if desired.</li>
+          <li><strong>Asparagus:</strong> Too thin for 30 minutes of roasting. Add in the last 8-10 minutes only.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Why Chicken Thighs, Not Breast</h2>
+
+        <p>Bone-in, skin-on chicken thighs are the right cut for sheet pan dinners. Three reasons:</p>
+
+        <ul>
+          <li><strong>Forgiveness:</strong> Thighs contain more fat and collagen than breast. They stay juicy even if you pull them 5 minutes late. Breast meat dries out above 165°F and becomes chalky. On a busy weeknight, that margin of error matters.</li>
+          <li><strong>Better browning:</strong> The skin renders fat during roasting, basting the surface and creating a deeply golden, crispy exterior. Boneless, skinless breast has no skin to brown and no fat to render, so it looks pale and tastes flat.</li>
+          <li><strong>Pan sauce contribution:</strong> The fat and juices from bone-in thighs drip onto the potatoes and vegetables, seasoning them from above. Breast produces less flavorful drippings because it contains less fat.</li>
+        </ul>
+
+        <h3>If You Must Use Chicken Breast</h3>
+
+        <p>Use bone-in, skin-on breast halves. Position them in the center of the pan where heat is most consistent. Reduce total roasting time to 25-28 minutes and monitor the internal temperature carefully, pulling at 160°F to allow carryover to reach 165°F. Boneless, skinless breast will work but will not produce the same flavor or texture.</p>
+
+        <hr />
+
+        <h2>Meal Prep Strategy</h2>
+
+        <p>This recipe is ideal for batch cooking. The flavors improve overnight, and the components repurpose easily.</p>
+
+        <h3>Sunday Prep</h3>
+        <p>Make the full recipe. Eat one serving fresh. Portion the remaining chicken, vegetables, and potatoes into three separate containers. Store the pan juices in a small jar. Refrigerate everything for up to 4 days.</p>
+
+        <h3>Repurposing Leftovers</h3>
+
+        <ul>
+          <li><strong>Day 2: Greek Chicken Bowls.</strong> Shred leftover chicken. Serve over rice or quinoa with chopped roasted vegetables, crumbled feta, kalamata olives, and a dollop of tzatziki. Warm everything in a skillet for 3-4 minutes.</li>
+          <li><strong>Day 3: Greek Chicken Wraps.</strong> Slice leftover chicken thinly. Warm in a skillet with a splash of the reserved pan juices. Wrap in warm pita with sliced cucumber, tomato, red onion, and tzatziki. See our <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki recipe</a> for the wrap technique.</li>
+          <li><strong>Day 4: Greek Chicken Fried Rice.</strong> Chop leftover chicken and vegetables into small pieces. Stir-fry in a hot skillet with leftover rice, a squeeze of lemon, and a tablespoon of olive oil. Top with crumbled feta. The lemon and oregano from the original roast carry through the fried rice.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Common Mistakes</h2>
+
+        <h3>Crowding the Pan</h3>
+        <p>If vegetables overlap, they steam instead of roasting. Use two sheet pans if your single pan is not large enough to hold everything in one layer. A 13x18 inch half-sheet pan is the minimum size for this recipe.</p>
+
+        <h3>Not Patting the Chicken Dry</h3>
+        <p>Wet chicken skin steams instead of crisping. Pat thighs thoroughly dry with paper towels before tossing in the marinade. The marinade provides enough moisture; additional surface water prevents browning.</p>
+
+        <h3>Skipping the Par-Roast</h3>
+        <p>Adding raw potatoes and raw chicken to the pan at the same time means the potatoes will be crunchy when the chicken is done. The 15-minute head start for potatoes is not optional; it is the difference between properly cooked and undercooked potatoes.</p>
+
+        <h3>Adding Feta Too Early</h3>
+        <p>Feta added before roasting dries out and turns rubbery. Add it immediately after removing the pan from the oven. The residual heat softens it slightly while keeping the creamy, crumbly texture intact.</p>
+
+        <h3>Discarding the Pan Juices</h3>
+        <p>The liquid at the bottom of the sheet pan is concentrated flavor: olive oil, lemon, garlic, chicken fat, and potato starch. Spoon it over the plated food. It is the best part of the dish and costs zero extra effort.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can I use boneless chicken thighs?</h3>
+        <p>Yes. Reduce cooking time to 18-22 minutes. Boneless thighs cook faster but produce less flavorful drippings because there is no bone to conduct heat gently. The skin-on version is strongly preferred.</p>
+
+        <h3>Can I use frozen vegetables?</h3>
+        <p>Frozen vegetables release excess water during roasting, which creates steam and prevents browning. Use fresh vegetables for this recipe. If frozen is your only option, thaw and pat dry before adding to the pan, and expect softer texture.</p>
+
+        <h3>Do I need to line the sheet pan?</h3>
+        <p>Parchment paper makes cleanup easier but reduces the browning on the bottom of the potatoes and chicken. For maximum flavor, use an unlined sheet pan and scrape up the fond (browned bits) when spooning the pan juices. For easy cleanup, use parchment and accept slightly less caramelization.</p>
+
+        <h3>Can I make this with fish instead of chicken?</h3>
+        <p>Yes, but the timing changes completely. Use thick salmon fillets and add them to the pan during the last 12-15 minutes of the potato roasting time. Shrimp works even faster: add during the last 6-8 minutes. See our <a href="/greek-recipes/greek-lemon-chicken">Greek lemon chicken</a> page for the ladolemono marinade that works with both chicken and fish.</p>
+
+        <h3>How do I prevent the vegetables from getting soggy?</h3>
+        <p>Three rules: cut vegetables large enough (1-inch minimum), do not overcrowd the pan (one layer, no overlapping), and use high heat (425°F). Low oven temperatures steam vegetables instead of roasting them.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>A <strong>Greek sheet pan dinner</strong> is the most efficient way to produce a complete, flavorful weeknight meal with minimal effort and cleanup. The lemon-oregano marinade does the heavy lifting, the staggered vegetable timing ensures everything finishes properly, and the concentrated pan juices serve as a free sauce that ties the entire plate together.</p>
+
+        <p>The key differences between this recipe and the dozens of others online: par-roasting the potatoes, matching vegetable cut size to cooking time, and spooning the pan juices over the finished dish instead of discarding them. These three techniques transform a competent sheet pan dinner into an exceptional one.</p>
+
+        <p>For more one-pan approaches, see <a href="/greek-recipes/greek-lemon-chicken">Greek lemon chicken with potatoes</a>, <a href="/greek-recipes/greek-chicken-pasta">Greek chicken pasta</a>, or browse the complete <a href="/greek-recipes">Greek recipes</a> collection organized by meal type and cooking method.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

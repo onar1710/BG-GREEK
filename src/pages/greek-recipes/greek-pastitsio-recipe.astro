@@ -1,0 +1,306 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-pastitsio-recipe.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Pastitsio",
+  "description": "Authentic Greek pastitsio with bucatini pasta, cinnamon-spiced beef ragu, and thick béchamel. Includes the egg-white trick for clean slices and make-ahead tips.",
+  "image": "/images/greek-pastitsio-recipe.png",
+  "author": { "@type": "Organization", "name": "BG Greek" },
+  "prepTime": "PT40M",
+  "cookTime": "PT50M",
+  "totalTime": "PT1H30M",
+  "recipeYield": "10 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": "pastitsio recipe, greek lasagna, authentic greek pastitsio, greek pasta bake",
+  "recipeIngredient": [
+    "1 pound bucatini or penne pasta",
+    "2 egg whites",
+    "4 ounces crumbled feta",
+    "1.5 pounds ground beef",
+    "1 large onion, finely diced",
+    "3 cloves garlic, minced",
+    "1 cup tomato sauce",
+    "1/2 cup dry red wine",
+    "1 teaspoon ground cinnamon",
+    "1/4 teaspoon ground cloves",
+    "2 tablespoons fresh parsley",
+    "6 tablespoons butter",
+    "6 tablespoons flour",
+    "3 cups whole milk, warmed",
+    "3 egg yolks",
+    "4 ounces kefalotyri or parmesan, grated",
+    "Salt and pepper"
+  ],
+  "recipeInstructions": [
+    { "@type": "HowToStep", "text": "Cook pasta 2-3 minutes under al dente. Toss with egg whites and crumbled feta. Spread in baking dish." },
+    { "@type": "HowToStep", "text": "Brown beef with onion and garlic. Deglaze with wine. Add tomato sauce, cinnamon, cloves. Simmer until thick." },
+    { "@type": "HowToStep", "text": "Make béchamel: roux, warm milk, whisk until thick. Cool slightly, add egg yolks and cheese." },
+    { "@type": "HowToStep", "text": "Layer: pasta, meat sauce, béchamel. Bake at 375°F for 45 minutes. Rest 20 minutes before cutting." }
+  ]
+};
+---
+
+<Layout 
+  title="Greek Pastitsio Recipe - The Real Greek Lasagna with Béchamel"
+  description="Authentic Greek pastitsio with bucatini, cinnamon-spiced beef ragu, and thick béchamel. The egg-white trick for clean slices, make-ahead strategy, and why this is NOT lasagna."
+  keywords={["pastitsio recipe", "greek lasagna", "authentic greek pastitsio", "greek pasta bake", "pastitsio"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-rose-900 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img src={heroImage} alt="Greek Pastitsio with Golden Béchamel Crust" class="absolute inset-0 w-full h-full object-cover opacity-30" />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Pastitsio</h1>
+      <p class="text-xl md:text-2xl text-rose-100 max-w-3xl mx-auto leading-relaxed">
+        The Real Greek Lasagna That Holds Its Shape When Sliced
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p><strong>Pastitsio</strong> is Greece's answer to lasagna, and it is not a copy. Where Italian lasagna layers flat pasta sheets with ricotta and tomato sauce, pastitsio uses tubular pasta bound with egg white and feta, a cinnamon-and-clove-spiced beef ragu that tastes nothing like bolognese, and a thick, egg-enriched béchamel that bakes into a golden, sliceable crust. The result is a dish with distinct, clean layers that hold together when cut — when made correctly.</p>
+
+        <p>The reason most homemade pastitsio fails is the same reason moussaka fails: the layers collapse when sliced because there is too much moisture or the binding agent is missing. This recipe includes the specific technique that solves both problems: tossing the pasta with egg whites and crumbled feta before layering. That single step, which almost no English-language recipe explains well, is what makes the pasta layer firm enough to support everything above it. For more traditional dishes, explore the <a href="/greek-recipes/authentic-traditional-greek-recipes">authentic traditional Greek recipes</a> collection.</p>
+
+        <hr />
+
+        <h2>Pastitsio vs Moussaka vs Lasagna</h2>
+
+        <p>These three dishes share a layered-baked-casserole structure but differ in every component. Understanding the differences helps you appreciate what makes pastitsio unique.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Pastitsio</th>
+              <th>Moussaka</th>
+              <th>Lasagna</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Base layer</strong></td>
+              <td>Tubular pasta (bucatini or penne)</td>
+              <td>Fried potato rounds</td>
+              <td>Flat pasta sheets</td>
+            </tr>
+            <tr>
+              <td><strong>Middle layer</strong></td>
+              <td>Spiced beef ragu (cinnamon, cloves)</td>
+              <td>Spiced lamb/beef with eggplant</td>
+              <td>Bolognese or meat sauce</td>
+            </tr>
+            <tr>
+              <td><strong>Topping</strong></td>
+              <td>Thick egg-enriched béchamel</td>
+              <td>Thick egg-enriched béchamel</td>
+              <td>Ricotta, mozzarella, or béchamel</td>
+            </tr>
+            <tr>
+              <td><strong>Spice profile</strong></td>
+              <td>Cinnamon, cloves</td>
+              <td>Cinnamon, allspice</td>
+              <td>Basil, oregano, nutmeg</td>
+            </tr>
+            <tr>
+              <td><strong>Signature spice</strong></td>
+              <td>Cloves (unique to pastitsio)</td>
+              <td>Allspice</td>
+              <td>Nutmeg (in béchamel only)</td>
+            </tr>
+            <tr>
+              <td><strong>Serves as</strong></td>
+              <td>Main course</td>
+              <td>Main course</td>
+              <td>Main course</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>The most important distinction: pastitsio uses <strong>cloves</strong> in the meat sauce, which moussaka and lasagna do not. That warm, almost numbing spice is what makes pastitsio taste distinctly Greek. See our <a href="/greek-recipes/greek-moussaka-recipe">Greek moussaka recipe</a> for the eggplant-based cousin.</p>
+
+        <hr />
+
+        <h2>The Egg-White Trick That Changes Everything</h2>
+
+        <p>This is the single most important technique in this recipe, and the one most poorly explained online.</p>
+
+        <p>After boiling the pasta, you toss it with <strong>two raw egg whites and crumbled feta</strong> before spreading it in the baking dish. Here is what this accomplishes:</p>
+
+        <ul>
+          <li><strong>Egg whites bind the pasta:</strong> As the dish bakes, the egg whites cook and solidify between the pasta tubes, creating a firm, unified base layer that supports the weight of the meat sauce and béchamel above it.</li>
+          <li><strong>Feta adds flavor and texture:</strong> The crumbled feta melts slightly into the pasta, adding salty tang and creating small pockets of creamy richness throughout the base layer.</li>
+          <li><strong>The result is clean slices:</strong> Without this step, the pasta layer is loose and slippery, causing the entire casserole to slide apart when cut. With it, each slice holds its shape with distinct, visible layers.</li>
+        </ul>
+
+        <p>This technique is standard in Greek households but rarely appears in English-language recipes with a clear explanation of why it matters.</p>
+
+        <hr />
+
+        <h2>The Complete Recipe</h2>
+
+        <h3>Ingredients</h3>
+
+        <p><strong>Pasta Layer:</strong></p>
+        <ul>
+          <li>1 pound bucatini, penne, or ziti</li>
+          <li>2 large egg whites, lightly beaten</li>
+          <li>4 ounces feta cheese, crumbled</li>
+          <li>1 tablespoon butter for greasing</li>
+        </ul>
+
+        <p><strong>Meat Sauce:</strong></p>
+        <ul>
+          <li>1.5 pounds ground beef (or 50/50 beef-lamb mix)</li>
+          <li>1 large onion, finely diced</li>
+          <li>3 cloves garlic, minced</li>
+          <li>1/2 cup dry red wine</li>
+          <li>1 cup tomato sauce</li>
+          <li>1 teaspoon ground cinnamon</li>
+          <li>1/4 teaspoon ground cloves</li>
+          <li>2 tablespoons fresh parsley, chopped</li>
+          <li>3 tablespoons olive oil</li>
+          <li>Salt and pepper to taste</li>
+        </ul>
+
+        <p><strong>Thick Béchamel:</strong></p>
+        <ul>
+          <li>6 tablespoons butter</li>
+          <li>6 tablespoons all-purpose flour</li>
+          <li>3 cups whole milk, warmed</li>
+          <li>3 large egg yolks</li>
+          <li>4 ounces kefalotyri, kasseri, or parmesan, grated</li>
+          <li>Pinch of nutmeg</li>
+          <li>Salt to taste</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p><strong>Step 1: Cook the Pasta (2-3 Minutes Under)</strong></p>
+        <p>Boil the pasta in salted water for 2-3 minutes less than the package directions state. It should be noticeably underdone — firm when you bite it. The pasta continues cooking in the oven, and if it starts fully cooked, it becomes mushy by the time the béchamel is golden. Drain and immediately toss with the beaten egg whites and crumbled feta while still hot. The heat partially cooks the egg whites, creating a sticky coating that will fully set during baking.</p>
+
+        <p><strong>Step 2: Make the Meat Sauce (30-40 minutes)</strong></p>
+        <p>Heat olive oil in a deep skillet over medium heat. Cook the onion for 5-6 minutes until softened. Add the garlic and cook 30 seconds. Add the ground beef, breaking it into small pieces with a wooden spoon. Cook until well-browned, about 6 minutes.</p>
+
+        <p>Pour in the red wine. Let it simmer until fully evaporated. Add the tomato sauce, cinnamon, cloves, salt, and pepper. Stir well. Reduce heat to low and simmer uncovered for 20-30 minutes, stirring occasionally, until the sauce is thick and concentrated. There should be no visible pooling liquid. Stir in parsley and remove from heat.</p>
+
+        <p><strong>Step 3: Make the Béchamel (10 minutes)</strong></p>
+        <p>Melt butter in a saucepan over medium heat. Whisk in flour and cook for 1 minute. Gradually add the warm milk, whisking constantly, until the sauce thickens enough to coat the back of a spoon. Remove from heat. Let cool for 3-4 minutes. Whisk in the egg yolks one at a time, then stir in half the grated cheese and the nutmeg. The béchamel should be thick enough to hold its shape when spooned. If it pours like cream, it is too thin.</p>
+
+        <p><strong>Step 4: Assemble</strong></p>
+        <p>Grease a 9x13-inch baking dish. Spread the egg-white-and-feta-coated pasta evenly across the bottom. Spoon the meat sauce over the pasta and spread into an even layer. Pour the béchamel over the meat sauce, spreading it to the edges with a spatula. Sprinkle the remaining grated cheese over the top.</p>
+
+        <p><strong>Step 5: Bake (45 minutes)</strong></p>
+        <p>Bake at 375°F (190°C) for 45 minutes until the béchamel is deeply golden brown on top. The surface should have dark golden patches, not a uniform pale yellow. If the top is still light after 40 minutes, increase the heat to 425°F for the final 5 minutes.</p>
+
+        <p><strong>Step 6: Rest (20 minutes, Non-Negotiable)</strong></p>
+        <p>Remove from the oven and let the pastitsio rest for at least 20 minutes. This is where most people fail. The egg whites in the pasta layer and the egg yolks in the béchamel need time to set as the temperature drops. Cutting too early releases steam and causes the layers to slide. The dish will still be warm after 20 minutes of resting.</p>
+
+        <hr />
+
+        <h2>Pasta Choices: What Works and What Does Not</h2>
+
+        <ul>
+          <li><strong>Bucatini (traditional):</strong> Thick, hollow spaghetti. The hole traps meat sauce, creating pockets of flavor in every bite. The most authentic choice but can be hard to find.</li>
+          <li><strong>Penne (best substitute):</strong> Readily available, holds sauce in the tube, and the ridges grab béchamel. Use penne rigate (ridged) over smooth penne.</li>
+          <li><strong>Ziti:</strong> Smooth, tube-shaped pasta. Works well. If you can find it, break it into shorter pieces for easier layering.</li>
+          <li><strong>Avoid:</strong> Spaghetti, linguine, or any long, thin pasta. They do not create a stable base layer and shift under the weight of the sauce and béchamel.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Make-Ahead Strategy</h2>
+
+        <p>Pastitsio is one of the best make-ahead dishes in Greek cooking. Every component can be prepared separately and assembled later.</p>
+
+        <h3>Night Before</h3>
+        <ul>
+          <li>Cook the meat sauce completely. Refrigerate overnight. The cinnamon and cloves deepen as they sit.</li>
+          <li>Make the béchamel. Refrigerate separately. It will thicken; thin it with a splash of warm milk when ready to assemble.</li>
+        </ul>
+
+        <h3>Day Of</h3>
+        <ul>
+          <li>Cook the pasta, toss with egg whites and feta, assemble the layers, and bake.</li>
+        </ul>
+
+        <h3>Freezing</h3>
+        <p>Baked pastitsio freezes well for up to 3 months. Cool completely, wrap tightly in plastic and foil. Reheat from frozen at 350°F for 30-40 minutes, covered with foil to prevent the top from burning.</p>
+
+        <hr />
+
+        <h2>Troubleshooting</h2>
+
+        <h3>Layers Collapse When Sliced</h3>
+        <p>You did not rest it long enough (minimum 20 minutes), or the egg-white step was skipped. Without the egg whites binding the pasta, there is nothing holding the base layer together under the weight of the meat and béchamel.</p>
+
+        <h3>Béchamel Is Thin and Runny</h3>
+        <p>The flour-to-butter ratio was off, or the milk was added too quickly. The roux (butter + flour) must cook for at least 1 minute before adding milk. Add milk gradually while whisking. If the béchamel is still thin after all the milk is added, cook it for another 2-3 minutes over low heat until it thickens.</p>
+
+        <h3>Top Is Pale After 45 Minutes</h3>
+        <p>Oven runs cool, or the pan is too low. Move the rack to the middle position. If still pale, increase to 425°F for the final 5-10 minutes or broil for 2-3 minutes (watch carefully to prevent burning).</p>
+
+        <h3>Pasta Is Mushy</h3>
+        <p>The pasta was not undercooked before assembly. Boil it 2-3 minutes less than al dente. It finishes cooking in the oven from the moisture in the meat sauce and béchamel. If it starts fully cooked, it has nowhere to go but mushy.</p>
+
+        <h3>Meat Sauce Is Watery</h3>
+        <p>Same problem as moussaka: the sauce was not reduced enough. Simmer uncovered until a spoon dragged through the pan leaves a trail. Watery sauce seeps into the pasta layer and prevents the egg whites from setting properly.</p>
+
+        <hr />
+
+        <h2>What to Serve With Pastitsio</h2>
+
+        <ul>
+          <li><strong>Greek village salad (Horiatiki):</strong> The fresh acidity of tomatoes and cucumber cuts through the richness of the casserole</li>
+          <li><strong>Warm pita bread:</strong> For scooping up any sauce on the plate</li>
+          <li><strong>Steamed green beans with lemon:</strong> A light vegetable side that echoes the Mediterranean flavor profile</li>
+          <li><strong>Tzatziki:</strong> Cool and tangy against the warm, spiced pasta</li>
+        </ul>
+
+        <p>For a full Greek dinner, start with <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a> as an appetizer, serve the pastitsio as the main, and explore the <a href="/greek-recipes">Greek recipes</a> hub for dessert options.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can I use penne instead of bucatini?</h3>
+        <p>Yes. Penne is the most common substitute and works very well. Use penne rigate (ridged) for better sauce adhesion. The egg-white and feta binding technique works identically with any short tubular pasta.</p>
+
+        <h3>What makes pastitsio different from moussaka?</h3>
+        <p>Pastitsio uses pasta as the base; moussaka uses eggplant and potatoes. Both use spiced meat and béchamel, but pastitsio adds cloves to the meat sauce while moussaka uses allspice. See our <a href="/greek-recipes/greek-moussaka-recipe">moussaka recipe</a> for the full comparison.</p>
+
+        <h3>Can I make this ahead of time?</h3>
+        <p>Yes. Prepare the meat sauce and béchamel the night before. Assemble and bake the next day. You can also assemble the full dish, refrigerate unbaked for up to 8 hours, and bake when ready. Add 10 minutes to the baking time if starting from cold.</p>
+
+        <h3>Do I need kefalotyri cheese?</h3>
+        <p>No. Kefalotyri is traditional but not always available. Kasseri is a good substitute. If neither is available, use a 50/50 blend of Parmesan and Pecorino Romano to approximate the salty, sheep's-milk tang.</p>
+
+        <h3>Why add egg whites to the pasta?</h3>
+        <p>The egg whites solidify during baking, binding the pasta tubes into a firm, cohesive layer that supports the meat sauce and béchamel above it. Without them, the pasta layer is loose and the casserole slides apart when sliced. This technique is standard in Greek households but rarely explained in English-language recipes.</p>
+
+        <h3>Can I use ground lamb instead of beef?</h3>
+        <p>Yes. A 50/50 mix of beef and lamb gives the best balance of richness and accessibility. All lamb produces a more traditional but gamier flavor. All beef is milder and leaner.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p><strong>Greek pastitsio</strong> is not "Greek lasagna" in the way most food blogs describe it. It is a distinct dish with its own identity: tubular pasta bound with egg whites and feta, a meat sauce spiced with cinnamon and cloves, and a thick béchamel that bakes into a golden, sliceable crust. The techniques that make it work — undercooking the pasta, binding with egg whites, reducing the meat sauce until thick, and resting before cutting — are simple but non-negotiable.</p>
+
+        <p>This is one of the most rewarding dishes in <a href="/greek-recipes">Greek cuisine</a> for home cooks because it looks and tastes impressive while requiring no specialized equipment or advanced technique. Follow the steps in order, respect the resting time, and the result is a casserole that holds its shape, delivers clean layers on the plate, and tastes like it came from a Greek grandmother's kitchen.</p>
+
+        <p>For the complete traditional experience, pair this with <a href="/greek-recipes/greek-moussaka-recipe">Greek moussaka</a> for a side-by-side comparison, or explore the full <a href="/greek-recipes/authentic-traditional-greek-recipes">authentic traditional Greek recipes</a> collection.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

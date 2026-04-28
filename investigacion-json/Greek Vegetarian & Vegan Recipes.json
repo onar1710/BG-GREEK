@@ -1,0 +1,593 @@
+{
+  "generado_en": "2026-04-26T16:22:21.404Z",
+  "total_fuentes": 6,
+  "instrucciones_para_ia": [
+    "Usa este JSON como base para crear un artículo original.",
+    "Analiza los títulos, subtítulos y párrafos de cada fuente.",
+    "Crea contenido nuevo inspirado en estas fuentes, no copies textualmente.",
+    "Mantén la estructura H1 > H2 > H3 para mejor SEO.",
+    "El artículo debe tener introducción, desarrollo y conclusión."
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.forksoverknives.com/recipes/vegan-menus-collections/easy-greek-recipes-made-plant-based",
+      "titulo": "A Taste of Greece: 15 Easy Greek Recipes Made Plant-Based - Forks Over Knives",
+      "descripcion": "Discover easy Greek recipes with a plant-based twist—fresh, oil-free, and full of flavor. From tzatziki to moussaka, try one today!",
+      "autor": "Lisa Esile, MS",
+      "fecha": "2025-07-24T09:12:59-04:00",
+      "idioma": "en",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "A Taste of Greece: 15 Easy Greek Recipes Made Plant-Based"
+        ],
+        "h2": [
+          "Greek Stuffed Mini Peppers",
+          "Skordalia (Greek Potato Garlic Dip)",
+          "Greek Salad with Air-Fryer Falafel",
+          "Easy Homemade Pita Bread",
+          "Greek Salad with Sun-Dried Tomato Tofu Feta",
+          "Baked Falafel with Vegan Tzatziki Sauce",
+          "Greek-Style Stuffed Tomatoes",
+          "Mediterranean Pasta Bake with Mushrooms and Eggplant",
+          "Gigantes Plaki: Greek Lima Beans with Stewed Tomatoes",
+          "Greek Salad Board",
+          "Mediterranean Green Beans and Potato Toss",
+          "Greek-Style Grilled Eggplant-Steak Supper",
+          "Vegan Pastitsio with Lentils (Greek Lasagna)",
+          "Vegan Moussaka",
+          "Roasted Eggplant Gyros with Watermelon Rind Pickles",
+          "Comments (0)",
+          "Lisa Esile, MS",
+          "MORE FROM FORKS OVER KNIVES",
+          "Join our mailing list"
+        ],
+        "h3": [
+          "10-Minute Tofu Scramble",
+          "Smoky Sweet Potato Fries with Dipping Sauce",
+          "Jammy Blueberry Quinoa Pancakes",
+          "10-Minute Tofu Scramble",
+          "Smoky Sweet Potato Fries with Dipping Sauce",
+          "Jammy Blueberry Quinoa Pancakes"
+        ]
+      },
+      "parrafos": [
+        "Save 42% with the Forks Meal Planner annual plan! SHOP NOW",
+        "The sun-soaked shores of Greece have long inspired meals full of fresh produce and vibrant flavors. This collection of healthy vegan takes on easy Greek recipes features whole foods such as legumes, grains, fresh vegetables, and aromatic fresh herbs, delivering all the flavor without added oil, dairy, or highly processed ingredients. From light and creamy tzatziki sauce to homemade pita, gigantes plaki, pastitsio, skordalia, stuffed bell peppers, moussaka, and more, there's something here for both newcomers to Greek cuisine and seasoned cooks alike. Try one today!For more tasty recipe ideas from the region, check out this collection of Mediterranean recipes.",
+        "Your email address will not be published. Required fields are marked *",
+        "Get free recipes and the latest info on living a happy, healthy plant-based lifestyle.",
+        "By providing your email address, you consent to receive newsletter emails from Forks Over Knives. We value your privacy and will keep your email address safe. You may unsubscribe from our emails at any time."
+      ],
+      "listas": [
+        [
+          "GET STARTED",
+          "Health Topics",
+          "Shop",
+          "Recipes",
+          "Articles",
+          "Our Story"
+        ],
+        [
+          "Recipes",
+          "Vegan Menus & Collections"
+        ]
+      ],
+      "total_parrafos": 5,
+      "total_palabras": 172
+    },
+    {
+      "url": "https://veganuary.com/recipes/categories/greek-vegan-recipes",
+      "titulo": "Greek Vegan Recipes | Vegan Greek Food",
+      "descripcion": "Looking for Greek Vegan Recipes? Our plant-based selection of delicious vegan meals are sure to get your mouth watering!",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-GB",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "Greek Vegan Recipes"
+        ],
+        "h2": [
+          "Greek Vegetable and Butter Bean Stew",
+          "Mushroom Gyros with Tzatziki and Homemade Fries",
+          "Roasted Red Pepper Hummus",
+          "Tofu Slices with Red Pepper & Tomato Sandwich",
+          "Vegan Full English Breakfast",
+          "Charred Fig and Rocket Salad with Lemon Tofu Feta",
+          "Souvlaki with Vegan Tzatziki",
+          "Stuffed Peppers",
+          "Vegan Doner Kebab",
+          "Tofoo Halloumi",
+          "Grilled Aubergine with Tomato & Garlic Sauce",
+          "Spanakorizo",
+          "Grilled Vegan Feta on Summery Watermelon and Caper Salad",
+          "Vegan Moussaka",
+          "Mediterranean Tofu & Vegetable Parcels",
+          "Quirky Houmous",
+          "Stuffed Vine Leaves",
+          "Tzatziki",
+          "Want more recipes like this?"
+        ],
+        "h3": [
+          "Suggested Searches"
+        ]
+      },
+      "parrafos": [
+        "Thanks to these delicious Greek vegan recipes, you can still enjoy your favourite traditional dishes."
+      ],
+      "listas": [
+        [
+          "Blog",
+          "Recipes Free Cookbook! Breakfast Lunch Dinner Snacks Sweet Treats",
+          "Free Cookbook!",
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "Snacks",
+          "Sweet Treats",
+          "Eating Guides Getting Started Nutrition Tips Restaurants Shopping",
+          "Getting Started",
+          "Nutrition Tips",
+          "Restaurants",
+          "Shopping",
+          "Get Involved Donate Try Vegan Fundraising and Giving Corporate Collaborations Workplace Challenge Other Ways You Can Help Stay Connected Podcast",
+          "Donate",
+          "Try Vegan",
+          "Fundraising and Giving",
+          "Corporate Collaborations",
+          "Workplace Challenge",
+          "Other Ways You Can Help",
+          "Stay Connected",
+          "Podcast",
+          "About About Us Campaign Reports Our Partners Ambassadors Meet the Team Jobs",
+          "About Us",
+          "Campaign Reports",
+          "Our Partners",
+          "Ambassadors",
+          "Meet the Team",
+          "Jobs",
+          "Shop",
+          "Return To Home"
+        ],
+        [
+          "Free Cookbook!",
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "Snacks",
+          "Sweet Treats"
+        ],
+        [
+          "Getting Started",
+          "Nutrition Tips",
+          "Restaurants",
+          "Shopping"
+        ],
+        [
+          "Donate",
+          "Try Vegan",
+          "Fundraising and Giving",
+          "Corporate Collaborations",
+          "Workplace Challenge",
+          "Other Ways You Can Help",
+          "Stay Connected",
+          "Podcast"
+        ],
+        [
+          "About Us",
+          "Campaign Reports",
+          "Our Partners",
+          "Ambassadors",
+          "Meet the Team",
+          "Jobs"
+        ],
+        [
+          "Greek Vegetable and Butter Bean Stew",
+          "Mushroom Gyros with Tzatziki and Homemade Fries",
+          "Roasted Red Pepper Hummus",
+          "Tofu Slices with Red Pepper & Tomato Sandwich",
+          "Vegan Full English Breakfast",
+          "Charred Fig and Rocket Salad with Lemon Tofu Feta",
+          "Souvlaki with Vegan Tzatziki",
+          "Stuffed Peppers",
+          "Vegan Doner Kebab",
+          "Tofoo Halloumi",
+          "Grilled Aubergine with Tomato & Garlic Sauce",
+          "Spanakorizo",
+          "Grilled Vegan Feta on Summery Watermelon and Caper Salad",
+          "Vegan Moussaka",
+          "Mediterranean Tofu & Vegetable Parcels",
+          "Quirky Houmous",
+          "Stuffed Vine Leaves",
+          "Tzatziki"
+        ]
+      ],
+      "total_parrafos": 1,
+      "total_palabras": 15
+    },
+    {
+      "url": "https://veggiesabroad.com/greek-vegan-food",
+      "titulo": "Greek Vegan Food: Traditional Dishes Without Animal Products 2026 - Veggies AbroadToggle Menu CloseSearch",
+      "descripcion": "Looking for traditional vegan Greek food? You've come to the right spot! Greek food is vegan-friendly, you'll want to try these dishes!",
+      "autor": "Rebecca",
+      "fecha": "2024-05-20T12:35:07+00:00",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Good Things to Know About Vegan Greek Cuisine",
+          "Traditional Vegan Greek Dishes to Try",
+          "Vegan Greek Food Wrap Up: More Travel Help",
+          "Similar Posts"
+        ],
+        "h3": [
+          "Giant Beans (Gigantes Plaki)",
+          "Stuffed Tomatoes (Gemista)",
+          "Tomato Fritters (Tomatokeftedes)",
+          "Fried Potatoes",
+          "White Bean Soup (Fasolada)",
+          "Grape Leaves (Dolmades)",
+          "Greek Roasted Veggies (Briam)",
+          "Greek Fava",
+          "Boiled Salad (Horta Vrasta)",
+          "Greek Spinach & Rice (Spanakorizo)",
+          "Lentil Soup (Fakes)",
+          "Politiki Salad",
+          "Leave a Reply Cancel reply"
+        ]
+      },
+      "parrafos": [
+        "For vegans traveling to Greece, you can breathe a sigh of relief—you’re not going to starve! While it’s nice to visit and support vegan and vegetarian restaurants while traveling, that’s not always possible in certain parts of the world, and I don’t know about you, but I want to try traditional dishes, too! Well, in Greece, you can! From small rural towns to the bustling Acropolis, you can rest easy knowing that just about any Greek taverna you wander into will have at least a couple of vegan options—Greek food is surprisingly vegan-friendly. I say surprisingly because I assumed Greek food was all feta cheese and meat before I visited. Luckily, there’s way more to it.",
+        "No matter where you travel in the country, look for some of these traditional vegan dishes.",
+        "This was my favorite Greek dish. I loved it so much that I bought a bag of giant beans at the supermarket and brought them home. Sadly, my giant beans weren’t as tasty as the ones in Greece! This dish is made using large white beans called “Gigantes” or “elephant beans.” The giant beans are cooked in a rich tomato sauce with onions, garlic, herbs, olive oil, and sometimes other vegetables like carrots are added. The beans are usually baked in the oven, not on the stovetop.",
+        "I was skeptical when I first saw this dish; I thought for sure they had also stuffed meat in there, but my local guide reassured me it was totally safe (one of the many reasons to include locals in your itinerary). It’s a simple and tasty dish where tomatoes and sometimes peppers are stuffed with rice, onions, garlic, herbs (such as parsley and dill), sometimes pine nuts or raisins for added texture and sweetness, and then served with a tomato-based sauce. If you’re really hungry, you’ll also want to order something in addition to this.",
+        "I was amazed that these weren’t made with eggs! It’s also not uncommon to find other veggie versions of these. Greek Tomatokeftedes originate from Santorini and are made using ripe tomatoes that are grated and mixed with finely chopped onions, fresh herbs like mint and parsley, flour, and sometimes breadcrumbs to bind the mixture together. The mixture is seasoned with salt, pepper, and often spices like cumin or cinnamon for extra flavor and then deep-fried until golden and crispy on the outside. Sadly, they aren’t gluten-free, so I couldn’t try them.",
+        "I almost titled this POTATOES! You will find a variety of variations of potatoes in Greece — French fry style, fried, baked, etc. They are all delicious! All potato dishes are fried (or baked) in olive oil and seasoned with various herbs. I loved all the potatoes I tried, but I especially loved the Greek lemon potatoes — I still need to try and recreate these at home.",
+        "I didn’t find this dish on any of the islands, but I saw it on many menus throughout the mainland. It’s delicious and filling and goes really well with any potato dish. The soup is simple: white beans, tomatoes, onions, carrots, celery, and various herbs. It’s often considered the national dish of Greece!",
+        "Grape leaves are an excellent vegan go-to dish! I didn’t find any meat versions anywhere I visited, which was a surprise; they were all veggie. If you’re unfamiliar with these delicious stuffed leaves, they are filled with a mixture of rice, pine nuts, herbs, and sometimes raisins.",
+        "Another simple veggie dish that’s super tasty and goes well with potatoes, bread, giant beans, and more! You might also find it listed as Tourlou Tourlou. It’s a Greek ratatouille-like dish made with mixed vegetables such as tomatoes, zucchini, eggplant, potatoes, and onions, roasted with olive oil and herbs.",
+        "When I first saw this, I thought it was like the Middle Eastern dish Foul mudammas, but that’s not even close! It’s a delicious dip made with yellow split peas simmered with water, onions, and sometimes garlic until they become soft and start to break down. The mixture is then blended or mashed to create a smooth puree and topped with olive oil and lemon juice. Generally, you eat it with bread. I also ate it with some of the roasted veggies and lentil balls (pictured).",
+        "The first time I saw this, I thought, boiled salad? Like just boiled veggies? That sounded a little rough! It’s actually boiled local wild greens, like dandelion. On its own, it can be a little bitter, but it’s served with olive oil and lemon to enhance the flavor. If you like greens, you’ll love this. I always ate it when I need a boost!",
+        "As the name suggests, this is a pretty simple dish — seasoned and cooked spinach with rice. It’s really popular during Lent. Sometimes, it’s highlighted as a vegetarian main dish, but I didn’t think it was filling enough on its own, so if you’re hungry, order other things with it.",
+        "I didn’t find this traditional soup anywhere near as much as the white bean soup (I didn’t mind; I like white beans more)! It’s more popular in winter; you’ll likely find it quite often in areas that get chilly or receive snow. It’s a filling soup made with lentils, tomatoes, onions, carrots, and various herbs and spices; enjoy it with crusty bread",
+        "There are variations on this salad, but its traditional base is cabbage, carrots, celery, pepper, and herbs mixed with olive oil and vinegar. Some restaurants may add meat or cheese to it, but I didn’t find that anywhere that I went. Another option is a Greek salad, minus the feta!",
+        "If you’re looking for more inspiration or help planning your Greek adventure, check out these articles and guides!",
+        "Mykonos Vegan Guide: Where to Eat & SleepNaxos Vegan Guide: The Best Food & Hotels on the IslandThe Best Vegan Bakeries & Dessert Spots in AthensAthens Vegan Dining Guide: Must-Try RestaurantsVegan & Vegan-Friendly Hotels to Checkout in Greece",
+        "One of my absolute favorite travel experiences is when I get the chance to stay at a vegan…",
+        "I feel like you know a vegan scene is doing pretty well or is on its way when…",
+        "If you’re a veteran vegan, you probably remember when the thought of a fully vegan event (or even…",
+        "Can you imagine if your dream European getaway included staying at a hotel with a vegan menu? Amazing,…",
+        "While investigating which islands to visit in Greece, a few people told me I should choose Paros over…",
+        "I’d be lying if I said finding all of these knock-your-socks-off vegan honeymoon spots didn’t have me a…",
+        "Your email address will not be published. Required fields are marked *"
+      ],
+      "listas": [
+        [
+          "Most dishes are cooked in olive oil, like copious amounts of it! It’s uncommon to find dishes like potatoes or veggies cooked in butter. If you’re ever concerned, just ask.",
+          "Veganism might not be understood depending on where you are in the country. There were quite a few times when I asked what was vegan and they pointed out the vegetarian option. It’s best to say no milk, cheese, meat, etc.",
+          "In addition to the following dishes, other traditional favorites like Greek salad can easily be made vegan by asking for no feta.",
+          "Many places might have veganized options for traditional dishes like moussaka, tzatziki, gyros, pastitsio, and more."
+        ],
+        [
+          "One of my absolute favorite travel experiences is when I get the chance to stay at a vegan…",
+          "I feel like you know a vegan scene is doing pretty well or is on its way when…",
+          "If you’re a veteran vegan, you probably remember when the thought of a fully vegan event (or even…",
+          "Can you imagine if your dream European getaway included staying at a hotel with a vegan menu? Amazing,…",
+          "While investigating which islands to visit in Greece, a few people told me I should choose Paros over…",
+          "I’d be lying if I said finding all of these knock-your-socks-off vegan honeymoon spots didn’t have me a…"
+        ]
+      ],
+      "total_parrafos": 23,
+      "total_palabras": 1110
+    },
+    {
+      "url": "https://realgreekrecipes.com/10-greek-recipes-give-vegan-protein-energy-needs",
+      "titulo": "10 Greek Recipes To Give A Vegan All The Protein And Energy He/She Needs - Real Greek Recipes",
+      "descripcion": "Traditional Greek cuisine consists mainly of Vegetarian and Vegan recipes. From luscious salads to healthy oily stews, hearty homemade pies and so",
+      "autor": "Fotini",
+      "fecha": "2017-04-25T09:15:31+00:00",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "10 Greek Recipes To Give A Vegan All The Protein And Energy He/She Needs"
+        ],
+        "h2": [
+          "More Vegan"
+        ],
+        "h3": [
+          "Leave a Reply Cancel reply"
+        ]
+      },
+      "parrafos": [
+        "· By: Fotini · on Apr 25, 2017 · Updated:May 12, 2022 · This post may contain affiliate links",
+        "Traditional Greek cuisine consists mainly of Vegetarian and Vegan recipes. From luscious salads to healthy oily stews, hearty homemade pies and so much more.",
+        "All cooked in a homely manner that fills your belly and keeps you going through the day. These foods are what make our everyday meals, and are also, to begin with, one of the reasons why the Greek diet is considered very healthy.",
+        "I picked my top 10 favorite Greek Vegan recipes to share with you, and hopefully broaden your everyday meal options.",
+        "You can see all of our Greek Vegan Recipes here🠪",
+        "1. Greek Yemista - Stuffed Vegetables With Rice",
+        "In a Vegan diet, the lack of dairy and animal protein may sometimes leave you with a growling stomach. Rice can make up for this, giving you a very satisfying and energy-boosting meal. These Rice Stuffed Veggies aka Yemista, are an absolute must in this case. They're slowly baked in the oven, stuffed with a fresh vegetable, mint, & rice filling, and potatoes on the sides. Yummy...",
+        "About 1,5 grams of protein per 100 grams of Gemista. Or 10 grams per portion.",
+        "And if you are up for some rice-stuffed vegetables, you can give it a go and try stuffing some vine leaves for a change. These Vine Leaves are preserved in brine and are ready to be cooked. As for the filling, it's made with rice, pine nuts, and dill. Very delicious indeed. All are slowly cooked and served with a fresh lemon sauce.",
+        "About 7 grams of protein per 100 grams of Stuffed Vine Leaves.",
+        "Beans, lentils, and peas contain about 20 grams of protein per cooked cup. And when you remove meat from your diet, well then you definitely need a good alternative source of protein.",
+        "This RI is based on an average human, just to give you a general idea. The numbers differ depending on age, gender, and body weight.",
+        "One of my all-time favorite dishes. Butter beans or \"Gigantes\" as we call them in Greece. To me, these are tastier than any other type of bean.",
+        "About 7,2 grams of protein per 100 grams of Butterbeans.",
+        "A very healthy and nutritious Lentil Soup. This recipe is pretty basic and easy to make, that goes way back in time. Lentils are also packed with iron, which makes this dish a very nutritious one by all means.",
+        "About 7 grams of protein per 100 grams of Lentils.",
+        "5. Green Beans In Tomato Sauce - Fasolakia Ladera",
+        "These Green Beans are full of sweet flavor and freshness. Slowly stewed in a fresh tomato sauce, along with some potatoes. A favorite Greek weekday lunch.",
+        "About 1,8 grams of protein for every 100 grams of Green beans.",
+        "If you like peas as I do, then you will definitely love this recipe. And well, even if you aren't really fond of them then you may wanna give this recipe a go. The fresh tomato, along with the carrots give an extra sweetness to peas, that makes them more flavorful than ever. They taste so much better than steamed peas do. Trust me!",
+        "About 5 grams of protein for every 100 grams of Green Peas.",
+        "7. Spanakopita\" Greek Spinach Pie With Homemade Phyllo",
+        "Spanakopita is a well-known and well-loved Greek food. But it gets even better when you make it from scratch. Spinach is a real superfood, that's full of flavor, especially when combined with fresh herbs, olive oil, and a very crispy, homemade phyllo pastry. Not to mention you'll know exactly what the pastry is made of...",
+        "About 10 grams of protein per 100 grams of \"Spanakopita\"",
+        "Spinach and rice are two very good friends. They combine so well together and make this dish a super energy booster. While dill and freshly squeezed lemon make it also very flavorful.",
+        "About 4 grams of protein per 100 grams of \"Spanakorizo\"",
+        "And Because being a Vegan will definitely have you missing some of the greasy foods you used to love, I added these 2 favorite Greek dishes to this list as well.",
+        "One of the all-time- favorite Greek dishes \"Gyros\" comes in the form of eggplants in this recipe. Eggplants are a very flavorful meat substitute. Wrapped up in warm pita bread along with juicy tomatoes and crispy cucumber.",
+        "Yes! You can have a Moussaka as well. And a truly delicious one. All you have to do is follow this inspiring Vegan Moussaka recipe!",
+        "Your email address will not be published. Required fields are marked *"
+      ],
+      "listas": [
+        [
+          "Greek Mushroom Stew (Mushroom Stifado)",
+          "Chickpea Spinach Soup",
+          "Chard Rolls - Rice Stuffed Chard Leaves",
+          "How To Make Roasted Red Peppers (and preserve them)"
+        ]
+      ],
+      "total_parrafos": 30,
+      "total_palabras": 767
+    },
+    {
+      "url": "https://www.quorn.co.uk/recipes/greek-food",
+      "titulo": "Greek Food | Vegan & Vegetarian Recipes | Quorn",
+      "descripcion": "It's all Greek to me! From Moussaka to Greek Salad, try our recipes for all your favourite vegan and vegetarian Greek dishes tonight. See all the recipes here.",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-GB",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "Greek Vegetarian Recipes"
+        ],
+        "h2": [
+          "Search recipes by:",
+          "Explore the whole collection",
+          "Did you know?"
+        ],
+        "h3": [
+          "Quorn Sausages, Vegetable & Halloumi Wraps",
+          "Vegetarian Dolmades with Quorn Mince",
+          "Vegetarian Aubergine Moussaka with Quorn Mince",
+          "Easy Greek Inspired Pitas with Quorn Pieces",
+          "Vegetarian Fasolada with Quorn Pieces",
+          "Quorn Crispy Nugget Gyros Style Pittas",
+          "Vegan Greek Mezze Platter",
+          "Greek-Style Vegetarian Gyros with Quorn Pieces",
+          "Easy Vegetarian Moussaka with Quorn Mince",
+          "Courgette & Quorn Vegetarian Mince Lasagne Recipe",
+          "Quorn Souvlaki with Vegan Tzatziki",
+          "Spicy Aubergine Shakshuka with Quorn Mince",
+          "Quorn Mince Vegetarian Spanakopita",
+          "Vegetarian Keftedes with Quorn Swedish Style Balls",
+          "Vegan Baked Feta Pasta with Quorn Pieces",
+          "90%",
+          "3 years",
+          "12x lower",
+          "Choose your country or region"
+        ]
+      },
+      "parrafos": [
+        "Better than ambrosia! From Moussaka to the classic Greek Salad, our Greek vegetarian recipes are delicious meat-free ways to get a taste of the Grecian Isles. Take a taste odyssey tonight with our Greek vegetarian and vegan recipes!",
+        "Quorn Spaghetti Bolognese has 90% less saturated fat than a beef version†[1]",
+        "You save GHG emissions equivalent to charging your phone for over 3 years by swapping beef mince for Quorn Mince in just one meal†[2][3]",
+        "The water footprint of Quorn Mince is 12X lower than that of beef Mince†[2]",
+        "Data sources: † Global average, 1. McCance and Widdowson (2019), 2. Quorn Footprint Comparison Report (the Carbon Trust, 2023), 3. Forbes (2013)"
+      ],
+      "listas": [
+        [
+          "Batch Cooking",
+          "Casserole & Stew",
+          "Chef Recipes",
+          "Easy Noodle Recipes",
+          "Healthy Vegan and Vegetarian Recipes",
+          "One Pot Recipes",
+          "Party & Finger Food",
+          "Pie & Pastry Recipes",
+          "Pizza Recipes",
+          "Quorn Vegan & Vegetarian Recipes",
+          "Risotto Recipes",
+          "Salad Recipes",
+          "Spicy Vegan & Vegetarian Recipes",
+          "Traybakes Recipes",
+          "Vegan & Vegetarian Pasta Recipes",
+          "Vegan and Vegetarian Air Fryer Recipes",
+          "Vegan and Vegetarian Curry Recipes",
+          "Vegan and Vegetarian Family Meal Recipes",
+          "Vegan and Vegetarian Soup Recipes",
+          "Vegetarian and Vegan Burger Recipes",
+          "Vegetarian and Vegan Kids Party And Finger Food",
+          "Vegetarian and Vegan Sandwich And Wrap Recipes",
+          "Vegetarian Bento Box Ideas",
+          "Vegetarian Bowl Recipes",
+          "Vegetarian Egg Recipes",
+          "Vegetarian Pancake Recipes",
+          "Vegetarian Sharing Food Recipes",
+          "Vegetarian Side Dishes",
+          "Vegetarian Slow Cooker Recipes",
+          "Vegetarian Sunday Roast Recipes",
+          "Vegetarian Tapas Recipes"
+        ],
+        [
+          "Asian Food Recipes",
+          "Caribbean Food Recipes",
+          "French Recipes",
+          "Gluten Free Recipes",
+          "Greek Vegetarian Recipes",
+          "Indian Food Recipes",
+          "Italian Food Recipes",
+          "Korean Food Recipes",
+          "Mediterranean-Inspired Vegetarian Recipes",
+          "Middle Eastern Recipes",
+          "Quorn Vegan & Vegetarian Recipes",
+          "Thai Food Recipes",
+          "Vegan And Vegetarian African Food Recipes",
+          "Vegan And Vegetarian Mexican Recipes",
+          "Vegan And Vegetarian Traditional British Food",
+          "Vegetarian & Vegan Chinese Recipes",
+          "Vegetarian Fusion Recipes Made With Quorn",
+          "Vegetarian Japanese Recipes"
+        ],
+        [
+          "15-Minute Vegetarian Meals and Vegan Dishes",
+          "30 Minute Meals",
+          "5 Ingredient Vegetarian Recipes",
+          "A Tasty Twist On Summer",
+          "Back to School Recipes",
+          "Cheap & Easy Vegetarian Family Recipes",
+          "Dine for Two: Recipes for Valentine’s Day",
+          "Dinner Party Recipes",
+          "Easy Vegetarian Meals For Kids",
+          "Fakeaway Recipes",
+          "High Fibre Recipes",
+          "High Protein Vegetarian Recipes",
+          "Lent Recipes",
+          "Low-fat Recipes",
+          "Lunch Recipe Ideas",
+          "Meat Free Monday",
+          "Meat Free Recipes",
+          "Quick and Easy Vegetarian Recipes and Vegan Meal Ideas",
+          "Quick Vegetarian Lunch Box Ideas For Kids",
+          "Quorn Vegan & Vegetarian Recipes",
+          "Vegan & Vegetarian Main Course Meals",
+          "Vegan & Vegetarian Meal Prep Ideas",
+          "Vegan & Vegetarian Picky Tea Ideas",
+          "Vegan And Vegetarian Bank Holiday Recipes",
+          "Vegan and Vegetarian Breakfast And Brunch Ideas",
+          "Vegan and Vegetarian Food-On-the-Go Recipes",
+          "Vegan And Vegetarian Recipes Under 500 Calories",
+          "Vegan and Vegetarian Scratch Cooking",
+          "Vegetarian and Vegan Starter Recipes",
+          "Vegetarian Student Recipes",
+          "Weeknight Dinner Recipes",
+          "Your Plate - Homemade Recipes",
+          "Zero Waste Recipes"
+        ],
+        [
+          "Deli Food Recipes",
+          "Gluten Free Recipes",
+          "Meat Free Nugget Recipes",
+          "Meat Free Sausage Recipes",
+          "Quorn Chicken Pieces & Fillets Recipes",
+          "Quorn Vegan & Vegetarian Recipes",
+          "Vegan Recipes",
+          "Vegetarian and Vegan Burger Recipes",
+          "Vegetarian Meatball Recipes",
+          "Vegetarian Mince Recipes",
+          "Vegetarian Recipes",
+          "Vegetarian Roast Recipes",
+          "Vegetarian Steak & Strips Recipes"
+        ],
+        [
+          "A Tasty Twist On Summer",
+          "Bonfire Night Vegetarian Food",
+          "Cheap & Easy Vegetarian Family Recipes",
+          "Dine for Two: Recipes for Valentine’s Day",
+          "Easter Recipes",
+          "Easy Camping Recipes",
+          "Easy Vegetarian and Vegan Spring Recipes",
+          "Father's Day Recipes",
+          "Kimberley Wyatt Recipes",
+          "Mother's Day Recipes",
+          "Party & Finger Food",
+          "Quorn Vegan & Vegetarian Recipes",
+          "Rachel Stevens Recipes",
+          "Spooky Vegan and Vegetarian Halloween Recipes",
+          "St. Patrick's Day Recipes",
+          "Summer Vegetarian and Vegan Recipes",
+          "Tik Tok Recipes",
+          "Vegan & Vegetarian BBQ Recipes",
+          "Vegan And Vegetarian Back to School Recipes",
+          "Vegan And Vegetarian Bank Holiday Recipes",
+          "Vegan and Vegetarian Christmas Recipes",
+          "Vegan and Vegetarian Picnic Food",
+          "Vegan and Vegetarian Thanksgiving Recipes",
+          "Vegan and Vegetarian Winter Recipes",
+          "Vegetarian and Vegan MOB Recipes",
+          "Vegetarian Autumn Recipes",
+          "Vegetarian Chinese New Year Recipes",
+          "Vegetarian Oktoberfest Recipes",
+          "Vegetarian Ramadan Recipes",
+          "Vegetarian Smoker Recipes"
+        ]
+      ],
+      "total_parrafos": 5,
+      "total_palabras": 110
+    },
+    {
+      "url": "https://30daysofgreekfood.com/greek-vegan-recipes-lenten-friendly",
+      "titulo": "GREEK VEGAN RECIPES (LENTEN FRIENDLY) - 30 days of Greek food",
+      "descripcion": "Discover a collection of Lenten-friendly recipes, including Greek vegan recipes, perfect for enjoying delicious and nourishing meals.",
+      "autor": "Sylia",
+      "fecha": "2024-03-28T21:13:05+00:00",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Appetizers",
+          "Salads",
+          "Soups & stews",
+          "More main dishes",
+          "Fish and Seafood",
+          "Desserts",
+          "More GREEK VEGAN RECIPES",
+          "Reader Interactions"
+        ],
+        "h3": [
+          "Leave a Reply Cancel reply"
+        ]
+      },
+      "parrafos": [
+        "These traditional Greek Lent recipes have been enjoyed for generations, featuring a mix of wholesome plant-based dishes and flavorful seafood. Whether you're fasting or simply looking for delicious, time-honored meals, these recipes bring authentic Greek flavors to your table.",
+        "Greek Orthodox Lent, known as Sarakosti, is a period of spiritual reflection and purification leading up to the celebration of Easter.",
+        "Easter, known as Pascha in Greek, stands as the pinnacle of reverence and grandeur within the Greek Orthodox Church. It is a profoundly sacred occasion, brimming with rituals and customs that have endured since ancient times, predating the Christian era. Travelers fortunate enough to be in Greece during Easter are treated to a captivating spectacle of rich pageantry and profound religious fervor.",
+        "Adherents are encouraged to engage in various spiritual practices and observances during this time, including fasting, prayer, almsgiving, and self-examination.",
+        "During this period, traditional Greek cuisine undergoes a delightful transformation, with an abundance of plant-based, dishes taking center stage.",
+        "Traditionally, during fasting periods, meat, fish, dairy, oil, and wine are generally prohibited. As an exception, on Saturdays and Sundays, oil and wine are allowed, except on Holy Saturday, which is the only Saturday of the year when oil and wine are prohibited.",
+        "On March 25th and Palm Sunday, we eat fish. Seafood is allowed and, just to be precise, shrimp, octopus, squid, scallops, clams, lobster, crab, and mussels.",
+        "In celebration of this rich culinary heritage, I've curated a collection of Greek Lenten-friendly recipes that promise to discover the delectable side of Greek vegan cuisine while staying true to the Lenten dietary guidelines.",
+        "While fish and seafood aren't part of a vegan diet (obviously), they play a significant role during Great Lent in Greek Orthodox tradition. During this period of fasting, there are specific allowances for fish consumption on certain days (strictly on March 25th and Palm Sunday).",
+        "Additionally, seafood, including shrimp, octopus, squid, scallops, clams, lobster, crab, and mussels, is permitted during this period.",
+        "It's essential to honor and respect these dietary customs while understanding that they may differ from a vegan lifestyle. So, if you are vegan, just skip the fish and seafood category.",
+        "Your email address will not be published. Required fields are marked *",
+        "You have successfully subscribed to the newsletter",
+        "There was an error while trying to send your request. Please try again."
+      ],
+      "listas": [
+        [
+          "Skip to primary navigation",
+          "Skip to main content",
+          "Skip to primary sidebar"
+        ],
+        [
+          "Share",
+          "Email"
+        ],
+        [
+          "MEDITERRANEAN MUSHROOM AND LEEK SOUP",
+          "GREEK DONUTS WITH HONEY- LOUKOUMADES",
+          "GREEK ORANGE AND FENNEL SALAD",
+          "MEDITERRANEAN BREAD WITH OLIVES"
+        ]
+      ],
+      "total_parrafos": 14,
+      "total_palabras": 389
+    }
+  ]
+}

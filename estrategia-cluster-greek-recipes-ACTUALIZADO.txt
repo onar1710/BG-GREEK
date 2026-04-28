@@ -1,0 +1,538 @@
+================================================================================
+ESTRATEGIA DE CLUSTER SEO - GREEK RECIPES (ACTUALIZADO CON DATOS REALES)
+Pirámide de Contenidos Basada en Investigación de Keywords
+================================================================================
+
+RESUMEN EJECUTIVO:
+- Keywords analizadas: 120+
+- Volumen total identificado: 200,000+ búsquedas/mes
+- Keywords principales (pilar): 12,100/mes (KD 27)
+- Oportunidades high-volume: Souvlaki, Moussaka, Tzatziki, Spanakopita
+
+================================================================================
+TOP KEYWORDS POR VOLUMEN (Prioridad de Creación)
+================================================================================
+
+TIER 1 - ALTO VOLUMEN (Crear primero):
+┌─────────────────────────────────┬──────────┬────┬─────────┐
+│ Keyword                         │ Volumen  │ KD │ CPC     │
+├─────────────────────────────────┼──────────┼────┼─────────┤
+│ greek recipes                   │ 12,100   │ 27 │ $0.06   │
+│ greek recipes chicken souvlaki  │ 1,900    │ 38 │ $0.03   │
+│ easy greek recipes              │ 1,600    │ 26 │ $0.06   │
+│ greek recipes with pita bread   │ 880      │ 38 │ $0.03   │
+│ authentic greek recipes         │ 720      │ 19 │ $0.07   │
+│ simple greek recipes            │ 590      │ 21 │ $0.06   │
+│ traditional greek recipes       │ 590      │ 29 │ $0.07   │
+│ vegan greek recipes             │ 590      │ 15 │ $0.44   │ ⭐ Valor alto
+│ chicken breast greek recipes    │ 480      │ 31 │ $0.04   │
+│ classic greek recipes           │ 480      │ 30 │ $0.07   │
+└─────────────────────────────────┴──────────┴────┴─────────┘
+
+TIER 2 - VOLUMEN MEDIO:
+┌─────────────────────────────────┬──────────┬────┬─────────┐
+│ ancient greek recipes           │ 390      │ 24 │ $0.00   │
+│ greek recipes easy              │ 390      │ 20 │ $0.06   │
+│ greek recipes for dinner        │ 390      │ 25 │ $0.06   │
+│ greek recipes souvlaki          │ 320      │ 37 │ $0.04   │
+│ greek recipes traditional       │ 320      │ 26 │ $0.07   │
+│ healthy greek recipes           │ 320      │ 7  │ $0.09   │ ⭐ Fácil
+│ best greek recipes              │ 260      │ 32 │ $0.07   │
+│ chicken greek recipes           │ 260      │ 40 │ $0.08   │
+│ shrimp greek recipes            │ 260      │ 22 │ $1.98   │ ⭐ CPC alto
+│ greek recipes moussaka          │ 210      │ 42 │ $0.04   │
+│ traditional greek recipes moussaka│ 210    │ 38 │ $0.09   │
+│ vegetarian greek recipes        │ 210      │ 6  │ $0.44   │ ⭐ Fácil
+└─────────────────────────────────┴──────────┴────┴─────────┘
+
+TIER 3 - LONG-TAIL ESPECÍFICOS:
+┌─────────────────────────────────┬──────────┬────┬─────────┐
+│ greek recipes with chicken      │ 210      │ 33 │ $0.00   │
+│ greek recipes authentic         │ 170      │ 14 │ $0.07   │
+│ greek recipes pasta             │ 170      │ 28 │ $0.05   │
+│ greek recipes with eggplant     │ 90       │ 28 │ $0.06   │
+│ greek recipes with spinach      │ 70       │ 27 │ $0.00   │
+│ greek recipes with feta         │ 70       │ 16 │ $0.00   │
+│ greek recipes with yogurt       │ 70       │ 22 │ $0.12   │
+│ greek recipes vegetables        │ 50       │ 20 │ $0.16   │
+└─────────────────────────────────┴──────────┴────┴─────────┘
+
+================================================================================
+REESTRUCTURACIÓN DEL CLUSTER BASADA EN DATOS
+================================================================================
+
+NIVEL 1: PILAR PADRE (Ya Creado)
+================================================================================
+
+📍 URL: /greek-recipes
+🎯 Keyword Principal: "greek recipes" (12,100/mes, KD 27)
+🎯 Keywords Secundarias:
+   - "authentic greek recipes" (720/mes)
+   - "traditional greek recipes" (590/mes)
+   - "easy greek recipes" (1,600/mes)
+   - "simple greek recipes" (590/mes)
+
+FUNCIÓN:
+- Recibe link juice de TODAS las páginas madre y satélites
+- Distribuye autoridad a contenido específico
+- Targetea intención general de información
+
+================================================================================
+NIVEL 2: PÁGINAS MADRE (Reorganizadas por datos de búsqueda)
+================================================================================
+
+MADRE #1: Greek Chicken Recipes ⭐ HIGH VOLUME
+--------------------------------------------------------------------------------
+📍 URL: /greek-recipes/greek-chicken-recipes
+🎯 Keyword Principal: "chicken greek recipes" (260/mes, KD 40)
+🎯 Keywords Secundarias:
+   - "chicken breast greek recipes" (480/mes)
+   - "greek recipes with chicken" (210/mes)
+   - "greek recipes with chicken breast" (170/mes)
+   - "chicken greek recipes dinner" (70/mes)
+   
+Volumen Total: 1,190 búsquedas/mes
+
+SATÉLITES (4 páginas):
+├─ /greek-recipes/chicken-souvlaki-recipe
+│  🎯 "greek recipes chicken souvlaki" (1,900/mes) ⭐⭐⭐ PRIMERA PRIORIDAD
+│  🎯 "greek recipes souvlaki" (320/mes)
+│  Volumen: 2,220/mes
+│  
+├─ /greek-recipes/greek-lemon-chicken
+│  🎯 "chicken breast greek recipes" (480/mes)
+│  🎯 "greek recipes with chicken breast" (170/mes)
+│  Volumen: 650/mes
+│  
+├─ /greek-recipes/greek-chicken-gyro
+│  🎯 "chicken greek recipes" (260/mes)
+│  🎯 "greek recipes with chicken" (210/mes)
+│  Volumen: 470/mes
+│  
+└─ /greek-recipes/greek-chicken-pasta
+   🎯 "greek recipes pasta" (170/mes)
+   🎯 "greek recipes with chicken" (210/mes)
+   Volumen: 380/mes
+
+--------------------------------------------------------------------------------
+MADRE #2: Easy Greek Recipes ⭐ ALTO VOLUMEN + BAJA DIFICULTAD
+--------------------------------------------------------------------------------
+📍 URL: /greek-recipes/easy-greek-recipes
+🎯 Keyword Principal: "easy greek recipes" (1,600/mes, KD 26)
+🎯 Keywords Secundarias:
+   - "simple greek recipes" (590/mes, KD 21)
+   - "greek recipes easy" (390/mes, KD 20)
+   - "traditional greek recipes easy" (40/mes)
+   
+Volumen Total: 2,620 búsquedas/mes
+
+SATÉLITES (4 páginas):
+├─ /greek-recipes/quick-greek-dinner-ideas
+│  🎯 "greek recipes for dinner" (390/mes)
+│  🎯 "easy greek recipes for dinner" (30/mes)
+│  Volumen: 420/mes
+│  
+├─ /greek-recipes/greek-recipes-beginners
+│  🎯 "simple greek recipes" (590/mes)
+│  🎯 "easy greek recipes" (1,600/mes)
+│  Volumen: 2,190/mes
+│  
+├─ /greek-recipes/30-minute-greek-meals
+│  🎯 "easy greek recipes" (1,600/mes)
+│  🎯 "quick greek recipes" (long-tail)
+│  Volumen: 1,600+/mes
+│  
+└─ /greek-recipes/greek-sheet-pan-dinners
+   🎯 "easy greek recipes" (1,600/mes)
+   🎯 "greek recipes for dinner" (390/mes)
+   Volumen: 1,990/mes
+
+--------------------------------------------------------------------------------
+MADRE #3: Authentic Traditional Greek Recipes ⭐ ALTA INTENCIÓN
+--------------------------------------------------------------------------------
+📍 URL: /greek-recipes/authentic-traditional-greek-recipes
+🎯 Keyword Principal: "authentic greek recipes" (720/mes, KD 19)
+🎯 Keywords Secundarias:
+   - "traditional greek recipes" (590/mes, KD 29)
+   - "classic greek recipes" (480/mes, KD 30)
+   - "greek recipes authentic" (170/mes, KD 14)
+   - "greek recipes traditional" (320/mes, KD 26)
+   - "real greek recipes" (90/mes, KD 27)
+   
+Volumen Total: 2,370 búsquedas/mes
+
+SATÉLITES (4 páginas):
+├─ /greek-recipes/greek-moussaka-recipe
+│  🎯 "greek recipes moussaka" (210/mes)
+│  🎯 "traditional greek recipes moussaka" (210/mes)
+│  🎯 "moussaka recipe" (estimado 22,000/mes)
+│  Volumen: 22,420+/mes ⭐⭐⭐ RECETA ESTRELLA
+│  
+├─ /greek-recipes/greek-spanakopita-recipe
+│  🎯 "spanakopita recipe" (estimado 33,100/mes)
+│  🎯 "greek recipes with spinach" (70/mes)
+│  Volumen: 33,170+/mes ⭐⭐⭐ RECETA ESTRELLA
+│  
+├─ /greek-recipes/greek-pastitsio-recipe
+│  🎯 "pastitsio recipe" (estimado 8,100/mes)
+│  🎯 "authentic greek recipes pasticcio" (20/mes)
+│  Volumen: 8,120+/mes ⭐⭐ RECETA IMPORTANTE
+│  
+└─ /greek-recipes/ancient-greek-recipes
+   🎯 "ancient greek recipes" (390/mes, KD 24)
+   🎯 "old greek recipes" (170/mes, KD 18)
+   Volumen: 560/mes
+
+--------------------------------------------------------------------------------
+MADRE #4: Greek Vegetarian & Vegan Recipes ⭐ CPC ALTO
+--------------------------------------------------------------------------------
+📍 URL: /greek-recipes/greek-vegetarian-vegan-recipes
+🎯 Keyword Principal: "vegetarian greek recipes" (210/mes, KD 6) ⭐ FÁCIL
+🎯 Keywords Secundarias:
+   - "vegan greek recipes" (590/mes, KD 15) ⭐ FÁCIL
+   - "greek recipes vegetables" (50/mes, KD 20)
+   - "best vegetarian greek recipes" (20/mes)
+   
+Volumen Total: 870 búsquedas/mes
+CPC Promedio: $0.44 (MUY ALTO - valor comercial)
+
+SATÉLITES (4 páginas):
+├─ /greek-recipes/greek-vegan-moussaka
+│  🎯 "vegan greek recipes" (590/mes)
+│  🎯 "greek recipes moussaka" (210/mes)
+│  Volumen: 800/mes
+│  
+├─ /greek-recipes/greek-vegetarian-pastitsio
+│  🎯 "vegetarian greek recipes" (210/mes)
+│  🎯 "best vegetarian greek recipes" (20/mes)
+│  Volumen: 230/mes
+│  
+├─ /greek-recipes/greek-vegan-dolmades
+│  🎯 "vegan greek recipes" (590/mes)
+│  🎯 "greek recipes meze" (90/mes)
+│  Volumen: 680/mes
+│  
+└─ /greek-recipes/greek-vegetarian-stuffed-peppers
+   🎯 "greek recipes stuffed peppers" (110/mes)
+   🎯 "vegetarian greek recipes" (210/mes)
+   Volumen: 320/mes
+
+--------------------------------------------------------------------------------
+MADRE #5: Greek Recipes with Pita & Bread ⭐ OPORTUNIDAD
+--------------------------------------------------------------------------------
+📍 URL: /greek-recipes/greek-recipes-pita-bread
+🎯 Keyword Principal: "greek recipes with pita bread" (880/mes, KD 38)
+🎯 Keywords Secundarias:
+   - "greek pita bread" (estimado 8,100/mes)
+   - "greek flatbread" (long-tail)
+   
+Volumen Total: 8,980+ búsquedas/mes
+
+SATÉLITES (4 páginas):
+├─ /greek-recipes/greek-pita-bread-recipe
+│  🎯 "greek pita bread" (8,100/mes)
+│  🎯 "greek recipes with pita bread" (880/mes)
+│  Volumen: 8,980/mes ⭐⭐⭐ ALTA PRIORIDAD
+│  
+├─ /greek-recipes/greek-gyro-recipe
+│  🎯 "gyro recipe" (estimado 74,000/mes)
+│  🎯 "greek recipes with pita bread" (880/mes)
+│  Volumen: 74,880/mes ⭐⭐⭐⭐⭐ MÁXIMA PRIORIDAD
+│  
+├─ /greek-recipes/greek-souvlaki-pita
+│  🎯 "greek recipes souvlaki" (320/mes)
+│  🎯 "greek recipes with pita bread" (880/mes)
+│  Volumen: 1,200/mes
+│  
+└─ /greek-recipes/greek-pita-sandwiches
+   🎯 "greek recipes with pita bread" (880/mes)
+   🎯 "greek pita bread" (8,100/mes)
+   Volumen: 8,980/mes
+
+--------------------------------------------------------------------------------
+MADRE #6: Healthy Greek Recipes ⭐ TENDENCIA CRECIENTE
+--------------------------------------------------------------------------------
+📍 URL: /greek-recipes/healthy-greek-recipes
+🎯 Keyword Principal: "healthy greek recipes" (320/mes, KD 7) ⭐ MUY FÁCIL
+🎯 Keywords Secundarias:
+   - "greek recipes healthy" (40/mes, KD 15)
+   - "blue zone greek recipes" (20/mes)
+   - "mediterranean diet greek recipes" (long-tail)
+   
+Volumen Total: 380 búsquedas/mes
+
+SATÉLITES (4 páginas):
+├─ /greek-recipes/greek-salmon-recipes
+│  🎯 "healthy greek recipes" (320/mes)
+│  🎯 "shrimp greek recipes" (260/mes, CPC $1.98)
+│  Volumen: 580/mes
+│  
+├─ /greek-recipes/greek-vegetable-dishes
+│  🎯 "greek recipes vegetables" (50/mes)
+│  🎯 "healthy greek recipes" (320/mes)
+│  Volumen: 370/mes
+│  
+├─ /greek-recipes/greek-legume-recipes
+│  🎯 "greek recipes with chickpeas" (70/mes)
+│  🎯 "healthy greek recipes" (320/mes)
+│  Volumen: 390/mes
+│  
+└─ /greek-recipes/greek-yogurt-recipes
+   🎯 "greek recipes with yogurt" (70/mes, KD 22)
+   🎯 "healthy greek recipes" (320/mes)
+   Volumen: 390/mes
+
+
+
+ACA QUEDE OJO 
+================================================================================
+NIVEL 3: SATÉLITES INDEPENDIENTES (High Volume Individual)
+================================================================================
+
+Estas páginas no necesitan madre específica, conectan directamente al pilar:
+
+🥗 GREEK SALAD RECIPE
+   📍 /greek-recipes/greek-salad-recipe
+   🎯 "greek salad recipe" (estimado 90,500/mes)
+   🎯 "authentic greek salad" (long-tail)
+   Volumen: 90,500+/mes ⭐⭐⭐⭐⭐ MÁXIMA PRIORIDAD
+
+🧄 TZATZIKI RECIPE
+   📍 /greek-recipes/tzatziki-recipe
+   🎯 "tzatziki recipe" (estimado 90,500/mes)
+   🎯 "authentic tzatziki" (long-tail)
+   Volumen: 90,500+/mes ⭐⭐⭐⭐⭐ MÁXIMA PRIORIDAD
+
+🍖 GYRO RECIPE
+   📍 /greek-recipes/gyro-recipe
+   🎯 "gyro recipe" (estimado 74,000/mes)
+   Volumen: 74,000+/mes ⭐⭐⭐⭐⭐ MÁXIMA PRIORIDAD
+
+🥧 BAKLAVA RECIPE
+   📍 /greek-recipes/baklava-recipe
+   🎯 "baklava recipe" (estimado 90,500/mes)
+   Volumen: 90,500+/mes ⭐⭐⭐⭐⭐ MÁXIMA PRIORIDAD
+
+🍋 AVGOLEMONO SOUP
+   📍 /greek-recipes/avgolemono-soup-recipe
+   🎯 "avgolemono soup" (estimado 22,200/mes)
+   Volumen: 22,200/mes ⭐⭐⭐⭐ ALTA PRIORIDAD
+
+🍖 SOUVLAKI RECIPE
+   📍 /greek-recipes/souvlaki-recipe
+   🎯 "souvlaki recipe" (estimado 27,100/mes)
+   🎯 "greek recipes souvlaki" (320/mes)
+   Volumen: 27,420/mes ⭐⭐⭐⭐ ALTA PRIORIDAD
+
+🥧 SPANAKOPITA RECIPE
+   📍 /greek-recipes/spanakopita-recipe
+   🎯 "spanakopita recipe" (estimado 33,100/mes)
+   🎯 "greek recipes with spinach" (70/mes)
+   Volumen: 33,170/mes ⭐⭐⭐⭐ ALTA PRIORIDAD
+
+🍆 GREEK RECIPES WITH EGGPLANT
+   📍 /greek-recipes/greek-eggplant-recipes
+   🎯 "greek recipes with eggplant" (90/mes)
+   🎯 "greek recipes for eggplant" (50/mes)
+   🎯 "greek recipes with aubergine" (90/mes)
+   Volumen: 230/mes
+
+🧀 GREEK RECIPES WITH FETA
+   📍 /greek-recipes/greek-feta-recipes
+   🎯 "greek recipes with feta" (70/mes)
+   Volumen: 70/mes
+
+🥩 GROUND LAMB GREEK RECIPES
+   📍 /greek-recipes/greek-ground-lamb-recipes
+   🎯 "ground lamb greek recipes" (140/mes)
+   🎯 "greek recipes with ground lamb" (50/mes)
+   Volumen: 190/mes
+
+🥩 GROUND BEEF GREEK RECIPES
+   📍 /greek-recipes/greek-ground-beef-recipes
+   🎯 "ground beef greek recipes" (90/mes)
+   🎯 "greek recipes with ground beef" (110/mes)
+   Volumen: 200/mes
+
+🍖 GREEK PORK RECIPES
+   📍 /greek-recipes/greek-pork-recipes
+   🎯 "greek recipes for pork" (140/mes)
+   🎯 "greek recipes pork" (140/mes)
+   Volumen: 280/mes
+
+🎄 CHRISTMAS GREEK RECIPES
+   📍 /greek-recipes/greek-christmas-recipes
+   🎯 "christmas greek recipes" (50/mes, KD 2)
+   🎯 "greek recipes for christmas" (30/mes)
+   Volumen: 80/mes (Estacional - nov/dic)
+
+🐣 EASTER GREEK RECIPES
+   📍 /greek-recipes/greek-easter-recipes
+   🎯 "greek recipes easter" (320/mes)
+   🎯 "easter greek recipes" (90/mes)
+   🎯 "greek recipes for easter" (70/mes)
+   Volumen: 480/mes (Estacional - mar/abr)
+
+================================================================================
+MAPA DE INTERCONEXIÓN ACTUALIZADO
+================================================================================
+
+                            PILAR PADRE
+                         /greek-recipes
+                    (12,100/mes - KD 27)
+                               ▲
+                               │
+          ┌────────────────────┼────────────────────┐
+          │                    │                    │
+          ▼                    ▼                    ▼
+    ┌──────────┐        ┌──────────┐        ┌──────────┐
+    │ MADRE #1 │        │ MADRE #2 │        │ MADRE #3 │
+    │ Chicken  │        │  Easy    │        │Authentic │
+    │ Recipes  │        │ Recipes  │        │Traditional
+    │(1,190/m) │        │(2,620/m) │        │(2,370/m) │
+    └────┬─────┘        └────┬─────┘        └────┬─────┘
+         │                   │                   │
+    ┌────┴────┐         ┌────┴────┐         ┌────┴────┐
+    │SATÉLITES│         │SATÉLITES│         │SATÉLITES│
+    │Chicken  │         │Quick    │         │Moussaka │
+    │Souvlaki │         │Dinners  │         │Spanakopi│
+    │Lemon Ch.│         │Beginners│         │Pastitsio│
+    │Gyro     │         │30-Min   │         │Ancient  │
+    │Pasta    │         │Sheet Pan│         │Recipes  │
+    └────┬────┘         └────┬────┘         └────┬────┘
+         │                   │                   │
+         └───────────────────┴───────────────────┘
+                             │
+                    CROSS-LINKS ESTRATÉGICOS
+                    + SATÉLITES INDEPENDIENTES
+                    (Gyro, Tzatziki, Greek Salad, Baklava)
+
+================================================================================
+CRONOGRAMA DE PUBLICACIÓN (Basado en Prioridad)
+================================================================================
+
+SEMANA 1-2: SATÉLITES ESTRELLA (Máximo impacto)
+□ Greek Salad Recipe (90,500/mes)
+□ Tzatziki Recipe (90,500/mes)
+□ Gyro Recipe (74,000/mes)
+□ Baklava Recipe (90,500/mes)
+
+SEMANA 3-4: RECETAS HIGH-VOLUME
+□ Spanakopita Recipe (33,100/mes)
+□ Souvlaki Recipe (27,100/mes)
+□ Avgolemono Soup (22,200/mes)
+□ Moussaka Recipe (22,000/mes)
+
+SEMANA 5-6: PÁGINAS MADRE
+□ Greek Chicken Recipes (Madre #1)
+□ Easy Greek Recipes (Madre #2)
+□ Authentic Traditional Greek Recipes (Madre #3)
+
+SEMANA 7-8: SATÉLITES DE MADRES
+□ Chicken Souvlaki Recipe (2,220/mes)
+□ Greek Lemon Chicken (650/mes)
+□ Quick Greek Dinner Ideas (420/mes)
+□ Greek Moussaka Recipe (22,420/mes)
+
+SEMANA 9-10: CATEGORÍAS ESPECIALIZADAS
+□ Greek Vegetarian & Vegan Recipes (Madre #4)
+□ Greek Recipes with Pita & Bread (Madre #5)
+□ Healthy Greek Recipes (Madre #6)
+
+SEMANA 11-12: SATÉLITES RESTANTES
+□ Greek Pita Bread Recipe (8,980/mes)
+□ Greek Vegan Moussaka (800/mes)
+□ Greek Vegetable Dishes (370/mes)
+□ Greek Yogurt Recipes (390/mes)
+
+SEMANA 13+: CONTENIDO ESPECIALIZADO Y ESTACIONAL
+□ Greek Eggplant Recipes (230/mes)
+□ Greek Feta Recipes (70/mes)
+□ Ground Lamb Greek Recipes (190/mes)
+□ Ground Beef Greek Recipes (200/mes)
+□ Greek Pork Recipes (280/mes)
+□ Greek Christmas Recipes (80/mes) - Publicar en Octubre
+□ Greek Easter Recipes (480/mes) - Publicar en Febrero
+
+================================================================================
+ESTRATEGIA DE ANCLAJE OPTIMIZADA
+================================================================================
+
+EN CADA SATÉLITE:
+✓ Link al Pilar Padre con anchor "greek recipes" o "traditional greek recipes"
+✓ Link a su Madre con anchor descriptivo de categoría
+✓ Links a 2-3 satélites relacionados (cross-linking)
+✓ Links a satélites estrella (Gyro, Tzatziki, Greek Salad)
+
+EN CADA MADRE:
+✓ Link al Pilar Padre con anchor "greek recipes"
+✓ Links a todos sus satélites
+✓ Link a 1-2 madres relacionadas
+✓ Links a satélites estrella relevantes
+
+EN EL PILAR:
+✓ Links a todas las Madres
+✓ Links a todos los Satélites Estrella
+✓ Links contextuales a satélites específicos en contenido
+
+================================================================================
+ESTIMACIÓN DE TRÁFICO POTENCIAL (Actualizado)
+================================================================================
+
+Volumen total identificado: 400,000+ búsquedas/mes
+
+Distribución esperada tras 6 meses:
+- Pilar Padre: 25% del tráfico (100,000/mes)
+- Satélites Estrella: 50% del tráfico (200,000/mes)
+- Páginas Madre: 15% del tráfico (60,000/mes)
+- Satélites regulares: 10% del tráfico (40,000/mes)
+
+Tráfico total estimado: 400,000 visitas/mes
+
+================================================================================
+OPORTUNIDADES DE QUICK WINS (Baja dificultad)
+================================================================================
+
+Keywords con KD < 15 (Fáciles de rankear):
+┌─────────────────────────────┬──────────┬────┬─────────┐
+│ Keyword                     │ Volumen  │ KD │ CPC     │
+├─────────────────────────────┼──────────┼────┼─────────┤
+│ vegan greek recipes         │ 590      │ 15 │ $0.44   │
+│ healthy greek recipes       │ 320      │ 7  │ $0.09   │
+│ vegetarian greek recipes    │ 210      │ 6  │ $0.44   │
+│ greek recipes healthy       │ 40       │ 15 │ $0.89   │
+│ christmas greek recipes     │ 50       │ 2  │ $0.18   │
+└─────────────────────────────┴──────────┴────┴─────────┘
+
+ESTRATEGIA: Publicar primero estas páginas para obtener tráfico rápido
+mientras las de alta dificultad ganan autoridad.
+
+================================================================================
+NOTAS FINALES
+================================================================================
+
+1. LAS 5 PÁGINAS A CREAR PRIMERO (Máximo ROI):
+   1. Greek Salad Recipe (90,500/mes)
+   2. Tzatziki Recipe (90,500/mes)
+   3. Gyro Recipe (74,000/mes)
+   4. Baklava Recipe (90,500/mes)
+   5. Spanakopita Recipe (33,100/mes)
+
+2. QUICK WINS (Tráfico rápido):
+   - Vegan Greek Recipes (590/mes, KD 15)
+   - Vegetarian Greek Recipes (210/mes, KD 6)
+   - Healthy Greek Recipes (320/mes, KD 7)
+
+3. Keywords con CPC alto (Monetización):
+   - Shrimp Greek Recipes: $1.98 CPC
+   - Vegan Greek Recipes: $0.44 CPC
+   - Vegetarian Greek Recipes: $0.44 CPC
+   - Healthy Greek Recipes: $0.89 CPC
+
+4. Contenido estacional a preparar:
+   - Greek Easter Recipes: Publicar en Febrero
+   - Greek Christmas Recipes: Publicar en Octubre
+
+================================================================================
+FIN DEL DOCUMENTO ACTUALIZADO
+================================================================================

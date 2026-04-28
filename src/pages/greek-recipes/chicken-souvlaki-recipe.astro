@@ -1,0 +1,314 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/chicken-souvlaki-recipe.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Souvlaki Recipe",
+  "description": "Authentic Greek chicken souvlaki with a lemon, garlic, oregano marinade, multiple cooking methods, and expert tips for juicy skewers.",
+  "image": "/images/chicken-souvlaki-recipe.png",
+  "recipeCuisine": "Greek",
+  "recipeCategory": "Main Course",
+  "keywords": "greek recipes chicken souvlaki, greek recipes souvlaki, chicken souvlaki recipe",
+  "recipeYield": "4 servings",
+  "prepTime": "PT20M",
+  "cookTime": "PT15M",
+  "totalTime": "PT2H35M",
+  "recipeIngredient": [
+    "2 pounds boneless skinless chicken thighs, cut into 1 1/2-inch pieces",
+    "1/4 cup extra virgin olive oil",
+    "3 tablespoons fresh lemon juice",
+    "4 garlic cloves, minced",
+    "2 tablespoons dried Greek oregano",
+    "1 teaspoon kosher salt",
+    "1/2 teaspoon black pepper",
+    "1 teaspoon red wine vinegar",
+    "1 teaspoon lemon zest",
+    "1/2 teaspoon sweet paprika",
+    "Pita bread, tzatziki, tomato, and red onion for serving"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Whisk olive oil, lemon juice, garlic, oregano, salt, pepper, red wine vinegar, lemon zest, and paprika in a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and marinate for 2 to 4 hours in the refrigerator."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread the chicken onto skewers, leaving a little space between pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grill over medium-high heat for 10 to 12 minutes, turning every few minutes, until the chicken reaches 165 F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rest for 5 minutes and serve with pita, tzatziki, tomato, and onion."
+    }
+  ]
+};
+---
+
+<Layout
+  title="Chicken Souvlaki Recipe - Authentic Greek Chicken Skewers"
+  description="Make authentic Greek chicken souvlaki with a balanced lemon-garlic marinade, grilling and oven instructions, and expert tips most recipes miss."
+  keywords={[
+    "greek recipes chicken souvlaki",
+    "greek recipes souvlaki",
+    "chicken souvlaki recipe",
+    "authentic greek chicken souvlaki",
+    "greek chicken skewers"
+  ]}
+  openGraphType="article"
+  jsonLd={jsonLd}
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Chicken Souvlaki Recipe" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Chicken Souvlaki Recipe</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Authentic Greek Chicken Skewers With Restaurant-Style Flavor
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p><strong>Chicken souvlaki</strong> is one of the most recognizable Greek street foods, but many recipes online reduce it to little more than marinated chicken on skewers. A better version starts with understanding what makes the dish taste Greek in the first place: a sharp lemon backbone, generous oregano, fresh garlic, quality olive oil, and high heat that creates browned edges without drying out the meat.</p>
+
+        <p>This guide is designed to outperform standard <strong>Greek recipes chicken souvlaki</strong> pages by doing more than listing ingredients. It explains what authentic souvlaki is, how it differs from gyro, why chicken thighs usually outperform breast meat, how long to marinate without ruining texture, and how to get excellent results whether using a grill, skillet, broiler, or air fryer.</p>
+
+        <p>If you are building a full Greek meal, pair this recipe with the broader collection of <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a> or explore more classics in the main <a href="/greek-recipes">Greek recipes</a> hub.</p>
+
+        <hr />
+
+        <h2>What Makes Chicken Souvlaki Authentic?</h2>
+
+        <p>The word <em>souvlaki</em> simply refers to meat cooked on a small skewer. In Greece, it can describe the skewers themselves or the full meal served with pita, onion, tomato, and sauce. What matters most is not a complicated spice blend but the balance of acidity, herbs, olive oil, and char.</p>
+
+        <h3>The Core Flavor Profile</h3>
+
+        <ul>
+          <li><strong>Lemon juice and zest</strong> for brightness and aroma</li>
+          <li><strong>Garlic</strong> for pungent depth that mellows as it cooks</li>
+          <li><strong>Dried Greek oregano</strong> for the unmistakable savory-herbal note</li>
+          <li><strong>Extra virgin olive oil</strong> to carry flavor and support browning</li>
+          <li><strong>Salt</strong> to season the meat properly all the way through</li>
+        </ul>
+
+        <p>Some Greek cooks also add a little red wine, red wine vinegar, or paprika. Those additions are not mandatory, but used lightly they can deepen the flavor without distracting from the classic profile.</p>
+
+        <h3>Souvlaki vs. Gyro</h3>
+
+        <p>Many readers confuse these two dishes, and competitors rarely explain the distinction clearly. <strong>Souvlaki</strong> uses chunks of meat cooked on skewers. <strong>Gyro</strong> is sliced meat cooked on a vertical rotisserie or replicated at home with a loaf-style preparation. They may share pita, tomato, onion, and tzatziki, but the texture and cooking method are completely different.</p>
+
+        <hr />
+
+        <h2>Why This Version Is Better Than Most</h2>
+
+        <p>Most competing recipes focus on a fast marinade and a short grill method. That works, but it often leaves home cooks with questions they only discover after a disappointing first batch. This version solves the biggest practical problems.</p>
+
+        <h3>It Prioritizes Texture, Not Just Flavor</h3>
+
+        <p>Too much acid for too long can make chicken grainy or mushy. The ideal marinating window for souvlaki is usually <strong>2 to 4 hours</strong>. Thirty minutes still helps, but overnight marination is not always better when lemon is involved.</p>
+
+        <h3>It Explains the Best Cut to Use</h3>
+
+        <p>Boneless skinless <strong>chicken thighs</strong> are the best choice for most cooks because they stay juicy under high heat and are more forgiving if you leave them on the grill a minute too long. Chicken breast works, especially for readers specifically looking for <strong>chicken breast Greek recipes</strong>, but it needs more careful timing and even-sized pieces.</p>
+
+        <h3>It Gives Multiple Cooking Methods</h3>
+
+        <p>Not everyone has an outdoor grill. A truly useful page needs reliable instructions for grill pans, skillets, broilers, and air fryers, because searchers often need a flexible dinner solution rather than a summer-only recipe.</p>
+
+        <hr />
+
+        <h2>The Best Chicken Souvlaki Marinade</h2>
+
+        <p>This marinade stays close to the traditional Greek profile while adding a few strategic details for depth and balance.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 pounds boneless, skinless chicken thighs, cut into 1 1/2-inch pieces</li>
+          <li>1/4 cup extra virgin olive oil</li>
+          <li>3 tablespoons fresh lemon juice</li>
+          <li>1 teaspoon lemon zest</li>
+          <li>4 garlic cloves, minced</li>
+          <li>2 tablespoons dried Greek oregano</li>
+          <li>1 teaspoon kosher salt</li>
+          <li>1/2 teaspoon black pepper</li>
+          <li>1 teaspoon red wine vinegar</li>
+          <li>1/2 teaspoon sweet paprika</li>
+        </ul>
+
+        <h3>Why These Ingredients Work</h3>
+
+        <p><strong>Lemon zest</strong> adds more aroma than juice alone. <strong>Red wine vinegar</strong> sharpens the marinade without overpowering it. <strong>Sweet paprika</strong> helps color and rounds out the flavor, but the amount stays small so the dish still tastes Greek rather than smoky or heavily spiced.</p>
+
+        <h3>Marinating Time</h3>
+
+        <p>Marinate for at least 30 minutes if necessary, but aim for 2 to 4 hours. Avoid going much beyond 8 hours unless the lemon is reduced. The goal is flavorful, juicy chicken, not ceviche-like texture.</p>
+
+        <hr />
+
+        <h2>How to Make Chicken Souvlaki</h2>
+
+        <h3>Step 1: Make the Marinade</h3>
+
+        <p>In a large bowl, whisk together the olive oil, lemon juice, lemon zest, garlic, oregano, salt, pepper, red wine vinegar, and paprika until fully combined.</p>
+
+        <h3>Step 2: Marinate the Chicken</h3>
+
+        <p>Add the chicken pieces and toss well so every piece is coated. Cover and refrigerate for 2 to 4 hours. If using wooden skewers, soak them in water for at least 30 minutes before cooking.</p>
+
+        <h3>Step 3: Thread the Skewers</h3>
+
+        <p>Thread the chicken onto skewers, leaving a little space between pieces. Overpacked skewers steam rather than char, which is one of the most common reasons homemade souvlaki tastes flat.</p>
+
+        <h3>Step 4: Cook Over High Heat</h3>
+
+        <p>Preheat a grill to medium-high. Oil the grates lightly. Grill the skewers for 10 to 12 minutes total, turning every 2 to 3 minutes, until the chicken is browned in spots and reaches 165 F internally.</p>
+
+        <h3>Step 5: Rest and Serve</h3>
+
+        <p>Rest the skewers for 5 minutes before serving. This helps the juices settle and keeps the meat moist. Serve with warm pita, sliced tomato, red onion, and tzatziki.</p>
+
+        <hr />
+
+        <h2>Alternative Cooking Methods</h2>
+
+        <h3>Skillet or Grill Pan</h3>
+
+        <p>Heat a heavy skillet or grill pan over medium-high heat with a small amount of oil. Cook skewers or loose chicken pieces for about 8 to 10 minutes, turning as needed for even browning.</p>
+
+        <h3>Broiler</h3>
+
+        <p>Arrange skewers on a foil-lined tray and broil about 5 to 6 inches from the heat for 10 to 12 minutes, turning once halfway through. This method is excellent for creating charred edges when grilling is not possible.</p>
+
+        <h3>Air Fryer</h3>
+
+        <p>Cook chicken pieces at 400 F for 10 to 12 minutes, shaking or turning halfway. You may need to cook the chicken off-skewer depending on basket size. The texture will be slightly different from grilled souvlaki, but it still works well for easy weeknight dinners.</p>
+
+        <hr />
+
+        <h2>Chicken Thighs vs. Chicken Breasts</h2>
+
+        <p>Competitors usually mention this choice quickly, but it deserves real explanation because it affects the final result more than almost any other variable.</p>
+
+        <h3>Choose Chicken Thighs If You Want</h3>
+        <ul>
+          <li>juicier texture</li>
+          <li>better browning</li>
+          <li>more forgiveness on the grill</li>
+          <li>closer restaurant-style results</li>
+        </ul>
+
+        <h3>Choose Chicken Breasts If You Want</h3>
+        <ul>
+          <li>a leaner finished dish</li>
+          <li>faster cooking time</li>
+          <li>a lighter option for salads or bowls</li>
+        </ul>
+
+        <p>If using breast meat, cut the pieces evenly and stop cooking as soon as they hit temperature. This is the best path for readers specifically searching for <strong>Greek recipes with chicken breast</strong>.</p>
+
+        <hr />
+
+        <h2>Common Mistakes That Ruin Chicken Souvlaki</h2>
+
+        <h3>Using Oversized Pieces</h3>
+
+        <p>Large chunks take too long to cook through and often burn outside before the center is done. Keep pieces around 1 to 1 1/2 inches.</p>
+
+        <h3>Marinating Too Long</h3>
+
+        <p>Lemon is essential, but too much time in an acidic marinade damages texture. Longer is not always better.</p>
+
+        <h3>Overcrowding the Skewers</h3>
+
+        <p>Tight spacing traps steam. Leave tiny gaps so heat can circulate and build color.</p>
+
+        <h3>Cooking Straight From the Fridge</h3>
+
+        <p>Let the skewers sit at room temperature for about 15 to 20 minutes before cooking. This promotes more even heat penetration.</p>
+
+        <h3>Skipping the Rest</h3>
+
+        <p>Resting for just a few minutes makes a noticeable difference in juiciness, especially with breast meat.</p>
+
+        <hr />
+
+        <h2>How Greeks Commonly Serve Souvlaki</h2>
+
+        <p>A lot of English-language recipes stop at the skewer, but the serving style is part of the dish's identity.</p>
+
+        <ul>
+          <li><strong>Wrapped in pita</strong> with tomato, onion, and tzatziki</li>
+          <li><strong>On a plate</strong> with fries, salad, or rice</li>
+          <li><strong>As part of a larger spread</strong> with mezze and grilled vegetables</li>
+        </ul>
+
+        <p>If you want a complete Greek dinner, pair this dish with the ideas in our <a href="/greek-recipes/easy-greek-recipes">easy Greek recipes</a> collection or browse <a href="/greek-recipes/greek-recipes-pita-bread">Greek recipes with pita and bread</a> for serving inspiration.</p>
+
+        <hr />
+
+        <h2>What to Serve With Chicken Souvlaki</h2>
+
+        <ul>
+          <li>tzatziki sauce</li>
+          <li>warm pita bread</li>
+          <li>Greek salad</li>
+          <li>lemon potatoes</li>
+          <li>rice pilaf</li>
+          <li>sliced cucumbers and tomatoes</li>
+          <li>pickled onions or raw red onion</li>
+        </ul>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can chicken souvlaki be made ahead?</h3>
+
+        <p>Yes. You can marinate the chicken a few hours ahead and keep it refrigerated. You can also cook it in advance and reheat gently for wraps, bowls, or salads.</p>
+
+        <h3>Can I freeze it?</h3>
+
+        <p>Yes. Freeze the chicken in the marinade before cooking or freeze the cooked chicken off the skewers. Thaw in the refrigerator before reheating.</p>
+
+        <h3>Is yogurt necessary in the marinade?</h3>
+
+        <p>No. Some modern recipes use yogurt, but many authentic versions do not. A classic souvlaki marinade based on olive oil, lemon, garlic, and oregano is fully traditional.</p>
+
+        <h3>What is the best temperature for chicken souvlaki?</h3>
+
+        <p>Cook until the thickest piece reaches 165 F. Pulling it at exactly the right point matters more than extending cook time for extra color.</p>
+
+        <h3>Can I make this without skewers?</h3>
+
+        <p>Absolutely. Cook the marinated chicken pieces directly in a skillet, grill pan, or air fryer and serve them in pita or over rice.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>The best <strong>Greek recipes souvlaki</strong> are not the ones with the longest ingredient list. They are the ones that respect the dish: balanced marinade, the right chicken cut, strong heat, and smart serving. With those elements in place, homemade souvlaki can taste remarkably close to what you would find in a Greek taverna.</p>
+
+        <p>This version gives you the classic flavor profile while also solving the practical issues many recipes skip. Once you master it, you can use the same framework for fast dinners, meal prep, outdoor grilling, or full Mediterranean spreads built around <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a>.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

@@ -1,0 +1,203 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/quick-greek-dinner-ideas.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Quick Greek Dinner Ideas",
+  "description": "10 quick Greek dinner ideas ready in under 30 minutes. One-pan meals, bowls, wraps, and soups using simple pantry staples for busy weeknight Mediterranean cooking.",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "One-Pan Greek Chicken with Vegetables"},
+    {"@type": "ListItem", "position": 2, "name": "Greek Chicken Souvlaki Wraps"},
+    {"@type": "ListItem", "position": 3, "name": "Greek Lemon Orzo with Shrimp"},
+    {"@type": "ListItem", "position": 4, "name": "Sheet Pan Greek Meatballs"},
+    {"@type": "ListItem", "position": 5, "name": "Greek Chickpea Bowl"},
+    {"@type": "ListItem", "position": 6, "name": "Greek Lentil Soup"},
+    {"@type": "ListItem", "position": 7, "name": "Greek Chicken Pasta"},
+    {"@type": "ListItem", "position": 8, "name": "Greek Salmon with Roasted Vegetables"},
+    {"@type": "ListItem", "position": 9, "name": "Greek Feta Omelette"},
+    {"@type": "ListItem", "position": 10, "name": "Greek Yogurt Grain Bowl"}
+  ]
+};
+---
+
+<Layout 
+  title="Quick Greek Dinner Ideas - 10 Meals Under 30 Minutes"
+  description="10 quick Greek dinner ideas ready in under 30 minutes using simple pantry staples. One-pan meals, bowls, wraps, soups, and sheet pan dinners for busy weeknights."
+  keywords={["quick greek dinner ideas", "easy greek recipes for dinner", "30 minute greek meals", "greek weeknight dinners", "fast mediterranean dinner"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-orange-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Quick Greek Dinner Ideas for Busy Weeknights" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Quick Greek Dinner Ideas</h1>
+      <p class="text-xl md:text-2xl text-orange-100 max-w-3xl mx-auto leading-relaxed">
+        10 Meals Ready in Under 30 Minutes
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p>The perception that Greek food requires hours in the kitchen is a myth built on a handful of elaborate dishes like moussaka and pastitsio. In reality, the majority of everyday Greek home cooking is built on speed: high-quality olive oil, fresh herbs, citrus, and simple proteins cooked quickly over high heat. The same philosophy that makes <a href="/greek-recipes">Greek food</a> healthy also makes it fast.</p>
+
+        <p>These <strong>quick Greek dinner ideas</strong> cover weeknight meals that go from pantry to table in under 30 minutes, with most requiring 15 minutes of active cooking or less. Each idea links to a full recipe where available, and every option uses ingredients you can find at a standard grocery store. For the complete collection, visit the main <a href="/greek-recipes/easy-greek-recipes">easy Greek recipes</a> hub.</p>
+
+        <hr />
+
+        <h2>Why Greek Food Is Naturally Fast</h2>
+
+        <p>Most Greek dinner recipes share three characteristics that make them inherently quick:</p>
+
+        <ul>
+          <li><strong>Few ingredients, high impact:</strong> Olive oil, lemon, garlic, oregano, and feta create bold flavor without complex sauces or long cooking times.</li>
+          <li><strong>High-heat techniques:</strong> Grilling, pan-searing, and roasting at high temperatures cook proteins fast while developing charred, caramelized surfaces.</li>
+          <li><strong>No fussy preparation:</strong> Most Greek home cooking uses rough chopping, simple marinades, and assembly rather than precise knife work or multi-step techniques.</li>
+        </ul>
+
+        <p>The difference between a 20-minute Greek dinner and a 2-hour one is usually the protein cut and the cooking method, not the ingredients. Thin chicken breast, shrimp, canned beans, and pre-cooked grains all shorten the process dramatically while staying true to the flavor profile.</p>
+
+        <hr />
+
+        <h2>The 7 Pantry Staples That Make Greek Dinners Fast</h2>
+
+        <p>Keeping these seven ingredients stocked means you can make any of the dinners below without a special grocery trip.</p>
+
+        <ol>
+          <li><strong>Extra virgin olive oil:</strong> The cooking fat, the finishing drizzle, and the primary flavor carrier in Greek cooking. Do not substitute with vegetable oil.</li>
+          <li><strong>Lemons:</strong> Fresh lemon juice replaces vinegar as the acid in most Greek preparations. Keep 4-5 on hand at all times.</li>
+          <li><strong>Garlic:</strong> Used raw in marinades and quick-sautéed in sauces. A head of garlic lasts a week and transforms every dish.</li>
+          <li><strong>Dried oregano:</strong> The single most important dried herb in Greek cooking. Used generously, not as a garnish.</li>
+          <li><strong>Feta cheese (in brine):</strong> Brined feta keeps for weeks in the refrigerator. It adds salt, tang, and creaminess to bowls, salads, pastas, and wraps.</li>
+          <li><strong>Kalamata olives:</strong> Jarred and shelf-stable. They add briny depth to any dish without cooking.</li>
+          <li><strong>Canned chickpeas and lentils:</strong> Protein and fiber sources that require zero cooking time. Rinse, season, and serve.</li>
+        </ol>
+
+        <hr />
+
+        <h2>10 Quick Greek Dinner Ideas</h2>
+
+        <h3>1. One-Pan Greek Chicken with Vegetables</h3>
+        <p><strong>Time:</strong> 25 minutes | <strong>Method:</strong> Sheet pan</p>
+        <p>Toss chicken thighs with olive oil, lemon, oregano, and garlic. Spread on a sheet pan with sliced bell peppers, red onion, and cherry tomatoes. Roast at 425°F for 20-22 minutes. The chicken juices flavor the vegetables as everything cooks together. Serve with warm pita.</p>
+        <p><em>Variation:</em> Swap chicken for salmon fillets and reduce cooking time to 12-15 minutes. See our full <a href="/greek-recipes/greek-lemon-chicken">Greek lemon chicken</a> technique for more details on the marinade.</p>
+
+        <h3>2. Greek Chicken Souvlaki Wraps</h3>
+        <p><strong>Time:</strong> 20 minutes | <strong>Method:</strong> Skillet</p>
+        <p>Season cubed chicken with oregano, lemon juice, garlic, salt, and olive oil. Sear in a hot skillet for 6-8 minutes until charred. Warm pita, spread with tzatziki, add chicken, sliced tomato, cucumber, and red onion. Roll and eat. See the full <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki recipe</a> for the complete marinade and technique.</p>
+
+        <h3>3. Greek Lemon Orzo with Shrimp</h3>
+        <p><strong>Time:</strong> 18 minutes | <strong>Method:</strong> One pot</p>
+        <p>Cook orzo in chicken broth with lemon zest. In the last 3 minutes, add raw shrimp directly to the pot. The shrimp cook in the hot liquid alongside the pasta. Stir in fresh dill, a squeeze of lemon, and crumbled feta. The starch from the orzo creates a light, creamy sauce without any cream.</p>
+
+        <h3>4. Sheet Pan Greek Meatballs</h3>
+        <p><strong>Time:</strong> 25 minutes | <strong>Method:</strong> Sheet pan</p>
+        <p>Mix ground lamb or beef with minced garlic, dried oregano, chopped parsley, and salt. Form 16 meatballs. Arrange on a sheet pan with cherry tomatoes and sliced zucchini. Roast at 400°F for 18-20 minutes. Top with crumbled feta and a drizzle of olive oil. Serve with rice or pita.</p>
+
+        <h3>5. Greek Chickpea Bowl</h3>
+        <p><strong>Time:</strong> 10 minutes | <strong>Method:</strong> No cook (assembly)</p>
+        <p>Combine a can of drained chickpeas with diced cucumber, halved cherry tomatoes, sliced kalamata olives, and crumbled feta. Dress with extra virgin olive oil, lemon juice, dried oregano, salt, and pepper. Toss gently. This is the fastest dinner on this list and requires zero heat.</p>
+
+        <h3>6. Greek Lentil Soup (Fakes)</h3>
+        <p><strong>Time:</strong> 25 minutes | <strong>Method:</strong> One pot</p>
+        <p>Sauté diced onion and garlic in olive oil for 2 minutes. Add dried green or brown lentils, a can of diced tomatoes, 4 cups of water, and a bay leaf. Bring to a boil, then simmer for 20 minutes until lentils are tender. Finish with red wine vinegar and a generous drizzle of olive oil. The vinegar is essential: it transforms the soup from flat to vibrant.</p>
+
+        <h3>7. Greek Chicken Pasta</h3>
+        <p><strong>Time:</strong> 30 minutes | <strong>Method:</strong> Skillet + pot</p>
+        <p>Cook penne or fusilli while searing seasoned chicken breast. Build a quick sauce in the same skillet with garlic, sun-dried tomatoes, artichoke hearts, chicken broth, and lemon juice. Toss pasta with the sauce, sliced chicken, olives, and feta. See our complete <a href="/greek-recipes/greek-chicken-pasta">Greek chicken pasta recipe</a> for the full method and creamy variations.</p>
+
+        <h3>8. Greek Salmon with Roasted Vegetables</h3>
+        <p><strong>Time:</strong> 20 minutes | <strong>Method:</strong> Sheet pan</p>
+        <p>Place salmon fillets on a parchment-lined sheet pan. Surround with sliced zucchini, cherry tomatoes, and red onion wedges. Drizzle everything with olive oil, lemon juice, oregano, salt, and pepper. Roast at 400°F for 12-15 minutes. The salmon is done when it flakes easily with a fork. One pan, no cleanup.</p>
+
+        <h3>9. Greek Feta Omelette (Strapatsada)</h3>
+        <p><strong>Time:</strong> 12 minutes | <strong>Method:</strong> Skillet</p>
+        <p>Sauté diced tomatoes with a pinch of oregano for 3 minutes until they break down. Push to the side, add beaten eggs, and scramble everything together. Crumble feta over the top in the last minute. This is a traditional Greek breakfast-for-dinner that works when nothing else is in the fridge. Serve with crusty bread.</p>
+
+        <h3>10. Greek Yogurt Grain Bowl</h3>
+        <p><strong>Time:</strong> 10 minutes | <strong>Method:</strong> No cook (assembly)</p>
+        <p>Start with pre-cooked quinoa or farro (cook a batch on Sunday for the week). Top with shredded rotisserie chicken, a handful of cherry tomatoes, sliced cucumber, crumbled feta, kalamata olives, and a handful of fresh parsley. Dollop Greek yogurt over the top and finish with a drizzle of olive oil and lemon juice. The grain bowl format makes this infinitely customizable.</p>
+
+        <hr />
+
+        <h2>Meal Prep: Greek Dinners for the Entire Week</h2>
+
+        <p>Greek flavors hold up remarkably well in meal prep because olive oil, lemon, and herbs do not degrade the way cream-based sauces do. Here is a sample weekly plan that uses overlapping ingredients to minimize waste.</p>
+
+        <h3>Sunday Prep (45 minutes)</h3>
+        <ul>
+          <li>Cook a large batch of quinoa or farro (4 cups cooked)</li>
+          <li>Marinate 2 pounds of chicken in ladolemono (lemon-olive oil mixture)</li>
+          <li>Make a jar of homemade tzatziki</li>
+          <li>Wash and chop vegetables: cucumbers, tomatoes, bell peppers, red onion</li>
+          <li>Drain cans of chickpeas and lentils</li>
+        </ul>
+
+        <h3>Weeknight Assembly</h3>
+        <ul>
+          <li><strong>Monday:</strong> Souvlaki wraps (pan-sear marinated chicken, 8 minutes)</li>
+          <li><strong>Tuesday:</strong> Grain bowls (assemble pre-cooked grains, veggies, chicken, feta, tzatziki)</li>
+          <li><strong>Wednesday:</strong> Greek pasta (cook pasta, toss with sun-dried tomatoes, olives, feta)</li>
+          <li><strong>Thursday:</strong> Lentil soup (one pot, 25 minutes)</li>
+          <li><strong>Friday:</strong> Sheet pan chicken and vegetables (one pan, 22 minutes)</li>
+        </ul>
+
+        <p>The key to successful Greek meal prep is keeping the finishing touches separate: add fresh lemon juice, feta, and olive oil at serving time, not during prep. These flavors flatten when stored and revive immediately when added fresh.</p>
+
+        <hr />
+
+        <h2>Shortcuts That Do Not Sacrifice Flavor</h2>
+
+        <ul>
+          <li><strong>Rotisserie chicken:</strong> Shred it and use as the protein in bowls, wraps, and salads. It already has seasoning and saves 15-20 minutes of cooking.</li>
+          <li><strong>Store-bought tzatziki:</strong> Acceptable for weeknight use. Look for brands with Greek yogurt as the first ingredient, not sour cream.</li>
+          <li><strong>Pre-chopped vegetables:</strong> Most grocery stores sell pre-diced onions, sliced bell peppers, and halved cherry tomatoes. Use them without guilt.</li>
+          <li><strong>Canned beans over dried:</strong> Canned chickpeas and lentils require no soaking or cooking. Rinse and use directly.</li>
+          <li><strong>Freezer pita bread:</strong> Warmed in a dry skillet for 30 seconds, freezer pita tastes identical to fresh.</li>
+          <li><strong>Marinate in the morning:</strong> Place chicken in the marinade before leaving for work. By dinner, 8-10 hours of marinating have done the work for you.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What is the fastest Greek dinner you can make?</h3>
+        <p>A Greek chickpea bowl: 10 minutes, no heat required. Open a can of chickpeas, combine with pre-chopped vegetables, feta, olives, olive oil, and lemon juice. For a hot meal, the Greek feta omelette (strapatsada) takes 12 minutes.</p>
+
+        <h3>Can Greek food be made in advance?</h3>
+        <p>Yes, most Greek flavors improve with time. Marinated chicken, lentil soup, grain bowls, and pasta all hold well for 3-4 days in the refrigerator. Add fresh feta, lemon juice, and herbs at serving time for the best flavor.</p>
+
+        <h3>What protein is fastest for Greek dinners?</h3>
+        <p>Shrimp (2-3 minutes per side), thin chicken breast (4-5 minutes per side), and canned chickpeas (zero cooking). For meal prep, rotisserie chicken is the most efficient: pre-cooked, pre-seasoned, and ready to shred.</p>
+
+        <h3>Do I need special ingredients for quick Greek dinners?</h3>
+        <p>No. Everything on this list uses standard grocery store ingredients. The seven pantry staples listed above cover 90% of Greek weeknight cooking. The only specialty item might be kalamata olives, which are available in the olive aisle of every major supermarket.</p>
+
+        <h3>What is the difference between Greek and Mediterranean cooking?</h3>
+        <p>Greek cooking is a subset of Mediterranean cooking. The broader Mediterranean category includes Italian, Spanish, Turkish, and North African cuisines. Greek cooking specifically emphasizes olive oil, lemon, oregano, and feta as its core flavor pillars, while other Mediterranean traditions use different herb and cheese profiles.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p><strong>Quick Greek dinner ideas</strong> do not exist as a separate category from Greek cooking; they represent the majority of how Greek families eat on a daily basis. The elaborate, hours-long dishes get the attention, but it is the simple preparations that appear on Greek tables every weeknight: grilled meat with lemon, bowls of beans with bread, salads with feta and olives, and pasta tossed with whatever is on hand.</p>
+
+        <p>The speed of Greek cooking comes from the ingredients themselves. Olive oil carries flavor instantly. Lemon provides brightness without cooking. Oregano adds complexity without a spice rack. Feta delivers salt and creaminess without a sauce. These are not shortcuts; they are the foundation of a culinary tradition that has always valued freshness and simplicity over complexity.</p>
+
+        <p>For full recipes behind each idea above, explore the complete <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a> collection, or visit the main <a href="/greek-recipes">Greek recipes</a> hub for dozens of authentic Mediterranean dishes organized by category.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

@@ -1,0 +1,183 @@
+---
+const showBanner = true;
+---
+
+{showBanner && (
+  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-slate-900 text-white shadow-2xl z-50 transform transition-transform duration-300">
+    <div class="container mx-auto px-4 py-6">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <!-- Content -->
+        <div class="flex-1">
+          <div class="flex items-center gap-3 mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+            <h3 class="text-lg font-bold">Cookie Preferences</h3>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed max-w-2xl">
+            We use cookies to enhance your experience, analyze traffic, and serve personalized ads. 
+            By continuing to use this website, you consent to our use of cookies as described in our 
+            <a href="/cookies" class="text-blue-400 hover:text-blue-300 underline font-medium">Cookies Policy</a>.
+          </p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+          <button 
+            id="reject-cookies" 
+            class="px-5 py-2.5 rounded-lg border border-slate-600 text-slate-300 hover:bg-slate-800 hover:text-white transition-all text-sm font-medium"
+          >
+            Reject All
+          </button>
+          <button 
+            id="customize-cookies" 
+            class="px-5 py-2.5 rounded-lg border border-slate-600 text-slate-300 hover:bg-slate-800 hover:text-white transition-all text-sm font-medium"
+          >
+            Customize
+          </button>
+          <button 
+            id="accept-cookies" 
+            class="px-5 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-all text-sm font-semibold shadow-lg hover:shadow-blue-500/25"
+          >
+            Accept All
+          </button>
+        </div>
+      </div>
+
+      <!-- Customization Panel (Hidden by default) -->
+      <div id="cookie-customization" class="hidden mt-6 pt-6 border-t border-slate-700">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Essential Cookies -->
+          <div class="bg-slate-800/50 rounded-lg p-4">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2">
+                <span class="text-sm font-semibold">Essential Cookies</span>
+                <span class="text-xs bg-blue-600 text-white px-2 py-0.5 rounded-full">Required</span>
+              </div>
+              <input type="checkbox" id="essential-cookies" checked disabled class="w-5 h-5 rounded border-slate-600 bg-slate-700 text-blue-600 focus:ring-blue-500 cursor-not-allowed opacity-50" />
+            </div>
+            <p class="text-xs text-slate-400">Necessary for website functionality. Cannot be disabled.</p>
+          </div>
+
+          <!-- Analytics Cookies -->
+          <div class="bg-slate-800/50 rounded-lg p-4">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-sm font-semibold">Analytics Cookies</span>
+              <label class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="analytics-cookies" class="sr-only peer" />
+                <div class="w-11 h-6 bg-slate-700 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-blue-500 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+              </label>
+            </div>
+            <p class="text-xs text-slate-400">Help us understand how visitors use our website.</p>
+          </div>
+
+          <!-- Advertising Cookies -->
+          <div class="bg-slate-800/50 rounded-lg p-4">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-sm font-semibold">Advertising Cookies</span>
+              <label class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="advertising-cookies" class="sr-only peer" />
+                <div class="w-11 h-6 bg-slate-700 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-blue-500 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+              </label>
+            </div>
+            <p class="text-xs text-slate-400">Used to display personalized advertisements.</p>
+          </div>
+
+          <!-- Affiliate Cookies -->
+          <div class="bg-slate-800/50 rounded-lg p-4">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-sm font-semibold">Affiliate Cookies</span>
+              <label class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="affiliate-cookies" class="sr-only peer" />
+                <div class="w-11 h-6 bg-slate-700 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-blue-500 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+              </label>
+            </div>
+            <p class="text-xs text-slate-400">Track purchases through affiliate links.</p>
+          </div>
+        </div>
+
+        <!-- Save Preferences Button -->
+        <div class="mt-6 flex justify-end">
+          <button 
+            id="save-preferences" 
+            class="px-6 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-all text-sm font-semibold shadow-lg hover:shadow-blue-500/25"
+          >
+            Save Preferences
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+)}
+
+<script>
+  // Cookie Banner Logic
+  const banner = document.getElementById('cookie-banner');
+  const customizeBtn = document.getElementById('customize-cookies');
+  const customizationPanel = document.getElementById('cookie-customization');
+  const acceptBtn = document.getElementById('accept-cookies');
+  const rejectBtn = document.getElementById('reject-cookies');
+  const saveBtn = document.getElementById('save-preferences');
+
+  // Check if user has already made a choice
+  const cookieConsent = localStorage.getItem('cookieConsent');
+  
+  if (cookieConsent) {
+    banner?.remove();
+  }
+
+  // Toggle customization panel
+  customizeBtn?.addEventListener('click', () => {
+    customizationPanel?.classList.toggle('hidden');
+  });
+
+  // Accept all cookies
+  acceptBtn?.addEventListener('click', () => {
+    localStorage.setItem('cookieConsent', 'accepted');
+    localStorage.setItem('cookiePreferences', JSON.stringify({
+      essential: true,
+      analytics: true,
+      advertising: true,
+      affiliate: true
+    }));
+    banner?.classList.add('translate-y-full');
+    setTimeout(() => banner?.remove(), 300);
+  });
+
+  // Reject all non-essential cookies
+  rejectBtn?.addEventListener('click', () => {
+    localStorage.setItem('cookieConsent', 'rejected');
+    localStorage.setItem('cookiePreferences', JSON.stringify({
+      essential: true,
+      analytics: false,
+      advertising: false,
+      affiliate: false
+    }));
+    banner?.classList.add('translate-y-full');
+    setTimeout(() => banner?.remove(), 300);
+  });
+
+  // Save custom preferences
+  saveBtn?.addEventListener('click', () => {
+    const analytics = (document.getElementById('analytics-cookies') as HTMLInputElement)?.checked || false;
+    const advertising = (document.getElementById('advertising-cookies') as HTMLInputElement)?.checked || false;
+    const affiliate = (document.getElementById('affiliate-cookies') as HTMLInputElement)?.checked || false;
+
+    localStorage.setItem('cookieConsent', 'customized');
+    localStorage.setItem('cookiePreferences', JSON.stringify({
+      essential: true,
+      analytics,
+      advertising,
+      affiliate
+    }));
+    banner?.classList.add('translate-y-full');
+    setTimeout(() => banner?.remove(), 300);
+  });
+</script>
+
+<style>
+  #cookie-banner {
+    backdrop-filter: blur(10px);
+    background-color: rgba(15, 23, 42, 0.95);
+  }
+</style>

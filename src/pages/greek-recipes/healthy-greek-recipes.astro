@@ -1,0 +1,271 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HealthyGreekRecipesGrid from '../../components/healthy-greek-recipes-grid.astro';
+
+const heroImage = "/images/healthy-greek-recipes.png";
+---
+
+<Layout 
+  title="Healthy Greek Recipes - Nutritious Mediterranean Dishes"
+  description="Discover healthy Greek recipes that support wellness without sacrificing flavor. From heart-healthy stews to light salads, eat well the Mediterranean way."
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Healthy Greek Recipes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Healthy Greek Recipes</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Nutritious Mediterranean Dishes
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>The Mediterranean diet consistently ranks among the world's healthiest eating patterns, and Greek cuisine forms its flavorful foundation. Yet the perception persists that healthy food must sacrifice taste—that nutritious meals are somehow penance for indulgence. Greek cooking demolishes this false dichotomy.</p>
+
+        <p><strong>Healthy Greek recipes</strong> achieve nutritional excellence through ingredient quality and preparation methods rather than restriction. Olive oil replaces butter. Vegetables dominate plates. Legumes provide protein. Herbs and spices deliver complexity without sodium or calories. The result is food that satisfies completely while supporting cardiovascular health, healthy weight, and longevity.</p>
+
+        <p>This collection focuses on preparations that maximize nutritional benefit without abandoning the pleasure of eating. These dishes represent the wellness-focused dimension of <a href="/greek-recipes">traditional Greek recipes</a>, demonstrating how this cuisine naturally supports health through time-honored ingredients and techniques.</p>
+
+        <hr />
+
+        <h2>The Science Behind Mediterranean Wellness</h2>
+
+        <p>Decades of research support what Greek villagers have known intuitively: this way of eating promotes health. The mechanisms extend beyond individual nutrients to encompass dietary patterns as a whole.</p>
+
+        <h3>Cardiovascular Protection</h3>
+
+        <p>Olive oil's monounsaturated fats reduce LDL cholesterol while maintaining HDL. The omega-3 fatty acids in seafood support heart rhythm and reduce inflammation. Fiber from vegetables, legumes, and whole grains improves lipid profiles and blood pressure. Together, these elements create powerful cardiovascular protection that pharmaceutical interventions struggle to match.</p>
+
+        <h3>Anti-Inflammatory Effects</h3>
+
+        <p>Chronic inflammation underlies numerous diseases, from arthritis to cancer. Greek cuisine combats inflammation through multiple pathways. Olive oil contains oleocanthal, a compound with ibuprofen-like anti-inflammatory properties. Tomatoes provide lycopene. Fatty fish deliver omega-3s. Herbs and spices contribute antioxidants. The cumulative effect is a dietary pattern that cools inflammatory processes throughout the body.</p>
+
+        <h3>Glycemic Control</h3>
+
+        <p>The combination of fiber, healthy fats, and protein in Greek meals slows carbohydrate absorption, preventing blood sugar spikes. Legumes have particularly low glycemic indices. Whole grains release energy gradually. Even desserts traditionally use honey rather than refined sugar, providing sweetness with modest glycemic impact.</p>
+
+        <hr />
+
+        <h2>Building a Healthy Greek Plate</h2>
+
+        <h3>The Vegetable Foundation</h3>
+
+        <p>Half your plate should comprise vegetables—cooked, raw, or both. Greek cuisine offers endless possibilities: roasted eggplant, grilled zucchini, braised greens, fresh tomatoes, cucumber salads. Each preparation method yields different textures and flavors, preventing monotony while delivering vitamins, minerals, and fiber.</p>
+
+        <h3>Strategic Protein</h3>
+
+        <p>Fish and seafood should appear frequently—two to three times weekly minimum. Legumes provide plant-based protein several times per week. Poultry offers lean animal protein. Red meat becomes occasional rather than daily, reserved for celebrations rather than routine consumption.</p>
+
+        <h3>Healthy Fats</h3>
+
+        <p>Olive oil is the primary fat source, used generously but wisely. Nuts and seeds contribute additional healthy fats along with protein and fiber. Avocados, while not traditionally Greek, fit seamlessly into this pattern. The key is avoiding trans fats and excessive saturated fats from processed foods and fatty meats.</p>
+
+        <h3>Whole Grains</h3>
+
+        <p>Replace refined grains with whole alternatives. Bulgur, farro, and whole wheat provide more fiber and nutrients than white rice or pasta. These complex carbohydrates sustain energy levels and support digestive health.</p>
+
+        <hr />
+
+        <h2>Heart-Healthy Greek Recipes</h2>
+
+        <h3>Grilled Fish with Ladolemono</h3>
+
+        <p>This simple preparation showcases how healthy eating requires no compromise on flavor.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 firm white fish fillets (sea bass, snapper, or cod)</li>
+          <li>1/3 cup extra virgin olive oil</li>
+          <li>1/4 cup fresh lemon juice</li>
+          <li>2 cloves garlic, minced</li>
+          <li>2 tablespoons fresh oregano, chopped</li>
+          <li>Salt and pepper</li>
+          <li>Lemon wedges for serving</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Whisk together olive oil, lemon juice, garlic, oregano, salt, and pepper. Reserve half for serving.</p>
+
+        <p>Marinate fish in remaining mixture for 30 minutes. Grill over medium-high heat 4-5 minutes per side until fish flakes easily.</p>
+
+        <p>Serve drizzled with reserved ladolemono and lemon wedges.</p>
+
+        <h3>Chickpea and Spinach Stew</h3>
+
+        <p>Plant-based protein meets leafy greens in this nutrient-dense stew.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 cans (15 ounces each) chickpeas, drained and rinsed</li>
+          <li>1 pound fresh spinach, washed and chopped</li>
+          <li>1 large onion, diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1 can (14 ounces) diced tomatoes</li>
+          <li>1/4 cup olive oil</li>
+          <li>1 teaspoon cumin</li>
+          <li>1/2 teaspoon smoked paprika</li>
+          <li>2 cups vegetable broth</li>
+          <li>Salt and pepper</li>
+          <li>Lemon juice</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Heat olive oil in a large pot over medium heat. Sauté onion until soft, about 8 minutes. Add garlic and cook 1 minute.</p>
+
+        <p>Add cumin, paprika, chickpeas, tomatoes, and broth. Simmer 15 minutes.</p>
+
+        <p>Add spinach in batches, stirring until wilted. Simmer 5 more minutes. Season with salt, pepper, and lemon juice.</p>
+
+        <h3>Greek Lentil Soup (Fakes)</h3>
+
+        <p>This humble soup delivers extraordinary nutrition—fiber, protein, iron, and folate in every bowl.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 cup brown or green lentils</li>
+          <li>1 onion, diced</li>
+          <li>2 carrots, diced</li>
+          <li>2 celery stalks, diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>6 cups vegetable broth</li>
+          <li>1/4 cup olive oil</li>
+          <li>2 bay leaves</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>Red wine vinegar</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Rinse lentils and check for stones. Heat 2 tablespoons olive oil in a large pot. Sauté onion, carrots, and celery until soft, about 10 minutes. Add garlic and cook 1 minute.</p>
+
+        <p>Add lentils, tomatoes, broth, bay leaves, and oregano. Bring to a boil, then reduce heat and simmer 30-40 minutes until lentils are tender.</p>
+
+        <p>Stir in remaining olive oil and season with salt and pepper. Serve with red wine vinegar for drizzling.</p>
+
+        <h3>Stuffed Peppers with Quinoa</h3>
+
+        <p>A modern twist on gemista that boosts protein and nutrition.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>6 large bell peppers</li>
+          <li>1 cup quinoa, rinsed</li>
+          <li>1 can (14 ounces) diced tomatoes</li>
+          <li>1 zucchini, diced</li>
+          <li>1 onion, diced</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/4 cup fresh parsley, chopped</li>
+          <li>2 tablespoons fresh mint, chopped</li>
+          <li>1/4 cup olive oil</li>
+          <li>1/4 cup pine nuts</li>
+          <li>2 tablespoons currants or raisins</li>
+          <li>Vegetable broth</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Cut tops off peppers and remove seeds. Arrange in a baking dish.</p>
+
+        <p>Cook quinoa according to package directions.</p>
+
+        <p>Heat olive oil in a skillet. Sauté onion and zucchini until soft. Add garlic and cook 1 minute. Add tomatoes, herbs, pine nuts, and currants. Simmer 10 minutes.</p>
+
+        <p>Combine with cooked quinoa. Season with salt and pepper. Fill peppers with mixture.</p>
+
+        <p>Add broth to come halfway up peppers. Cover and bake at 375°F for 45 minutes. Uncover and bake 15 minutes more.</p>
+
+        <h3>Greek Salad with Grilled Chicken</h3>
+
+        <p>The classic horiatiki becomes a complete meal with lean protein.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 cups tomatoes, cut into wedges</li>
+          <li>2 cucumbers, sliced</li>
+          <li>1 red onion, thinly sliced</li>
+          <li>1 green bell pepper, sliced</li>
+          <li>1/2 cup Kalamata olives</li>
+          <li>4 ounces feta cheese, cubed</li>
+          <li>2 boneless, skinless chicken breasts</li>
+          <li>1/4 cup olive oil</li>
+          <li>2 tablespoons lemon juice</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Whisk together 2 tablespoons olive oil, lemon juice, oregano, salt, and pepper. Marinate chicken for 30 minutes.</p>
+
+        <p>Grill chicken over medium-high heat until cooked through, about 6-7 minutes per side. Let rest, then slice.</p>
+
+        <p>Combine vegetables, olives, and feta in a large bowl. Drizzle with remaining olive oil and sprinkle with oregano. Top with sliced chicken.</p>
+
+        <hr />
+
+        <h2>Adapting Traditional Recipes for Health</h2>
+
+        <h3>Reducing Sodium</h3>
+
+        <p>Greek cuisine traditionally relies on herbs and lemon rather than salt for flavor. Emphasize these elements. Use olives and feta strategically—they provide saltiness without requiring additional sodium.</p>
+
+        <h3>Controlling Portion Sizes</h3>
+
+        <p>Traditional Greek eating patterns naturally support healthy portions. Meals begin with vegetable dishes. Protein appears in moderate amounts. Bread fills remaining hunger. This structure prevents overconsumption without conscious restriction.</p>
+
+        <h3>Choosing Cooking Methods</h3>
+
+        <p>Grilling, baking, and braising predominate in healthy Greek cooking. Frying appears occasionally but not routinely. When frying is necessary, olive oil performs well at moderate temperatures and contributes beneficial compounds rather than harmful trans fats.</p>
+
+        <h3>Embracing Plant-Forward Eating</h3>
+
+        <p>The healthiest Greek eating patterns emphasize plants. Meat becomes seasoning rather than centerpiece. Vegetables, legumes, and grains provide bulk and satisfaction. This approach aligns with both traditional patterns and modern nutritional science.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Is the Mediterranean diet actually healthy?</h3>
+
+        <p>Extensive research confirms Mediterranean dietary patterns reduce cardiovascular disease, diabetes, and certain cancers. The diet emphasizes whole foods, healthy fats, and plant-based ingredients while minimizing processed foods and added sugars.</p>
+
+        <h3>Can I lose weight eating Greek food?</h3>
+
+        <p>Yes, when approached mindfully. Greek cuisine emphasizes vegetables, lean proteins, and healthy fats—foods that promote satiety. Controlling portions of higher-calorie items like olive oil, nuts, and cheese supports weight management without deprivation.</p>
+
+        <h3>Is olive oil really that healthy?</h3>
+
+        <p>Extra virgin olive oil contains monounsaturated fats that improve cholesterol profiles. It also provides antioxidants and anti-inflammatory compounds. However, it is calorie-dense, so moderation matters even with healthy fats.</p>
+
+        <h3>What about the high fat content?</h3>
+
+        <p>Greek cuisine uses generous olive oil, but this replaces less healthy fats rather than adding to them. The overall fat profile—mostly monounsaturated with omega-3s from fish—supports rather than harms cardiovascular health.</p>
+
+        <h3>Are Greek desserts healthy?</h3>
+
+        <p>Traditional Greek desserts use honey, nuts, and phyllo rather than refined sugar and butter. While still treats rather than staples, they generally offer better nutritional profiles than typical Western desserts. Portion control remains important.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>Healthy Greek eating requires no special products, complicated rules, or sacrifice of pleasure. The cuisine naturally aligns with nutritional best practices through its emphasis on vegetables, olive oil, legumes, and seafood.</p>
+
+        <p>The recipes in this collection demonstrate that nutritious food can be deeply satisfying. They honor traditional preparations while supporting modern wellness goals. Whether seeking specific health outcomes or simply wanting to feel better, these dishes provide a delicious path forward.</p>
+
+        <p>The Mediterranean diet is not a temporary regimen but a sustainable way of eating. These recipes help establish patterns that can last a lifetime—patterns that happen to taste extraordinary while supporting longevity and vitality.</p>
+      </div>
+    </div>
+  </div>
+
+  <HealthyGreekRecipesGrid maxCards={4} />
+</Layout>

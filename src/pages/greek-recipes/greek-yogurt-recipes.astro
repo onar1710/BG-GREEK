@@ -1,0 +1,750 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-yogurt-recipes.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Homemade Greek Yogurt",
+    "description": "Thick, creamy homemade Greek yogurt from whole milk — two methods (oven and Instant Pot), a protein-per-serving analysis, and five ways to use it in savory and sweet Greek cooking.",
+    "image": "/images/greek-yogurt-recipes.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT10M",
+    "cookTime": "PT8H",
+    "totalTime": "PT8H10M",
+    "recipeYield": "4 cups strained yogurt",
+    "recipeCategory": "Staple",
+    "recipeCuisine": "Greek",
+    "keywords": "greek yogurt recipe, homemade greek yogurt, greek recipes with yogurt, tzatziki, yogurt marinade, mediterranean yogurt",
+    "recipeIngredient": [
+      "8 cups (2 liters) whole milk",
+      "3 tablespoons plain yogurt with live active cultures (store-bought or reserved from previous batch)",
+      "Heavy-bottomed pot or Instant Pot",
+      "Kitchen thermometer",
+      "Cheesecloth or clean muslin cloth",
+      "Colander"
+    ],
+    "recipeInstruction": [
+      "Heat milk in a heavy pot to 180°F (82°C), stirring occasionally to prevent scorching. This denatures whey proteins for a thicker set.",
+      "Remove from heat. Cool milk to 110°F (43°C) — place pot in a cold water bath to speed this up to about 15 minutes.",
+      "Temper the starter: ladle 1 cup warm milk into a bowl, whisk in yogurt starter until smooth. Pour back into the pot and stir gently.",
+      "Incubate: cover pot and place in an oven with the light on (no heat, just the light). Or use the Instant Pot yogurt setting. Maintain 100-110°F for 6-8 hours. Do not move or open during incubation.",
+      "Check set: the yogurt should be firm and jiggle when tapped. Refrigerate at least 4 hours before straining.",
+      "Strain for Greek yogurt: line a colander with cheesecloth, set over a bowl. Pour in yogurt. Refrigerate and strain 2-4 hours for thick Greek yogurt. Reserve whey for baking or smoothies.",
+      "Store in airtight containers. Reserve 3 tablespoons for your next batch."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "130 calories per cup",
+      "proteinContent": "22g protein per cup",
+      "fatContent": "7g fat per cup"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between Greek yogurt and regular yogurt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Greek yogurt is strained to remove whey, resulting in a thicker, creamier texture with roughly double the protein of regular yogurt per serving. It has fewer carbohydrates and a tangier flavor. Regular yogurt retains all its whey, making it thinner and milder."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use Greek yogurt instead of sour cream in recipes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Full-fat Greek yogurt is a near-perfect substitute for sour cream in sauces, marinades, and toppings. It has a similar tang and richness but more protein and fewer calories. In baking, it works as a 1:1 swap for sour cream. For cold applications like toppings, use it straight from the container."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my homemade yogurt runny?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Common causes: the milk did not reach 180°F before cooling (proteins didn't denature), the incubation temperature dropped below 100°F, the starter was old or had few live cultures, or the incubation time was too short. Strain longer for thicker results — even a failed set becomes excellent Greek yogurt after 4 hours of straining."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does homemade Greek yogurt last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Homemade Greek yogurt lasts 7-10 days in the refrigerator when stored in an airtight container. The flavor becomes more tangy over time. Always reserve your starter yogurt from a fresh batch — older yogurt may have weakened cultures."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Yogurt Recipes — Homemade Yogurt, Tzatziki, Marinades & Desserts"
+  description="Complete guide to Greek yogurt in the kitchen: homemade yogurt recipe, tzatziki, savory sauces, marinades, desserts, and nutritional analysis. Everything you need to cook with yogurt the Mediterranean way."
+  keywords={["greek yogurt recipes", "greek recipes with yogurt", "healthy greek recipes", "homemade greek yogurt", "tzatziki recipe", "yogurt marinade", "mediterranean yogurt"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+
+  <div class="bg-indigo-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Yogurt Recipes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-indigo-200 text-sm font-semibold tracking-widest uppercase mb-4">Complete Guide</p>
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight leading-tight">
+        Greek Yogurt Recipes
+      </h1>
+      <p class="text-lg md:text-xl text-indigo-100 max-w-2xl mx-auto leading-relaxed">
+        From homemade strained yogurt to tzatziki, tangy marinades, and honey-drizzled desserts — everything you need to cook with yogurt the Greek way.
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <p class="text-lg leading-relaxed">
+          Greek yogurt is not a health-food trend — it is a 4,000-year-old preservation technique that happens to produce one of the most versatile ingredients in Mediterranean cooking. Thick enough to stand a spoon in, tangy enough to balance rich lamb, mild enough to carry honey and walnuts for dessert — this single ingredient replaces sour cream, heavy cream, buttermilk, and mayonnaise across dozens of traditional Greek recipes.
+        </p>
+
+        <p>
+          English-language food sites treat Greek yogurt as either a snack or a smoothie ingredient. That misses the point entirely. In Greece, yogurt appears in sauces (<em>tzatziki</em>), marinades (<em>souvlaki</em>), soups (<em>avgolemono</em> thickened with yogurt instead of egg), pastries (<em>galaktoboureko</em> filling), and as a condiment alongside nearly every grilled meat. This guide covers the full range — from making your own yogurt at home to nine distinct recipe categories, each with detailed technique.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="why-yogurt-matters">Why Yogurt Matters in Greek Cooking</h2>
+
+        <p>
+          Yogurt's importance in Greek cuisine extends beyond nutrition. It serves three functional roles that no other single ingredient can replicate simultaneously:
+        </p>
+
+        <h3>As a Tenderizer</h3>
+        <p>
+          The lactic acid in yogurt breaks down protein fibers in meat without the aggressive acidity of citrus or vinegar. Marinating chicken, lamb, or pork in yogurt for 4-12 hours produces meat that is noticeably more tender with a caramelized exterior when grilled. The dairy sugars also promote Maillard browning — why yogurt-marinated souvlaki develops that signature golden crust.
+        </p>
+
+        <h3>As a Cooling Agent</h3>
+        <p>
+          Greek cuisine uses yogurt to counterbalance heat and acidity. A spoonful of cold yogurt beside spicy <em>kokkinisto</em> stew, dolloped onto a hot <em>pastitsio</em>, or stirred into <em>avgolemono</em> soup creates temperature and flavor contrast. Tzatziki — yogurt with cucumber, garlic, and dill — exists specifically to cool grilled meats and fried foods.
+        </p>
+
+        <h3>As a Textural Foundation</h3>
+        <p>
+          Strained yogurt's thickness allows it to bind ingredients without diluting them. In dips, it holds garlic and herbs in suspension. In baked goods, it provides moisture and acidity that activates baking soda for rise. In frozen desserts, its fat content prevents ice crystal formation. This textural versatility explains why yogurt appears across sweet and savory applications alike.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="homemade-greek-yogurt">Homemade Greek Yogurt — The Full Recipe</h2>
+
+        <p>
+          Store-bought Greek yogurt is convenient but expensive per gram, and brands vary wildly in quality — some add thickeners (gelatin, pectin, corn starch) to mimic the strained texture without actual straining. Making your own gives you control over thickness, tang, and fat content at a fraction of the cost.
+        </p>
+
+        <h3>What You Need</h3>
+
+        <ul>
+          <li><strong>8 cups (2 liters) whole milk</strong> — whole milk produces the thickest, creamiest result. Skim milk works but yields a thinner, more tart yogurt.</li>
+          <li><strong>3 tablespoons plain yogurt with live active cultures</strong> — this is your starter. Use the best quality plain yogurt you can find (ingredients: milk, live cultures — nothing else). Or use the last 3 tablespoons of your previous homemade batch.</li>
+          <li><strong>Heavy-bottomed pot</strong> — thin pots scorch milk easily.</li>
+          <li><strong>Kitchen thermometer</strong> — non-negotiable. Temperature precision determines success or failure.</li>
+          <li><strong>Cheesecloth or muslin</strong> — for straining. A clean cotton t-shirt works in a pinch.</li>
+          <li><strong>Colander and bowl</strong> — for the straining setup.</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p>
+          <strong>1. Heat the milk to 180°F (82°C).</strong> Pour milk into a heavy-bottomed pot over medium heat. Stir occasionally with a wooden spoon to prevent a skin from forming on the bottom. This step denatures the whey proteins (specifically beta-lactoglobulin), which allows them to form a tighter gel network during culturing. Skipping this step produces thin, fragile yogurt.
+        </p>
+
+        <p>
+          <strong>2. Cool to 110°F (43°C).</strong> Remove pot from heat. To speed cooling, place the pot in a sink filled with cold water and stir gently. This takes approximately 15 minutes. Do not add starter to milk above 115°F — the heat will kill the live cultures.
+        </p>
+
+        <p>
+          <strong>3. Temper and inoculate.</strong> Ladle about 1 cup of warm milk into a separate bowl. Whisk in the 3 tablespoons of yogurt starter until completely smooth — this prevents clumping. Pour the tempered mixture back into the pot and stir gently with slow, broad strokes. Avoid vigorous stirring, which introduces air and disrupts the developing culture.
+        </p>
+
+        <p>
+          <strong>4. Incubate for 6-8 hours.</strong> Cover the pot with a lid, then wrap in a thick towel or blanket. Place in an oven with only the light turned on (no heat) — the light bulb generates just enough warmth to maintain 100-110°F. Alternatively, use the Instant Pot's yogurt function. The longer the incubation, the tangier the yogurt. Six hours produces mild yogurt; eight hours produces noticeable tang.
+        </p>
+
+        <p>
+          <strong>5. Check the set.</strong> After incubation, the yogurt should be firmly set — it will jiggle like soft pudding when you tap the pot. If it is still liquid, incubate another 1-2 hours. Once set, refrigerate at least 4 hours to halt culturing and firm the texture.
+        </p>
+
+        <p>
+          <strong>6. Strain for Greek yogurt.</strong> Line a colander with two layers of cheesecloth. Set the colander over a large bowl. Pour in the chilled yogurt. Cover loosely and refrigerate. Strain 2-4 hours for thick Greek yogurt — the longer you strain, the thicker the result. Reserve the whey (the yellowish liquid) for baking, smoothies, or fermenting vegetables.
+        </p>
+
+        <p>
+          <strong>7. Store and reserve starter.</strong> Transfer strained yogurt to clean jars. Immediately set aside 3 tablespoons in a separate labeled container — this is your starter for the next batch. Homemade yogurt can be propagated indefinitely from its own stock, though cultures weaken after 5-6 generations and should be refreshed.
+        </p>
+
+        <div class="bg-amber-50 border-l-4 border-amber-400 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-sm font-semibold text-amber-800 mb-1">⏱ Time breakdown</p>
+          <p class="text-sm text-amber-700">
+            Active hands-on time is roughly 25 minutes (heating, cooling, tempering, setting up incubation). The rest is waiting — 6-8 hours incubating and 2-4 hours straining. Start yogurt in the evening and strain it the next morning for a seamless overnight process.
+          </p>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="thickening-methods">Thickening Methods Compared</h2>
+
+        <p>
+          Not all thick yogurt is Greek yogurt. The market is full of products thickened by means other than straining. Understanding the difference helps you choose — or make — the right product for each recipe.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-indigo-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Method</th>
+                <th class="px-4 py-3 text-left font-semibold">How It Works</th>
+                <th class="px-4 py-3 text-left font-semibold">Texture</th>
+                <th class="px-4 py-3 text-left font-semibold">Protein</th>
+                <th class="px-4 py-3 text-left font-semibold">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Straining (traditional)</td>
+                <td class="px-4 py-3">Whey drains through cheesecloth, concentrating solids</td>
+                <td class="px-4 py-3">Dense, creamy, slightly grainy</td>
+                <td class="px-4 py-3">20-24g per cup</td>
+                <td class="px-4 py-3">Tzatziki, dips, marinades, eating plain</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Milk powder addition</td>
+                <td class="px-4 py-3">Non-fat dry milk added before culturing increases solids</td>
+                <td class="px-4 py-3">Smooth, uniform, slightly chalky</td>
+                <td class="px-4 py-3">18-22g per cup</td>
+                <td class="px-4 py-3">Homemade yogurt when you want less straining time</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Gelatin or pectin</td>
+                <td class="px-4 py-3">Thickener added after culturing — commercial shortcut</td>
+                <td class="px-4 py-3">Uniform, glossy, can be rubbery</td>
+                <td class="px-4 py-3">15-17g per cup</td>
+                <td class="px-4 py-3">Not recommended — masks poor-quality yogurt</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Corn starch or tapioca</td>
+                <td class="px-4 py-3">Starch thickens the whey, mimicking strained texture</td>
+                <td class="px-4 py-3">Smooth but starchy, can be gummy</td>
+                <td class="px-4 py-3">12-15g per cup</td>
+                <td class="px-4 py-3">Avoid for cooking — starch breaks down when heated</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bg-rose-50 border-l-4 border-rose-400 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-sm font-semibold text-rose-800 mb-1">🚫 Read the label</p>
+          <p class="text-sm text-rose-700">
+            If the ingredients list includes anything beyond milk and live active cultures (gelatin, pectin, corn starch, milk protein concentrate), the manufacturer is compensating for not straining the yogurt properly. These additives do not improve flavor or nutrition — they reduce production cost. Buy strained yogurt with two ingredients or strain your own.
+          </p>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="yogurt-types">Yogurt Types: Fat Content & When to Use Each</h2>
+
+        <p>
+          Fat content dramatically changes yogurt's behavior in cooking. Choosing the wrong fat level for a recipe produces results that range from disappointing to inedible.
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-indigo-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Type</th>
+                <th class="px-4 py-3 text-right font-semibold">Fat %</th>
+                <th class="px-4 py-3 text-right font-semibold">Protein (per cup)</th>
+                <th class="px-4 py-3 text-left font-semibold">Best Applications</th>
+                <th class="px-4 py-3 text-left font-semibold">Do NOT Use For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Full-fat (10%)</td>
+                <td class="px-4 py-3 text-right">10%</td>
+                <td class="px-4 py-3 text-right">22g</td>
+                <td class="px-4 py-3">Eating plain, tzatziki, frozen yogurt, desserts</td>
+                <td class="px-4 py-3">Strict low-fat diets (obviously)</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Whole milk (5%)</td>
+                <td class="px-4 py-3 text-right">5%</td>
+                <td class="px-4 py-3 text-right">20g</td>
+                <td class="px-4 py-3">All-purpose — sauces, marinades, dips, baking</td>
+                <td class="px-4 py-3">Nothing — the most versatile option</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Low-fat (2%)</td>
+                <td class="px-4 py-3 text-right">2%</td>
+                <td class="px-4 py-3 text-right">19g</td>
+                <td class="px-4 py-3">Smoothies, baking, marinades (short marination only)</td>
+                <td class="px-4 py-3">Tzatziki (too thin), frozen yogurt (icy)</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Non-fat (0%)</td>
+                <td class="px-4 py-3 text-right">0%</td>
+                <td class="px-4 py-3 text-right">22g</td>
+                <td class="px-4 py-3">Protein shakes, smoothies, as buttermilk substitute in baking</td>
+                <td class="px-4 py-3">Dips, sauces, marinades, anything where creaminess matters</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <strong>The rule:</strong> If the yogurt is visible in the final dish (dips, toppings, desserts), use full-fat or whole milk. If it is a background ingredient (marinades, baking), low-fat works. Non-fat yogurt has no culinary role beyond smoothies and protein supplementation.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="savory-recipes">Five Savory Yogurt Recipes</h2>
+
+        <h3>1. Classic Tzatziki</h3>
+        <p>
+          The most iconic Greek yogurt recipe — and the one most people get wrong. Tzatziki requires three things: thick yogurt, drained cucumber, and restraint with the garlic.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 cups strained Greek yogurt (full-fat)</li>
+          <li>1 English cucumber, grated and squeezed dry in a towel</li>
+          <li>2-3 cloves garlic, finely grated on a microplane (not minced — chunks are harsh)</li>
+          <li>2 tablespoons extra virgin olive oil</li>
+          <li>1 tablespoon white wine vinegar</li>
+          <li>1 tablespoon fresh dill, chopped</li>
+          <li>Salt and white pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Grate cucumber on the large holes of a box grater. Place in a clean kitchen towel and squeeze out as much liquid as possible — this step is critical. Wet cucumber makes watery tzatziki.
+        </p>
+        <p>
+          Combine yogurt, squeezed cucumber, garlic, olive oil, vinegar, dill, salt, and white pepper. Stir gently — do not whisk. Refrigerate at least 1 hour before serving. Tzatziki improves significantly after resting as the garlic infuses the yogurt.
+        </p>
+        <p>
+          Serve with warm pita, grilled meats, fried vegetables, or as a condiment alongside <a href="/greek-recipes/greek-pita-bread-recipe">homemade Greek pita bread</a>.
+        </p>
+
+        <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-6 my-8 not-prose">
+          <p class="text-sm font-semibold text-indigo-800 mb-1">🥒 The cucumber problem</p>
+          <p class="text-sm text-indigo-700">
+            Cucumbers are 96% water. If you skip squeezing, that water releases into the yogurt over the next few hours, creating a thin, broken sauce. Squeeze the grated cucumber until no more liquid comes out. You will be surprised how much there is — typically 2-3 tablespoons per cucumber.
+          </p>
+        </div>
+
+        <h3>2. Yogurt-Marinated Lamb Souvlaki</h3>
+        <p>
+          This marinade is the difference between good souvlaki and great souvlaki. Yogurt tenderizes lamb shoulder while adding a subtle tang that balances the meat's richness.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 lbs (900g) lamb shoulder, cut into 1.5-inch cubes</li>
+          <li>1 cup whole-milk Greek yogurt</li>
+          <li>3 cloves garlic, grated</li>
+          <li>Zest and juice of 1 lemon</li>
+          <li>2 tablespoons olive oil</li>
+          <li>1 tablespoon dried oregano</li>
+          <li>1 teaspoon ground cumin</li>
+          <li>1 teaspoon smoked paprika</li>
+          <li>Salt and black pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Combine all marinade ingredients. Toss lamb cubes to coat evenly. Marinate in refrigerator 4-12 hours (no longer than 24 hours — the acid eventually turns the surface mushy). Thread onto metal skewers, shaking off excess marinade. Grill over high heat 3-4 minutes per side until charred and cooked to medium. Serve with tzatziki and warm pita. Full technique details in our <a href="/greek-recipes/greek-gyro-recipe">gyro recipe guide</a>.
+        </p>
+
+        <h3>3. Cacık — Turkish-Greek Yogurt and Herb Soup</h3>
+        <p>
+          A cold yogurt soup served across the Eastern Mediterranean — lighter than tzatziki, thinner in consistency, eaten with a spoon as a first course on hot days.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 cups Greek yogurt, thinned with 1 cup cold water</li>
+          <li>1 small cucumber, finely diced</li>
+          <li>2 tablespoons fresh mint, chopped</li>
+          <li>1 tablespoon fresh dill, chopped</li>
+          <li>1 clove garlic, grated</li>
+          <li>2 tablespoons olive oil</li>
+          <li>1 tablespoon white wine vinegar</li>
+          <li>Salt</li>
+          <li>Ice cubes for serving</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Whisk yogurt and water until smooth. Stir in cucumber, herbs, garlic, olive oil, vinegar, and salt. Chill thoroughly. Serve in bowls with ice cubes floating on top and a drizzle of olive oil. The consistency should be drinkable, not spoonable.
+        </p>
+
+        <h3>4. Yogurt and Garlic Sauce for Grilled Fish</h3>
+        <p>
+          A simpler alternative to tzatziki — no cucumber, just yogurt, garlic, lemon, and herbs. This sauce lets the fish be the star while adding creamy contrast.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 cup strained Greek yogurt</li>
+          <li>2 cloves garlic, grated</li>
+          <li>Zest and juice of 1 lemon</li>
+          <li>2 tablespoons fresh parsley, chopped</li>
+          <li>1 tablespoon extra virgin olive oil</li>
+          <li>Pinch of cayenne pepper</li>
+          <li>Salt</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Stir everything together. Rest 20 minutes for flavors to meld. Serve alongside grilled sea bass, swordfish, or shrimp. Also excellent drizzled over roasted vegetables — especially those from our <a href="/greek-recipes/greek-vegetable-dishes">Greek vegetable dishes</a> guide.
+        </p>
+
+        <h3>5. Yogurt-Marinated Chicken (Kotopoulo Skaras)</h3>
+        <p>
+          Whole chicken pieces marinated overnight in spiced yogurt, then grilled until the exterior caramelizes into a golden crust. The yogurt marinade keeps the meat juicy even if slightly overcooked.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>3 lbs (1.4 kg) bone-in chicken thighs and drumsticks</li>
+          <li>1 cup whole-milk Greek yogurt</li>
+          <li>4 cloves garlic, grated</li>
+          <li>2 tablespoons lemon juice</li>
+          <li>1 tablespoon smoked paprika</li>
+          <li>1 teaspoon ground turmeric</li>
+          <li>1 teaspoon dried thyme</li>
+          <li>½ teaspoon cayenne pepper</li>
+          <li>2 tablespoons olive oil</li>
+          <li>Salt and black pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Combine all marinade ingredients. Coat chicken pieces thoroughly. Cover and refrigerate 8-12 hours. Bring to room temperature 30 minutes before grilling. Grill over medium heat, turning every 5-6 minutes, until internal temperature reaches 165°F (74°C) and the yogurt coating is deeply golden. Total grilling time: 25-30 minutes depending on piece size.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="sweet-recipes">Four Sweet Yogurt Recipes</h2>
+
+        <h3>1. Yogurt with Honey, Walnuts, and Cinnamon</h3>
+        <p>
+          The most traditional Greek dessert — served at every taverna, every hotel breakfast, and in every Greek grandmother's kitchen. Deceptively simple; the quality of each ingredient matters enormously.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 cup full-fat strained Greek yogurt</li>
+          <li>2-3 tablespoons Greek thyme honey (or any floral honey)</li>
+          <li>¼ cup walnuts, lightly toasted and roughly chopped</li>
+          <li>Pinch of ground cinnamon</li>
+          <li>Optional: fresh figs, pomegranate seeds, or sour cherries in syrup</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Spoon yogurt into a bowl. Drizzle honey generously — do not be shy. Scatter walnuts on top. Dust with cinnamon. Serve immediately.
+        </p>
+
+        <div class="bg-amber-50 border-l-4 border-amber-400 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-sm font-semibold text-amber-800 mb-1">🍯 Honey choice matters</p>
+          <p class="text-sm text-amber-700">
+            Greek thyme honey has a distinctive herbal, slightly resinous flavor that defines this dish. If unavailable, use any raw, unfiltered honey — avoid commercial honey that has been ultra-filtered and heated, as it lacks the floral complexity this simple dish demands. Manuka honey is too medicinal. Acacia honey is too light. Wildflower or chestnut honey are good substitutes.
+          </p>
+        </div>
+
+        <h3>2. Greek Yogurt Panna Cotta</h3>
+        <p>
+          A lighter alternative to traditional cream-based panna cotta that uses yogurt's natural tang to balance the sweetness.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 cups full-fat Greek yogurt</li>
+          <li>1 cup heavy cream</li>
+          <li>½ cup sugar</li>
+          <li>2 teaspoons unflavored gelatin</li>
+          <li>3 tablespoons cold water</li>
+          <li>1 teaspoon vanilla extract</li>
+          <li>Zest of 1 lemon</li>
+          <li>Fresh berries and honey for serving</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Bloom gelatin in cold water for 5 minutes. Heat cream and sugar in a saucepan until sugar dissolves and mixture just simmers. Remove from heat. Stir in bloomed gelatin until dissolved. Let cool to room temperature. Whisk in yogurt, vanilla, and lemon zest. Pour into 6 ramekins or glasses. Refrigerate at least 4 hours until set. Serve with fresh berries and a drizzle of honey.
+        </p>
+
+        <h3>3. Yogurt Cake (Yiaourtopita)</h3>
+        <p>
+          A simple, moist Greek cake where yogurt replaces some of the butter, creating a lighter crumb with subtle tang. Traditionally made with a yogurt cup as the measuring unit — the original "cupcake" recipe.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 cup Greek yogurt (use the yogurt container as your measuring cup)</li>
+          <li>1 cup sugar</li>
+          <li>¾ cup vegetable oil</li>
+          <li>3 eggs</li>
+          <li>2 cups all-purpose flour</li>
+          <li>2 teaspoons baking powder</li>
+          <li>Zest of 1 orange</li>
+          <li>Pinch of salt</li>
+          <li>Powdered sugar for dusting</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Preheat oven to 350°F (175°C). Grease and flour a 9-inch round pan. Whisk eggs and sugar until pale. Add oil, yogurt, and orange zest — whisk until smooth. Fold in flour, baking powder, and salt. Pour into prepared pan. Bake 35-40 minutes until golden and a toothpick comes out clean. Cool in pan 10 minutes, then turn out. Dust with powdered sugar.
+        </p>
+
+        <h3>4. Frozen Greek Yogurt with Sour Cherries</h3>
+        <p>
+          Not ice cream — frozen yogurt with an intense tartness that commercial frozen yogurt never achieves because commercial versions add too much sugar to mask low-quality yogurt.
+        </p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>3 cups full-fat Greek yogurt</li>
+          <li>¾ cup sugar</li>
+          <li>1 tablespoon lemon juice</li>
+          <li>1 teaspoon vanilla extract</li>
+          <li>Pinch of salt</li>
+          <li>½ cup sour cherries in syrup (<em>vissino</em>), for serving</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>
+          Whisk yogurt, sugar, lemon juice, vanilla, and salt until sugar dissolves completely — let it sit 10 minutes, then whisk again. Churn in an ice cream maker according to manufacturer directions. Transfer to a container and freeze at least 2 hours until firm. If you do not have an ice cream maker, pour the mixture into a shallow pan, freeze, and scrape with a fork every 30 minutes for 3 hours to break up ice crystals. Serve topped with sour cherries and their syrup.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="nutrition">Nutrition Analysis</h2>
+
+        <p>
+          Greek yogurt's nutritional profile varies significantly by fat content and straining method. Here is what you actually get per cup (approximately 245g).
+        </p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full border border-gray-200 text-sm">
+            <thead class="bg-indigo-700 text-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold">Nutrient</th>
+                <th class="px-4 py-3 text-right font-semibold">Full-fat (10%)</th>
+                <th class="px-4 py-3 text-right font-semibold">Whole milk (5%)</th>
+                <th class="px-4 py-3 text-right font-semibold">Low-fat (2%)</th>
+                <th class="px-4 py-3 text-right font-semibold">Non-fat (0%)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Calories</td>
+                <td class="px-4 py-3 text-right">220</td>
+                <td class="px-4 py-3 text-right">150</td>
+                <td class="px-4 py-3 text-right">120</td>
+                <td class="px-4 py-3 text-right">100</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Protein</td>
+                <td class="px-4 py-3 text-right">22g</td>
+                <td class="px-4 py-3 text-right">20g</td>
+                <td class="px-4 py-3 text-right">19g</td>
+                <td class="px-4 py-3 text-right">22g</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Fat</td>
+                <td class="px-4 py-3 text-right">24g</td>
+                <td class="px-4 py-3 text-right">10g</td>
+                <td class="px-4 py-3 text-right">4g</td>
+                <td class="px-4 py-3 text-right">0.7g</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Carbs</td>
+                <td class="px-4 py-3 text-right">7g</td>
+                <td class="px-4 py-3 text-right">8g</td>
+                <td class="px-4 py-3 text-right">8g</td>
+                <td class="px-4 py-3 text-right">7g</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium">Calcium</td>
+                <td class="px-4 py-3 text-right">25% DV</td>
+                <td class="px-4 py-3 text-right">25% DV</td>
+                <td class="px-4 py-3 text-right">25% DV</td>
+                <td class="px-4 py-3 text-right">25% DV</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-4 py-3 font-medium">Probiotics</td>
+                <td class="px-4 py-3 text-right" colspan="4" class="text-center">Present in all types — look for "live active cultures" on label</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          The protein content across all fat levels is remarkably consistent — straining concentrates protein regardless of fat. The main variable is calories from fat. For cooking purposes, whole-milk (5%) yogurt hits the best balance between creaminess, performance, and nutritional value.
+        </p>
+
+        <hr class="my-12" />
+
+        <h2 id="troubleshooting">Troubleshooting</h2>
+
+        <div class="space-y-4 my-8">
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Homemade yogurt did not set — it is still liquid
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> The milk was too hot when you added the starter (killed the cultures), the incubation temperature was too low, or the starter had insufficient live cultures.
+              <br /><br />
+              <strong>Fix:</strong> If the liquid smells sour, the cultures worked but did not gel — strain it through cheesecloth and you will get a yogurt cheese. If it smells sweet, the cultures did not activate. Use this batch as milk in baking and start over with a fresh starter, being precise about temperatures.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Tzatziki is watery and separates within hours
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> The cucumber was not squeezed dry enough, or the yogurt was not thick enough (low-fat or unstrained).
+              <br /><br />
+              <strong>Fix:</strong> Use full-fat strained yogurt. Grate the cucumber, salt it lightly, let it sit 10 minutes, then squeeze in a clean towel until barely damp. This removes 80% of the water content. Make tzatziki no more than 4 hours before serving for best texture.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Yogurt marinade is not tenderizing the meat
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> Not enough marination time, or the yogurt is non-fat (low acid activity without fat as a carrier).
+              <br /><br />
+              <strong>Fix:</strong> Minimum 4 hours for chicken, 6-8 hours for lamb. Use whole-milk or full-fat yogurt. Add lemon juice (1 tablespoon per cup of yogurt) to increase acid activity. Do not exceed 24 hours — the acid will break down the surface texture.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Frozen yogurt is icy, not creamy
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              <strong>Cause:</strong> Non-fat or low-fat yogurt does not have enough fat to prevent ice crystal formation. Sugar content may also be too low.
+              <br /><br />
+              <strong>Fix:</strong> Use full-fat yogurt only. Add 1 tablespoon of vodka or lemon juice — the alcohol/acid lowers the freezing point and produces softer results. If you do not have an ice cream maker, freeze in a shallow pan and scrape with a fork every 30 minutes to break crystals manually.
+            </div>
+          </details>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8">
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              What is the difference between Greek yogurt and regular yogurt?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Greek yogurt is strained to remove whey, resulting in a thicker, creamier texture with roughly double the protein of regular yogurt per serving. It has fewer carbohydrates and a tangier flavor. Regular yogurt retains all its whey, making it thinner and milder. See our <a href="/greek-recipes/healthy-greek-recipes">healthy Greek recipes</a> guide for more on the nutritional advantages of the Mediterranean diet.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Can I use Greek yogurt instead of sour cream in recipes?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Yes. Full-fat Greek yogurt is a near-perfect substitute for sour cream in sauces, marinades, and toppings. It has a similar tang and richness but more protein and fewer calories. In baking, it works as a 1:1 swap for sour cream. For cold applications like toppings, use it straight from the container.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Why is my homemade yogurt runny?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Common causes: the milk did not reach 180°F before cooling (proteins didn't denature), the incubation temperature dropped below 100°F, the starter was old or had few live cultures, or the incubation time was too short. Strain longer for thicker results — even a failed set becomes excellent Greek yogurt after 4 hours of straining.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              How long does homemade Greek yogurt last?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Homemade Greek yogurt lasts 7-10 days in the refrigerator when stored in an airtight container. The flavor becomes more tangy over time as the cultures continue slow fermentation. Always reserve your starter yogurt from a fresh batch — older yogurt may have weakened cultures that produce inconsistent results.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Is Greek yogurt good for weight loss?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Greek yogurt's high protein content (20-22g per cup) promotes satiety, which can reduce overall calorie intake. Whole-milk yogurt provides lasting energy from fat and protein. However, flavored commercial yogurts often contain 15-25g of added sugar per serving — use plain yogurt and add your own fruit or honey to control sugar intake.
+            </div>
+          </details>
+
+          <details class="group border border-gray-200 rounded-lg">
+            <summary class="px-5 py-4 cursor-pointer font-medium text-gray-800 hover:bg-gray-50 transition-colors rounded-lg">
+              Can I freeze Greek yogurt for cooking?
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 leading-relaxed">
+              Yes, but with caveats. Frozen and thawed Greek yogurt separates — the whey pools and the texture becomes grainy. It works fine in baking, smoothies, and marinades where texture does not matter. Do not freeze yogurt you plan to eat plain or use in cold sauces like tzatziki. Freeze in ice cube trays for easy portioning.
+            </div>
+          </details>
+        </div>
+
+        <hr class="my-12" />
+
+        <h2>Conclusion</h2>
+
+        <p>
+          Greek yogurt is the Swiss Army knife of Mediterranean cooking — a tenderizer, a sauce base, a dessert foundation, a breakfast staple, and a marinade all in one ingredient. Understanding its properties (acidity, fat content, protein density) unlocks dozens of preparations that span the entire Greek culinary tradition.
+        </p>
+
+        <p>
+          Start by making your own. The process takes 25 minutes of active work and produces yogurt that is thicker, tangier, and significantly cheaper than commercial alternatives. Once you have a jar of homemade Greek yogurt in your refrigerator, the recipes follow naturally: tzatziki for Tuesday's grilled chicken, honey and walnuts for Wednesday's breakfast, a yogurt cake for the weekend.
+        </p>
+
+        <p>
+          The key insight is that Greek yogurt is not a single product but a spectrum — from thin, drinkable cacık to dense, spoonable labneh-style strained yogurt. Choosing the right thickness and fat level for each application separates competent cooking from exceptional cooking. This guide gives you the framework to make those choices with confidence.
+        </p>
+
+        <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-8 my-12 not-prose">
+          <h3 class="text-lg font-bold text-indigo-800 mb-3">Related Articles</h3>
+          <ul class="space-y-2 text-sm text-indigo-700">
+            <li>→ <a href="/greek-recipes/greek-gyro-recipe" class="underline hover:text-indigo-900">Greek Gyro Recipe — Authentic Technique with Yogurt Marinade</a></li>
+            <li>→ <a href="/greek-recipes/greek-pita-bread-recipe" class="underline hover:text-indigo-900">Greek Pita Bread — Serve with Tzatziki</a></li>
+            <li>→ <a href="/greek-recipes/greek-vegetable-dishes" class="underline hover:text-indigo-900">Greek Vegetable Dishes — Briam, Gemista, Fasolakia & More</a></li>
+            <li>→ <a href="/greek-recipes/healthy-greek-recipes" class="underline hover:text-indigo-900">Healthy Greek Recipes — Nutritious Mediterranean Dishes</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</Layout>

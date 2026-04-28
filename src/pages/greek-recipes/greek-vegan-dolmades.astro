@@ -1,0 +1,475 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-vegan-dolmades.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Greek Vegan Dolmades (Stuffed Grape Leaves)",
+    "description": "Authentic Greek vegan dolmades with herbed rice, pine nuts, and lemon. A complete guide covering fresh vs jarred leaves, rolling techniques, two cooking methods, and make-ahead instructions.",
+    "image": "/images/greek-vegan-dolmades.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT50M",
+    "cookTime": "PT1H",
+    "totalTime": "PT1H50M",
+    "recipeYield": "30-36 dolmades",
+    "recipeCategory": "Appetizer",
+    "recipeCuisine": "Greek",
+    "keywords": "vegan dolmades, greek vegan dolmades, stuffed grape leaves vegan, vegan greek recipes, greek recipes meze, dolmadakia, vine leaves rice",
+    "recipeIngredient": [
+      "1 jar (16 oz) grape leaves in brine, or 40 fresh grape leaves",
+      "1.5 cups short-grain or medium-grain rice",
+      "1/2 cup pine nuts",
+      "1 large onion, finely diced",
+      "4 scallions, thinly sliced",
+      "1/3 cup fresh dill, chopped",
+      "1/3 cup fresh mint, chopped",
+      "1/4 cup fresh parsley, chopped",
+      "Zest of 2 lemons",
+      "1/3 cup fresh lemon juice",
+      "1/2 cup olive oil, divided",
+      "1 teaspoon ground allspice",
+      "1/2 teaspoon ground cinnamon",
+      "1/2 teaspoon ground nutmeg",
+      "1 teaspoon salt",
+      "1/2 teaspoon black pepper",
+      "2 cups vegetable broth or water",
+      "Lemon wedges for serving"
+    ],
+    "recipeInstruction": [
+      "Rinse grape leaves under cold water. If using jarred, soak 10 minutes to reduce brine. Blanch fresh leaves in boiling water 2 minutes. Trim stems and sort: reserve torn or small leaves for the pot lining.",
+      "Heat 3 tablespoons olive oil in a wide skillet. Sauté onion over medium-low heat 8-10 minutes until translucent. Add scallions and cook 2 minutes.",
+      "Add rice and stir for 2 minutes to coat in oil. Add pine nuts, allspice, cinnamon, nutmeg, salt, and pepper. Stir 1 minute.",
+      "Pour in 1 cup water, lemon zest, and half the lemon juice. Bring to a simmer, cover, and cook 5-7 minutes until liquid absorbs. The rice should be parboiled — still firm in the center. Remove from heat. Fold in dill, mint, and parsley. Cool 15 minutes.",
+      "Place one leaf veiny side up on a flat surface. Add 1 heaped tablespoon filling near the stem end. Fold the bottom over the filling, fold both sides inward, and roll tightly toward the tip. The roll should be snug but not compressed.",
+      "Line the bottom of a heavy pot with reserved torn leaves. Arrange dolmades seam-side down in tight concentric circles. Pack them closely so they don't unravel.",
+      "Pour remaining olive oil, remaining lemon juice, and broth over the dolmades. Place an inverted plate on top to weigh them down. Cover the pot with a lid.",
+      "Bring to a gentle simmer over medium heat. Reduce to low and cook 45-55 minutes until rice is fully tender. Remove from heat and let stand covered for 15 minutes before serving."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "120 calories per piece",
+      "proteinContent": "3g protein",
+      "fiberContent": "2g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are dolmades naturally vegan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vegetarian dolmades — stuffed with rice, herbs, and olive oil — are naturally vegan. The traditional Greek preparation does not use meat or dairy in the filling. However, some regional variations include ground lamb or a meat-based broth. Always check the specific recipe or ask at restaurants if the cooking liquid contains animal products."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between fresh and jarred grape leaves?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fresh grape leaves have a brighter green color, more delicate texture, and subtle grape sweetness. They require blanching for 2 minutes before use. Jarred or brined leaves are more convenient, available year-round, and have a slightly tangier flavor from the brine. Both work well. Jarred leaves should be rinsed and soaked briefly to reduce excess salt. Fresh leaves are seasonal (spring through early summer) and preferred by purists."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do my dolmades unravel during cooking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dolmades unravel for three reasons: rolling too loosely, not placing them seam-side down, or not weighing them down in the pot. Roll snugly but leave slight slack for rice expansion. Always arrange seam-side down. Place an inverted plate on top of the rolls before adding liquid — this keeps them submerged and prevents movement during cooking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I freeze dolmades?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Fully cooked dolmades freeze well for up to 3 months. Cool completely, then freeze in a single layer on a baking sheet before transferring to freezer bags. This prevents sticking. Reheat from frozen in a covered pan over low heat with a splash of water and lemon juice for 15-20 minutes, or thaw overnight in the refrigerator and serve cold or at room temperature."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What rice works best for dolmades?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Short-grain or medium-grain rice is traditional because it becomes sticky when cooked, which helps the filling hold together inside the leaf. Basmati or long-grain rice can work but produces a looser filling. Arborio or risotto rice also works well. The rice should be parboiled before rolling — fully raw rice may not cook evenly inside the leaf, and fully cooked rice becomes mushy."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Vegan Dolmades: The Complete Guide to Stuffed Grape Leaves"
+  description="Master authentic Greek vegan dolmades with herbed rice and pine nuts. Covers fresh vs jarred grape leaves, rolling techniques, two cooking methods, protein guide, troubleshooting, and make-ahead instructions."
+  keywords={["vegan dolmades", "greek vegan dolmades", "stuffed grape leaves vegan", "vegan greek recipes", "greek recipes meze", "dolmadakia vegan", "vine leaves rice"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Greek vegan dolmades stuffed grape leaves with lemon and herbs on a ceramic plate"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Vegan · Meze · Mediterranean</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Vegan Dolmades</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">Stuffed grape leaves with herbed rice, pine nuts, and lemon — the definitive guide</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <div id="intro" class="bg-rose-50 border-l-4 border-rose-800 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-rose-900 leading-relaxed"><strong>Dolmades are one of the few dishes in the Greek repertoire that require no adaptation to be vegan.</strong> The traditional rice-and-herb filling wrapped in vine leaves and simmered in lemony broth has been plant-based for centuries — long before the word "vegan" existed. The dish predates the concept entirely. Greek <em>dolmadakia</em> (the diminutive form, meaning "little dolmades") were born from a practical reality: rice was cheap, herbs grew wild, and grape leaves were abundant. Meat was reserved for feast days. What resulted was a <strong>naturally vegan meze</strong> that became one of the most recognizable dishes across the entire Mediterranean — from Athens to Beirut to Istanbul to Aleppo. This guide covers everything you need to make authentic <strong>vegan dolmades</strong> at home: the choice between fresh and jarred leaves, the filling that balances texture and flavor, rolling techniques that hold during cooking, and two methods for achieving the silky, lemon-infused result that defines the dish.</p>
+        </div>
+
+        <h2 id="history">A Dish That Belongs to Everyone — and to Greece in Particular</h2>
+        <p>Dolmades provoke debate wherever they appear. Turks claim them as <em>sarma</em>. Lebanese call them <em>waraq enab</em>. Armenians, Syrians, Persians, and North Africans all have versions. The word itself — <em>dolma</em> — is Turkish for "stuffed." This is not a controversy to resolve; it is a history to understand.</p>
+        <p>The Ottoman Empire controlled much of the eastern Mediterranean for four centuries. During that period, culinary traditions crossed borders continuously — not through conquest but through kitchens. Greek cooks adopted techniques from Turkish neighbors, Turkish cooks borrowed from Greek ones, and both drew from the broader Byzantine tradition that preceded them. The grape vine, cultivated in Greece since at least the 3rd millennium BCE, provided the wrapper. Rice, introduced through trade routes, filled the leaf. The result became shared inheritance.</p>
+        <p>What distinguishes <strong>Greek dolmades</strong> from regional cousins is a specific flavor profile: <strong>lemon, dill, and mint</strong>. Lebanese versions often include allspice and tomato. Turkish <em>sarma</em> may use pine nuts, currants, and cinnamon. Armenian preparations sometimes add sour cherries. The Greek approach is deliberately restrained — the vine leaf, the herbs, the lemon, and the olive oil are allowed to speak without interference. This restraint is the foundation of the vegan version, and it is what makes it exceptional.</p>
+
+        <hr />
+
+        <h2 id="leaves">Fresh vs Jarred Grape Leaves: The Decision That Changes Everything</h2>
+        <p>The single most important ingredient decision in making dolmades is not the filling — it is the leaf. Fresh and jarred grape leaves produce meaningfully different results, and understanding why helps you choose.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-rose-100">
+                <th class="text-left py-3 px-4 font-semibold text-rose-700">Factor</th>
+                <th class="text-left py-3 px-4 font-semibold text-rose-700">Fresh Leaves</th>
+                <th class="text-left py-3 px-4 font-semibold text-rose-700">Jarred / Brined</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-rose-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Availability</td>
+                <td class="py-3 px-4 text-stone-600">Spring through early summer only</td>
+                <td class="py-3 px-4 text-stone-600">Year-round</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Flavor</td>
+                <td class="py-3 px-4 text-stone-600">Subtly sweet, grape-like, more delicate</td>
+                <td class="py-3 px-4 text-stone-600">Tangier from brine, slightly more assertive</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Texture after cooking</td>
+                <td class="py-3 px-4 text-stone-600">Softer, more tender, almost silky</td>
+                <td class="py-3 px-4 text-stone-600">Slightly firmer, more structural integrity</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Preparation</td>
+                <td class="py-3 px-4 text-stone-600">Blanch 2 minutes, shock in cold water, trim stems</td>
+                <td class="py-3 px-4 text-stone-600">Rinse, soak 10 minutes to reduce salt, trim stems</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Size consistency</td>
+                <td class="py-3 px-4 text-stone-600">Variable — pick through for usable leaves</td>
+                <td class="py-3 px-4 text-stone-600">More uniform, but small/torn leaves included</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Best for</td>
+                <td class="py-3 px-4 text-stone-600">Special occasions, when flavor purity matters</td>
+                <td class="py-3 px-4 text-stone-600">Weeknight cooking, meal prep, year-round dolmades</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>How to Prepare Each Type</h3>
+        <p><strong>Fresh leaves:</strong> Bring a large pot of water to a boil. Drop leaves in batches for 2 minutes — no more, or they become too fragile to roll. Transfer immediately to an ice bath. Drain, pat dry, and trim the tough stem from each leaf. You'll lose about 20-30% of fresh leaves to tearing or undersize — always harvest or buy double what you think you need.</p>
+        <p><strong>Jarred leaves:</strong> Remove from the jar and rinse thoroughly under cold running water for 2-3 minutes. This removes excess brine salt. Soak in a bowl of cold water for 10 minutes, then drain. Sort through the leaves: large, intact ones are for rolling. Small or torn leaves line the pot bottom. A standard 16-ounce jar yields approximately 40-50 usable leaves.</p>
+
+        <hr />
+
+        <h2 id="filling">The Filling: Where Texture Meets Fragrance</h2>
+        <p>The filling for vegan dolmades is not merely rice stuffed into a leaf. It is a carefully calibrated mixture where each ingredient serves a specific purpose. Understanding this transforms dolmades from adequate to exceptional.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Filling ingredients (makes 30-36 dolmades)</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>1.5 cups short-grain or medium-grain rice (Arborio works)</li>
+            <li>1/2 cup pine nuts, lightly toasted</li>
+            <li>1 large onion, finely diced</li>
+            <li>4 scallions, thinly sliced</li>
+            <li>1/3 cup fresh dill, chopped</li>
+            <li>1/3 cup fresh mint, chopped</li>
+            <li>1/4 cup fresh parsley, chopped</li>
+            <li>Zest of 2 lemons</li>
+            <li>1/3 cup fresh lemon juice</li>
+            <li>1/2 cup olive oil, divided</li>
+            <li>1 teaspoon ground allspice</li>
+            <li>1/2 teaspoon ground cinnamon</li>
+            <li>1/2 teaspoon ground nutmeg</li>
+            <li>1 teaspoon salt</li>
+            <li>1/2 teaspoon black pepper</li>
+          </ul>
+        </div>
+
+        <h3>The Rice Question: Why Grain Type Matters</h3>
+        <p><strong>Short-grain or medium-grain rice</strong> is correct. These varieties produce the slightly sticky, cohesive texture that holds the filling together inside the leaf. Basmati or long-grain rice — while tempting for its fragrance — produces individual, separated grains that create a loose filling prone to falling apart when you bite into the dolma. If you cannot find short-grain, Arborio (risotto rice) is an excellent substitute.</p>
+        <p>The rice must be <strong>parboiled before filling</strong>. This is non-negotiable. Raw rice inside a grape leaf may not cook evenly — the outer grains absorb too much liquid while the center stays hard. Fully cooked rice becomes mushy and expands too much during the second cooking. Parboil: combine rice with water (1 cup rice to 1.5 cups water), bring to a simmer, cover, and cook 5-7 minutes until the water absorbs but the rice remains slightly firm in the center. Cool before folding in herbs.</p>
+
+        <h3>Why Pine Nuts Change Everything</h3>
+        <p>Pine nuts are not traditional in every Greek dolmades recipe, but their inclusion elevates the dish significantly. Lightly toast them in a dry pan for 2-3 minutes until golden — this intensifies their buttery flavor. Fold them into the cooled rice filling. They provide <strong>textural contrast</strong> (crunchy against soft rice), <strong>fat richness</strong> (compensating for the absence of meat), and <strong>visual appeal</strong> (golden flecks against green herbs). If pine nuts are unavailable or cost-prohibitive, sunflower seeds or chopped walnuts are acceptable substitutes, though neither matches the specific flavor profile.</p>
+
+        <h3>The Herb Ratio</h3>
+        <p>The combination of dill, mint, and parsley in roughly equal proportions creates the signature Greek dolmades flavor. Dill provides the primary aromatic note — its anise-like brightness is unmistakable. Mint adds coolness and sweetness. Parsley grounds everything with earthy freshness. All three must be <strong>fresh</strong>. Dried herbs cannot replicate the brightness and color that fresh herbs bring to this dish. The herbs are folded into the rice <em>after</em> cooking and cooling — heat destroys their volatile oils and dulls their color.</p>
+
+        <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-emerald-700 uppercase tracking-wider mb-2">Variation: pine nut-free budget version</p>
+          <p class="text-sm text-emerald-900">Replace pine nuts with 3 tablespoons of toasted sunflower seeds and add 2 tablespoons of golden raisins for sweetness. This produces a different but still delicious dolma — closer to the Lebanese <em>waraq enab</em> tradition while remaining fully vegan.</p>
+        </div>
+
+        <hr />
+
+        <h2 id="rolling">Rolling Techniques: Three Methods, One Goal</h2>
+        <p>Rolling dolmades is the step that intimidates most home cooks. It shouldn't. The technique is simple once you understand the principle: <strong>tight enough to hold together, loose enough to allow rice expansion</strong>.</p>
+
+        <h3>Method 1: The Standard Roll (Most Common)</h3>
+        <p>Place one leaf veiny side up on a flat surface, stem end pointing toward you. Add 1 heaped tablespoon of filling near the stem end — a thin log shape, about 2 inches wide. Fold the stem end up and over the filling. Fold the left side in toward the center, then the right side. Roll forward toward the leaf tip, keeping it snug. The result should be a compact cylinder about 2-3 inches long. This is the method used by most Greek home cooks and produces the classic dolmadakia shape.</p>
+
+        <h3>Method 2: The Cigar Roll (For Larger Leaves)</h3>
+        <p>When working with large, intact leaves (especially fresh ones), the standard roll can produce dolmades that are too thick. Instead, cut the leaf in half along the central vein. Use each half to make a smaller, thinner roll. This produces an elegant, cigar-shaped dolma that fits more neatly on a meze platter and cooks more evenly.</p>
+
+        <h3>Method 3: The Open-End Roll (For Presentation)</h3>
+        <p>Roll the dolma as normal but leave the top and bottom ends slightly open, allowing the rice filling to be visible. This produces a less traditional but visually striking result — especially effective when serving on a platter with lemon wedges and dipping sauce. The trade-off: open-ended dolmades are more fragile and require more careful handling during cooking.</p>
+
+        <div class="space-y-3 my-6 not-prose">
+          <div class="flex items-start gap-3 bg-rose-50 rounded-lg p-4">
+            <span class="bg-rose-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">!</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">The plate trick</p>
+              <p class="text-sm text-stone-600">Whatever rolling method you choose, place an inverted plate on top of the arranged dolmades before adding liquid. This prevents them from floating and unraveling during cooking. The plate should be slightly smaller than the pot diameter so liquid can flow around its edges.</p>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2 id="cooking">Two Cooking Methods</h2>
+        <p>The simmering method is traditional and most common. The baking method is less authentic but produces a slightly more concentrated flavor. Both work.</p>
+
+        <h3>Method 1: Stovetop Simmer (Traditional)</h3>
+        <p>Line the pot bottom with reserved torn leaves. Arrange dolmades seam-side down in tight concentric circles, packing them closely enough that they support each other. Pour broth or water to just cover the dolmades. Add remaining lemon juice and olive oil. Place the inverted plate on top. Cover with a lid.</p>
+        <p>Bring to a gentle simmer over medium heat — not a boil. A hard boil causes the rice to expand too quickly and can burst the leaves. Reduce to the lowest heat that maintains a gentle simmer. Cook 45-55 minutes. Check at the 30-minute mark: the liquid should be mostly absorbed, and the leaves should be tender when tested with a fork. If liquid remains, remove the lid for the last 10 minutes to allow evaporation.</p>
+        <p>Remove from heat and let stand, covered, for 15 minutes. This resting period allows the remaining liquid to absorb and the rice to finish cooking in residual steam.</p>
+
+        <h3>Method 2: Oven Bake (More Concentrated)</h3>
+        <p>Arrange dolmades in a baking dish as above. Preheat oven to 325°F (160°C). Pour liquid and lemon juice over the dolmades, cover tightly with foil, and bake for 1 hour. The gentler, more even heat of the oven produces a slightly more concentrated flavor and a more uniform texture. This method is useful when your stovetop is occupied or you prefer hands-off cooking.</p>
+
+        <hr />
+
+        <h2 id="sauces">Dipping Sauces: Three Vegan Options</h2>
+        <p>Dolmades are traditionally served with a dipping sauce. Here are three vegan versions that complement the lemony, herbal character of the dish.</p>
+
+        <h3>Cashew-Lemon Cream</h3>
+        <p>Soak 1 cup raw cashews in boiling water for 30 minutes. Drain. Blend with 2 tablespoons lemon juice, 1 small garlic clove, 2-3 tablespoons water (add gradually for desired consistency), salt, and pepper. The result is a silky, tangy cream that mirrors the richness of dairy-based sauces. This is the closest vegan equivalent to the traditional <em>tzatziki</em> pairing.</p>
+
+        <h3>Tahini-Yogurt Sauce</h3>
+        <p>Whisk 3 tablespoons tahini with 2 tablespoons lemon juice, 1 small grated garlic clove, and a pinch of salt. Gradually whisk in cold water (2-3 tablespoons) until smooth and pourable. The sesame flavor of tahini adds depth that complements the herbs in the dolmades. Use vegan yogurt if available for a creamier version.</p>
+
+        <h3>Simple Lemon-Olive Oil</h3>
+        <p>Sometimes the best sauce is the simplest. Mix 3 tablespoons extra virgin olive oil with 1 tablespoon lemon juice, a pinch of flaky salt, and a few fresh dill fronds. Drizzle over the dolmades just before serving. This is how many Greek tavernas serve them — the sauce is minimal because the dolmades themselves carry all the flavor.</p>
+
+        <hr />
+
+        <h2>Three Ways to Serve Vegan Dolmades</h2>
+
+        <h3>Cold as Meze (Most Traditional)</h3>
+        <p>Transfer cooked dolmades to a platter. Drizzle with extra virgin olive oil. Scatter lemon wedges around the edges. Serve with one of the dipping sauces above and a scattering of fresh dill. This is how you will encounter them at any Greek taverna — cool, fragrant, and intensely lemony. They improve as they sit, making them ideal for advance preparation.</p>
+
+        <h3>Warm as a Side Dish</h3>
+        <p>Gently reheat in a covered pan over low heat with a splash of water and a squeeze of lemon. Serve alongside <a href="/greek-recipes/greek-vegan-moussaka">vegan moussaka</a>, <a href="/greek-recipes/greek-vegetarian-pastitsio">vegetarian pastitsio</a>, or grilled vegetables. The warmth releases more of the herb aromatics and makes the olive oil more fragrant. Do not microwave — the uneven heat can dry the outer leaves while leaving the center cold.</p>
+
+        <h3>On a <a href="/greek-recipes/greek-vegetarian-vegan-recipes">Meze Platter</a></h3>
+        <p>Arrange dolmades alongside hummus, <a href="/greek-recipes/greek-spanakopita-recipe">spanakopita</a> triangles, marinated olives, roasted red peppers, and warm pita. This is the Greek way of eating — variety, sharing, and the pleasure of multiple flavors on one table. The dolmades provide the herbal, lemony counterpoint to richer, creamier items on the platter.</p>
+
+        <hr />
+
+        <h2>Protein and Nutrition: What Vegan Dolmades Deliver</h2>
+        <p>A common question about plant-based meze: can small bites like dolmades actually contribute meaningful nutrition?</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-rose-100">
+                <th class="text-left py-3 px-4 font-semibold text-rose-700">Nutrient</th>
+                <th class="text-left py-3 px-4 font-semibold text-rose-700">Per 6 dolmades</th>
+                <th class="text-left py-3 px-4 font-semibold text-rose-700">Source</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-rose-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Calories</td>
+                <td class="py-3 px-4 text-stone-600">~360</td>
+                <td class="py-3 px-4 text-stone-600">Rice, olive oil, pine nuts</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Protein</td>
+                <td class="py-3 px-4 text-stone-600">~6g</td>
+                <td class="py-3 px-4 text-stone-600">Rice, pine nuts, grape leaves</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Fiber</td>
+                <td class="py-3 px-4 text-stone-600">~4g</td>
+                <td class="py-3 px-4 text-stone-600">Rice, herbs, grape leaves</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Iron</td>
+                <td class="py-3 px-4 text-stone-600">~2mg (11% DV)</td>
+                <td class="py-3 px-4 text-stone-600">Grape leaves, herbs, pine nuts</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Healthy fats</td>
+                <td class="py-3 px-4 text-stone-600">~18g</td>
+                <td class="py-3 px-4 text-stone-600">Olive oil, pine nuts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>As a standalone dish, dolmades are energy-dense but modest in protein. As part of a <strong>meze spread</strong> — which is how they are traditionally eaten — they contribute to a nutritionally complete meal. Paired with hummus (chickpea protein), a <a href="/greek-recipes/greek-vegetarian-vegan-recipes">bean-based dish</a> like gigantes plaki, and bread, the protein totals add up. The iron from grape leaves and herbs is enhanced by the vitamin C in the lemon juice, improving absorption — a pairing that was intuitive long before nutrition science explained why it works.</p>
+
+        <hr />
+
+        <h2 id="troubleshooting">Common Problems and How to Fix Them</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My dolmades unravel during cooking"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Rolled too loosely, not placed seam-side down, or not weighed down. <strong>Fix:</strong> Roll snugly — the leaf should grip the filling without compressing it. Always arrange seam-side down. Place an inverted plate on top of the arranged dolmades before adding liquid. The plate prevents floating and movement.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The rice is still crunchy"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Rice was raw (not parboiled) before filling, or not enough liquid during cooking. <strong>Fix:</strong> Always parboil the rice 5-7 minutes before filling. Ensure liquid covers the dolmades during cooking. If rice is still firm after 50 minutes, add 1/4 cup hot water, re-cover, and cook 10-15 minutes more.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "They taste too salty"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Jarred leaves not rinsed or soaked long enough. <strong>Fix:</strong> Rinse jarred leaves under cold running water for at least 2-3 minutes, then soak 10 minutes. If your dolmades are already cooked and too salty, serve with extra lemon juice and a cooling dipping sauce — the acidity and creaminess mask salt perception.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The bottom layer burned"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Heat too high, or pot too thin-bottomed. <strong>Fix:</strong> Always simmer on the lowest possible heat. Use a heavy-bottomed pot (Dutch oven is ideal). The lining of torn leaves on the pot bottom is not decorative — it is a heat shield. Don't skip it. Add enough liquid to come just to the top of the dolmades.</p>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2>Make-Ahead, Storage, and Freezing</h2>
+        <p>Dolmades are one of the best advance-preparation dishes in Greek cooking. They genuinely improve with time.</p>
+
+        <h3>Refrigerator (Up to 5 Days)</h3>
+        <p>Cool completely, then transfer to an airtight container. The flavors deepen and the leaves become more tender as they rest. Serve cold or at room temperature — bring to room temperature 20 minutes before serving if possible. The olive oil may solidify in the refrigerator; this is normal and resolves quickly at room temperature.</p>
+
+        <h3>Freezer (Up to 3 Months)</h3>
+        <p>Cool completely. Freeze in a single layer on a baking sheet until solid, then transfer to freezer bags. This prevents the dolmades from sticking together. To serve, thaw overnight in the refrigerator or reheat from frozen in a covered pan over low heat with 2-3 tablespoons of water and a squeeze of lemon juice, 15-20 minutes.</p>
+
+        <h3>Advance Preparation Timeline</h3>
+        <p><strong>1 day ahead (ideal):</strong> Make and cook the dolmades. Refrigerate. Serve the next day — this is when they taste best.</p>
+        <p><strong>2-3 days ahead:</strong> Make the filling, roll the dolmades, and refrigerate uncooked. Cook on the day of serving. Alternatively, cook fully and reheat gently.</p>
+        <p><strong>Same day:</strong> Start the filling early in the day. The rolling takes time but is meditative once you find the rhythm. Set up a rolling station with leaves, filling, and a plate for finished dolmades.</p>
+
+        <hr />
+
+        <h2>What to Serve With Vegan Dolmades</h2>
+        <p>Dolmades anchor a meze spread or complement a main course. They pair particularly well with:</p>
+        <ul>
+          <li><strong><a href="/greek-recipes/greek-vegan-moussaka">Vegan moussaka</a></strong> — the rich, warm layers contrast the cool, lemony dolmades.</li>
+          <li><strong><a href="/greek-recipes/greek-vegetarian-pastitsio">Vegetarian pastitsio</a></strong> — the hearty pasta bake provides substance; dolmades add brightness.</li>
+          <li><strong><a href="/greek-recipes/greek-vegetarian-vegan-recipes">Fasolada</a></strong> (white bean soup) — the protein-rich soup rounds out the meal.</li>
+          <li><strong>Fresh bread and olive oil</strong> — always. The simplest and most Greek of accompaniments.</li>
+        </ul>
+        <p>For the full collection of plant-based Greek dishes, visit the <a href="/greek-recipes/greek-vegetarian-vegan-recipes">Greek vegetarian and vegan recipes</a> hub. For the broader meze tradition, explore the main <a href="/greek-recipes">Greek recipes</a> collection.</p>
+
+        <hr />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Are dolmades naturally vegan?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              The traditional Greek rice-and-herb version is naturally vegan. However, some regional variations include ground lamb in the filling or cook the dolmades in meat-based broth. If eating at a restaurant, confirm the cooking liquid. At home, using vegetable broth and the rice-herb filling guarantees a fully vegan result.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What is the difference between fresh and jarred grape leaves?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Fresh grape leaves have a sweeter, more delicate flavor and produce a silkier texture after cooking. They require blanching for 2 minutes and are only available spring through early summer. Jarred leaves are available year-round, have a tangier flavor from the brine, and are firmer after cooking. Both produce excellent dolmades — the choice depends on availability and preference.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Why do my dolmades unravel during cooking?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Three common causes: rolling too loosely (the leaf must grip the filling), not placing them seam-side down in the pot, or not weighing them down with an inverted plate. The plate is essential — it keeps the dolmades submerged and prevents them from floating and unrolling as the liquid simmers.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can I freeze dolmades?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes. Cooked dolmades freeze well for up to 3 months. Cool completely, freeze in a single layer on a baking sheet, then transfer to freezer bags. Reheat from frozen in a covered pan with a splash of water and lemon juice over low heat for 15-20 minutes. They can also be thawed overnight and served cold.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What rice works best for dolmades?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Short-grain or medium-grain rice is traditional and produces the slightly sticky, cohesive filling that holds together inside the leaf. Arborio (risotto rice) is an excellent substitute. Long-grain varieties like basmati produce a looser filling. Always parboil the rice for 5-7 minutes before filling — raw rice may not cook evenly inside the leaf.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Do dolmades taste better warm or cold?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Traditionally served cold or at room temperature as a meze. This is when the lemon and herb flavors are most vivid and the olive oil has a silky, coating quality. Warm dolmades work well as a side dish — the heat releases more aroma. Most Greek cooks agree that dolmades taste best the day after making them, served cool from the refrigerator.
+            </div>
+          </details>
+        </div>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+        <p>Vegan dolmades are not an adaptation of a meat dish. They are the original — the preparation that existed before meat became an everyday ingredient in Greek cooking. Rice, herbs, lemon, olive oil, and a grape leaf: five ingredients that together create something greater than the sum of their parts.</p>
+        <p>The act of rolling dolmades connects you to a practice shared across millennia and across borders — from Greek grandmothers to Lebanese home cooks to Turkish meyhane chefs. The technique is simple. The patience it requires is the point. In a kitchen culture that increasingly values speed, dolmades ask you to slow down, to work with your hands, to pay attention to the weight of rice in a leaf and the tightness of a roll.</p>
+        <p>The reward is one of the most satisfying bites in Mediterranean cuisine: a cool, lemony dolma with fragrant herbs, crunchy pine nuts, and tender rice, served with a squeeze of fresh lemon and a drizzle of olive oil. This is <strong>vegan Greek cooking</strong> at its most elemental — and at its most delicious.</p>
+        <p>For the full collection of plant-based Greek dishes, explore the <a href="/greek-recipes/greek-vegetarian-vegan-recipes">Greek vegetarian and vegan recipes</a> hub. For more meze ideas, visit the main <a href="/greek-recipes">Greek recipes</a> collection.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

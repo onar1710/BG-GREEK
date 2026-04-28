@@ -1,0 +1,132 @@
+---
+import { SEO } from 'astro-seo';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import BannerDeCookies from '../components/bannerdecookies.astro';
+import RelatedArticle from '../components/related-article.astro';
+import TOC from '../components/toc.astro';
+import '../styles/global.css';
+
+export interface Props {
+	title?: string;
+	description?: string;
+	image?: string;
+	canonicalURL?: string;
+	robots?: string;
+	openGraphType?: 'website' | 'article';
+	jsonLd?: unknown;
+	keywords?: string | string[];
+	authorName?: string;
+	authorUrl?: string;
+	showRelatedArticles?: boolean;
+	heroImage?: string;
+	showTOC?: boolean;
+}
+
+const {
+	title = "BG GREEK - Premium Health, Fitness & Recipes Editorial",
+	description = "Discover professional recipes, cooking tips, diet plans, health advice, fitness routines, and rehabilitation exercises on BG GREEK.",
+	image = "/og-image.jpg",
+	canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
+	robots = 'index,follow',
+	openGraphType = 'website',
+	jsonLd,
+	keywords,
+	authorName,
+	authorUrl,
+	showRelatedArticles = false,
+	heroImage,
+	showTOC = false,
+} = Astro.props;
+
+const keywordsList = (
+	Array.isArray(keywords)
+		? keywords
+		: (typeof keywords === 'string' && keywords.length > 0 ? keywords.split(',') : [])
+)
+	.map((k) => k.trim())
+	.filter(Boolean);
+
+const keywordsContent = keywordsList.length > 0
+	? [...new Set(keywordsList.map((k) => k.toLowerCase()))].join(', ')
+	: undefined;
+
+// Ensure absolute URL for image
+const absoluteImage = image.startsWith('http') 
+  ? image 
+  : new URL(image, Astro.site).href;
+
+// Check if current page is in Mediterranean diet cluster
+const isMediterraneanCluster = Astro.url.pathname.startsWith('/mediterranean-diet');
+const shouldShowRelatedArticles = showRelatedArticles && isMediterraneanCluster;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/x-icon" sizes="32x32" href="/favicon.ico?v=2" />
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=2" />
+		<meta name="generator" content={Astro.generator} />
+
+		<SEO
+			title={title}
+			description={description}
+			canonical={canonicalURL}
+			openGraph={{
+				basic: {
+					title: title,
+					type: openGraphType,
+					image: absoluteImage,
+					url: canonicalURL,
+				}
+			}}
+			twitter={{
+				creator: "@bggreek",
+				card: "summary_large_image",
+			}}
+			extend={{
+				meta: [
+					{ name: 'robots', content: robots },
+					{ property: 'og:site_name', content: 'BG GREEK' },
+					...(authorName ? [{ name: 'author', content: authorName }] : []),
+					...((openGraphType === 'article' && authorUrl)
+						? [{ property: 'article:author', content: authorUrl }]
+						: []),
+					...(keywordsContent
+						? [{ name: 'keywords', content: keywordsContent }]
+						: []),
+					{
+						name: "twitter:image",
+						content: absoluteImage,
+					},
+					{ name: "twitter:title", content: title },
+					{ name: "twitter:description", content: description },
+				],
+			}}
+		/>
+		{jsonLd && (
+			<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+		)}
+	</head>
+	<body class="min-h-screen flex flex-col bg-slate-50">
+		<Header />
+		<main class="flex-grow">
+			{showTOC && <TOC />}
+			<slot />
+		</main>
+		{shouldShowRelatedArticles && <RelatedArticle currentUrl={Astro.url.pathname} />}
+		<Footer />
+		<BannerDeCookies />
+	</body>
+</html>
+
+<style>
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>

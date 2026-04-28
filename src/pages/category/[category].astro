@@ -1,0 +1,205 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+
+const CATEGORY_ORDER = [
+  'Recipes',
+  'Diet',
+  'Health',
+  'Fitness',
+  'Exercises',
+  'Rehabilitation',
+  'Appliances',
+] as const;
+
+export async function getStaticPaths() {
+  const allArticles = await getCollection('articles');
+
+  const normalizeCategory = (value: string) => {
+    const found = CATEGORY_ORDER.find((c) => c.toLowerCase() === value.toLowerCase());
+    return found ?? value;
+  };
+
+  const getArticleCategory = (article: (typeof allArticles)[number]) => {
+    if (article.data.category) return article.data.category;
+    const fromId = article.id.split('/')[0];
+    return normalizeCategory(fromId);
+  };
+
+  const getArticleDate = (article: (typeof allArticles)[number]): Date => {
+    return (article.data.pubDate ?? article.data.date ?? new Date());
+  };
+
+  const categories = [...new Set(allArticles.map((article) => getArticleCategory(article)))];
+
+  return categories.map((category) => {
+    const categoryArticles = allArticles
+      .filter((article) => getArticleCategory(article) === category)
+      .sort((a, b) => getArticleDate(b).valueOf() - getArticleDate(a).valueOf());
+
+    return {
+      params: { category: category.toLowerCase() },
+      props: { category, articles: categoryArticles },
+    };
+  });
+}
+
+const { category, articles } = Astro.props;
+const latestArticle = articles[0];
+const otherArticles = articles.slice(1);
+
+const getArticleDate = (article: (typeof articles)[number]): Date => {
+  return (article.data.pubDate ?? article.data.date ?? new Date());
+};
+
+const getArticleImage = (article: (typeof articles)[number]) => {
+  return (article.data.heroImage ?? article.data.image);
+};
+
+const normalizeCategory = (value: string) => {
+  const found = CATEGORY_ORDER.find((c) => c.toLowerCase() === value.toLowerCase());
+  return found ?? value;
+};
+
+const getArticleSlug = (article: (typeof articles)[number]) => {
+  return article.id.split('/').pop()!;
+};
+
+const getArticleCategoryLabel = (article: (typeof articles)[number]) => {
+  if (article.data.category) return article.data.category;
+  return normalizeCategory(article.id.split('/')[0]);
+};
+
+const toArticleUrl = (article: (typeof articles)[number]) => {
+  const category = getArticleCategoryLabel(article).toLowerCase();
+  const slug = getArticleSlug(article);
+  return `/${category}/${slug}`;
+};
+
+const latestArticleImage = latestArticle ? getArticleImage(latestArticle) : undefined;
+
+const articleCategoryLabelById = new Map(
+  articles.map((article) => {
+    const label = article.data.category ?? normalizeCategory(article.id.split('/')[0]);
+    return [article.id, label] as const;
+  })
+);
+
+const canonicalURL = new URL(`/category/${category.toLowerCase()}`, Astro.site).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${category} Articles - BG GREEK`,
+  description: `Explore our latest articles, tips and guides about ${category} on BG GREEK.`,
+  url: canonicalURL,
+};
+
+---
+
+<Layout 
+  title={`${category} Articles - BG GREEK`}
+  description={`Explore our latest articles, tips and guides about ${category} on BG GREEK.`}
+  canonicalURL={canonicalURL}
+  openGraphType="website"
+  jsonLd={jsonLd}
+>
+  {latestArticle ? (
+    <!-- Hero Section for Category -->
+    <section class="relative min-h-[50vh] py-16 md:py-0 flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img 
+          src={latestArticleImage} 
+          alt={latestArticle.data.title}
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-blue-900/90 to-blue-900/20"></div>
+      </div>
+      
+      <div class="container mx-auto px-4 relative z-10 text-white">
+        <nav class="text-sm mb-4 text-blue-200">
+          <a href="/" class="hover:text-white transition-colors">Home</a>
+          <span class="mx-2">/</span>
+          <span class="text-white font-medium">{category}</span>
+        </nav>
+        <h1 class="text-4xl md:text-6xl font-bold mb-4 md:mb-6 max-w-4xl leading-tight line-clamp-3">
+          {latestArticle.data.title}
+        </h1>
+        <p class="text-xl text-blue-100 mb-6 md:mb-8 max-w-2xl line-clamp-3">
+          {latestArticle.data.description}
+        </p>
+        <a 
+          href={toArticleUrl(latestArticle)}
+          class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold text-lg hover:bg-blue-100 transition-colors inline-block"
+        >
+          Read Featured Article
+        </a>
+      </div>
+    </section>
+  ) : (
+    <div class="bg-blue-700 py-16 text-white mb-12">
+      <div class="container mx-auto px-4">
+        <nav class="text-sm mb-4 text-blue-200">
+          <a href="/" class="hover:text-white transition-colors">Home</a>
+          <span class="mx-2">/</span>
+          <span class="text-white font-medium">Category</span>
+        </nav>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">{category}</h1>
+      </div>
+    </div>
+  )}
+
+  <div class="container mx-auto px-4 py-16">
+    {articles.length > 0 ? (
+      <div class="space-y-12">
+        <div class="flex items-center space-x-4 mb-8">
+          <h2 class="text-3xl font-bold text-slate-900">Latest in {category}</h2>
+          <div class="flex-grow h-px bg-slate-200"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {articles.map((article) => (
+            <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col group">
+            <a href={toArticleUrl(article)} class="relative overflow-hidden aspect-video">
+              <img 
+                src={getArticleImage(article)} 
+                alt={article.data.title}
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            </a>
+            <div class="p-6 flex-grow flex flex-col">
+              <h2 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
+                <a href={toArticleUrl(article)}>{article.data.title}</a>
+              </h2>
+              <p class="text-slate-600 text-sm mb-4 line-clamp-3 leading-relaxed">
+                {article.data.description}
+              </p>
+              <div class="mt-auto pt-4 border-t border-slate-50 flex items-center justify-between text-xs text-slate-400 font-medium">
+                <div class="flex items-center space-x-2">
+                  <span class="w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-[10px]">BG</span>
+                  <span>{article.data.author}</span>
+                </div>
+                <time datetime={getArticleDate(article).toISOString()}>
+                  {getArticleDate(article).toLocaleDateString('en-US', {
+                    month: 'short',
+                    day: 'numeric',
+                    year: 'numeric'
+                  })}
+                </time>
+              </div>
+            </div>
+          </article>
+        ))}
+        </div>
+      </div>
+    ) : (
+      <div class="text-center py-20 bg-white rounded-3xl border-2 border-dashed border-slate-200">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-slate-300 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+        </svg>
+        <p class="text-xl text-slate-500 font-medium">No articles found in this category yet.</p>
+        <a href="/" class="mt-6 inline-block text-blue-600 font-bold hover:underline">Return to Home</a>
+      </div>
+    )}
+  </div>
+</Layout>

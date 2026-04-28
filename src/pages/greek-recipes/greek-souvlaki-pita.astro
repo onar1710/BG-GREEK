@@ -1,0 +1,331 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-souvlaki-pita.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Greek Souvlaki in Pita with Homemade Bread",
+    "description": "Authentic Greek souvlaki wrapped in homemade pita with grilled marinated pork, fresh tzatziki, tomatoes, onions, and the optional fries that define modern Greek street food. Includes marinade science, pita-making technique, and regional variations.",
+    "image": "/images/greek-souvlaki-pita.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT40M",
+    "cookTime": "PT15M",
+    "totalTime": "PT1H20M",
+    "recipeYield": "8 wraps",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "greek recipes souvlaki, greek recipes with pita bread, souvlaki pita, greek street food, kalamaki, greek pork skewers",
+    "recipeIngredient": [
+      "For the marinade: 2 lbs pork shoulder or pork neck, cut into 1.5-inch cubes",
+      "1/3 cup extra virgin olive oil",
+      "1/4 cup fresh lemon juice (about 2 lemons)",
+      "4 cloves garlic, minced",
+      "2 teaspoons dried oregano",
+      "1 teaspoon salt",
+      "1/2 teaspoon black pepper",
+      "1/2 teaspoon smoked paprika (optional, for color)",
+      "For the pita: 3 cups all-purpose flour",
+      "1 cup warm water (110°F)",
+      "2 teaspoons instant yeast",
+      "1 teaspoon salt",
+      "1 tablespoon olive oil",
+      "For assembly: 8 homemade or store-bought pita breads",
+      "2 ripe tomatoes, sliced into wedges",
+      "1 red onion, thinly sliced",
+      "1 cup tzatziki sauce",
+      "1/4 cup fresh parsley, chopped",
+      "Dried oregano for sprinkling",
+      "Optional: 2 cups Greek fries for stuffing",
+      "Lemon wedges for serving"
+    ],
+    "recipeInstruction": [
+      "Make the marinade: Whisk olive oil, lemon juice, garlic, oregano, salt, pepper, and paprika. Add pork cubes, toss to coat thoroughly. Cover and refrigerate 4-24 hours. The acid tenderizes while the fat carries flavor.",
+      "Make the pita dough: Combine warm water, yeast, and sugar. Let bloom 5 minutes. Add flour, salt, and olive oil. Knead 8 minutes until smooth and elastic. The dough should pass the windowpane test. Cover and rise 1 hour until doubled.",
+      "Divide dough into 8 pieces. Roll into balls, cover, rest 15 minutes. This relaxes gluten for easier rolling.",
+      "Roll each ball into 7-inch circles, about 1/4-inch thick. Rolling too thin prevents proper puffing. Let rest 10 minutes before cooking.",
+      "Heat a cast-iron skillet or griddle over high heat until smoking. Cook pitas one at a time, 1-2 minutes per side. They should puff dramatically. Keep warm wrapped in a towel.",
+      "Thread marinated pork onto skewers, leaving space between pieces for even cooking. Do not pack tightly.",
+      "Preheat grill or grill pan to highest heat. Cook skewers 3-4 minutes per side until charred and internal temperature reaches 145°F. Rest 3 minutes before removing from skewers.",
+      "Warm pita briefly on the grill or in a dry skillet, 30 seconds per side. This makes them pliable and enhances flavor.",
+      "Assemble: Lay pita flat. Add meat, tomatoes, onions, tzatziki, and optional fries. Sprinkle with oregano and parsley. Wrap tightly, using parchment paper to hold shape.",
+      "Serve immediately with lemon wedges and extra tzatziki on the side."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "420 calories per wrap",
+      "proteinContent": "28g protein",
+      "fatContent": "22g fat"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between souvlaki and kalamaki?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Athens, 'kalamaki' (meaning 'small reed') refers to the skewered meat itself, while 'souvlaki' refers to the complete wrap with pita, toppings, and sauce. In northern Greece and internationally, 'souvlaki' refers to both the skewer and the wrap. The distinction matters when ordering in Athens—asking for 'souvlaki' gets you a wrap, while 'kalamaki' gets you meat on a stick."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my souvlaki meat dry and tough?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three causes: using pork loin instead of shoulder (shoulder has more fat), overcooking (remove at 145°F internal temperature), or insufficient marinade time (minimum 4 hours, ideally overnight). The acid in lemon juice needs time to tenderize collagen in the meat. Always rest meat 3 minutes after cooking to retain juices."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do authentic Greek souvlaki have fries inside?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, though this varies by region and era. Adding fries inside the pita became popular in the 1990s and is now standard at most Greek souvlaki stands. Traditionalists may serve them on the side, but the 'souvlaki with fries inside' is now considered authentic modern Greek street food. The potatoes absorb sauce and add structural integrity to the wrap."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why won't my pita bread puff up?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Five common causes: dough rolled too thin (needs 1/4-inch thickness), insufficient heat (skillet must be smoking hot), not letting rolled dough rest (10 minutes minimum), over-floured surface (prevents steam seal), or opening the skillet too early (wait for bubbles before flipping). Properly made pita should inflate like a balloon within 30 seconds of hitting the hot surface."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use chicken instead of pork for souvlaki?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, chicken souvlaki is common, especially in modern Greece. Use chicken thighs instead of breast—they stay juicier when grilled at high heat. Marinate for 2-8 hours (not overnight, as acid can make chicken mushy). Cook to 165°F internal temperature. Some regions substitute yellow mustard sauce for tzatziki when using chicken."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Souvlaki in Pita: The Complete Guide to Authentic Street Food"
+  description="Master authentic Greek souvlaki in pita with marinated grilled pork, homemade bread, and the proper assembly technique. Includes regional variations, marinade science, and the fries debate."
+  keywords={["greek recipes souvlaki", "greek recipes with pita bread", "souvlaki pita", "greek street food", "kalamaki", "greek pork skewers"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Greek souvlaki in pita with grilled pork, tzatziki, tomatoes, and onions"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Street Food · Grilled · Authentic</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Souvlaki in Pita</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">The 4,000-year-old skewer tradition wrapped in warm bread—complete with marinade science, pita technique, and the regional secrets that define authentic flavor</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <p>If you have eaten souvlaki from a streetside vendor in Athens—meat sizzling over charcoal, wrapped in warm pita with tomatoes, onions, and cool tzatziki—you understand why this is Greece's most enduring fast food. What you may not know is that you are participating in a culinary tradition that predates the Parthenon, one that connects Bronze Age cooking supports to modern Athens street corners.</p>
+
+        <p>This guide covers <strong>Greek souvlaki in pita</strong> completely: the science of the marinade that defines the flavor, the technique for pocketless pita bread that wraps without tearing, the regional variations that change ingredients by neighborhood, and the assembly method that prevents the soggy wrap that ruins so many home attempts. Whether your search intent is learning <strong>greek recipes souvlaki</strong> for a weeknight dinner or mastering <strong>greek recipes with pita bread</strong> for a complete Mediterranean spread, this article addresses the technical gaps that separate restaurant-quality results from disappointing approximations.</p>
+
+        <hr />
+
+        <h2>History: From Santorini Stone Supports to Athens Street Corners</h2>
+
+        <p>The practice of cooking meat on skewers in Greece dates to at least 2000 BCE. Excavations at Akrotiri on Santorini uncovered stone cooking supports with paired indentations designed to hold skewers over hot coals—pre-dating the Thera eruption of the 17th century BCE. The Mycenaean Greeks used rectangular ceramic pans as portable grills beneath skewered meat. Homer mentions roasted meat on spits in the Iliad. Aristophanes, Xenophon, and Aristotle all reference the practice. The word itself—<em>souvlaki</em>—derives from the Medieval Greek <em>soúvla</em> (skewer), borrowed from Latin <em>subula</em>.</p>
+
+        <p>But the modern souvlaki wrap is surprisingly recent. While skewered meat has ancient roots, wrapping it in pita with toppings did not become widespread until after World War II. Street vendors in Athens began offering the portable meal in the 1950s and 1960s, particularly from vendors originating in Boeotia. The French traveler Gustave Flaubert observed Greeks grilling meat on bamboo sticks during his 1850 visit, but the wrapped version—the <strong>souvlaki pita</strong> we recognize today—developed as urban fast food for workers and students who needed a complete meal they could eat while walking.</p>
+
+        <p>This matters for home cooks because understanding the street food origins explains the construction: the pita must be sturdy enough to hold without plate or utensils, the ingredients must balance hot and cold elements, and the wrap must deliver complete flavor in every bite. These constraints shaped the dish as much as any culinary tradition.</p>
+
+        <hr />
+
+        <h2>The Marinade Science: Why Lemon, Oregano, and Garlic Work</h2>
+
+        <p>Greek souvlaki marinade follows a specific acid-fat-aromatic formula that has remained consistent for generations. Understanding why each element matters helps you adjust without compromising the essential character of the dish.</p>
+
+        <h3>The Acid: Lemon Juice</h3>
+
+        <p>Lemon juice serves two purposes. First, the citric acid begins breaking down collagen in the meat, tenderizing pork shoulder or chicken thighs. Second, the bright acidity provides flavor contrast against the rich meat and fatty tzatziki. Use fresh lemon juice—bottled juice lacks the volatile oils in lemon zest that contribute fragrance. The marinade time matters: minimum 4 hours for the acid to penetrate, maximum 24 hours before the meat becomes mushy.</p>
+
+        <h3>The Fat: Olive Oil</h3>
+
+        <p>Extra virgin olive oil carries fat-soluble flavor compounds from the garlic and oregano into the meat. It also creates a barrier that helps the meat sear quickly on the grill without sticking. The oil prevents the lean surface of the meat from drying during high-heat cooking. Do not substitute other oils—olive oil contributes flavor as well as function.</p>
+
+        <h3>The Aromatics: Oregano and Garlic</h3>
+
+        <p>Dried Greek oregano (rigani) contains thymol and carvacrol, compounds that provide the distinctive herbal punch. Fresh oregano lacks the concentrated potency. Garlic provides allicin and other sulfur compounds that transform when heated, creating the caramelized, slightly sweet flavor that defines grilled souvlaki. Mince garlic finely—large chunks burn on the grill and turn bitter.</p>
+
+        <div class="bg-blue-50 border-l-4 border-blue-800 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-blue-900 leading-relaxed"><strong>The Base Marinade Formula:</strong> For every 2 pounds of meat, combine 1/3 cup olive oil, 1/4 cup lemon juice, 4 minced garlic cloves, 2 teaspoons dried oregano, 1 teaspoon salt, and 1/2 teaspoon black pepper. Optional: 1/2 teaspoon smoked paprika for color. Whisk until emulsified. The mixture should not separate—if it does, whisk more vigorously or add the lemon juice gradually.</p>
+        </div>
+
+        <h3>Meat Selection: Shoulder vs. Loin</h3>
+
+        <p>Pork shoulder (or pork neck) contains more intramuscular fat than loin. During grilling, this fat renders and bastes the meat from within. Pork loin dries out quickly over high heat and lacks the richness that makes authentic souvlaki satisfying. Cut meat into 1.5-inch cubes—smaller pieces overcook before charring; larger pieces require longer cooking that dries the exterior.</p>
+
+        <hr />
+
+        <h2>Pita Bread: Pocketless vs. Pocket, Homemade vs. Store-Bought</h2>
+
+        <p>The pita bread used for souvlaki in Greece differs from Middle Eastern pocket pita. Greek pita for souvlaki is typically pocketless—soft, pliable, and slightly thicker, designed to wrap around fillings without splitting. Understanding this distinction prevents the disappointment of trying to stuff a gyro-style wrap into a thin, brittle pocket pita.</p>
+
+        <h3>The Pocketless Tradition</h3>
+
+        <p>Traditional Greek pita for souvlaki contains no pocket. It is a flatbread that puffs slightly during cooking but collapses into a soft, flexible wrap. The thickness (approximately 1/4-inch) provides structure to hold fillings without tearing. The interior remains tender while the exterior develops light charring from the grill or skillet.</p>
+
+        <h3>Making Pita at Home: The Critical Technique</h3>
+
+        <p>Home pita fails for predictable reasons. The dough must be soft and slightly sticky—resist adding excess flour during kneading. The windowpane test applies: stretch a small piece of dough until translucent without tearing. If it tears, knead 2 more minutes. After dividing and rolling, let the dough rest 10 minutes before cooking—this relaxes gluten and allows the puffing reaction.</p>
+
+        <p>The cooking surface must be extremely hot. Cast iron works best, heated until it smokes. No oil—the dry heat creates steam inside the dough that causes the characteristic ballooning. Cook 1-2 minutes per side. The pita should inflate dramatically within 30 seconds of hitting the pan. If it does not, your heat is too low or your dough is too thin.</p>
+
+        <h3>Store-Bought Alternatives</h3>
+
+        <p>If making pita from scratch is not practical, seek pocketless Greek-style pita at Mediterranean markets. Avoid thin Middle Eastern pocket pita—it tears when wrapped around juicy fillings. If only pocket pita is available, warm it gently and do not overstuff. Even better: use flatbread or naan as a substitute, though the texture differs from authentic Greek pita.</p>
+
+        <hr />
+
+        <h2>Regional Variations: Athens, Thessaloniki, Corfu, and Cyprus</h2>
+
+        <p>Greek souvlaki is not uniform. Regional differences reflect local preferences and available ingredients. Understanding these variations helps you choose your preferred style.</p>
+
+        <h3>Athens: The Kalamaki Distinction</h3>
+
+        <p>In Athens, ordering requires precision. The word <em>kalamaki</em> (meaning "small reed") refers specifically to the skewered meat. <em>Souvlaki</em> refers to the complete wrap with pita and toppings. Ask for "souvlaki" in an Athens shop and you receive a wrapped sandwich; ask for "kalamaki" and you receive meat on a stick, often served with bread on the side. This distinction confuses non-locals but matters for authenticity.</p>
+
+        <h3>Thessaloniki: Different Terminology</h3>
+
+        <p>In Thessaloniki and northern Greece, the terminology reverses. <em>Souvlaki</em> refers to the skewered meat, and the wrap is called something else entirely or specified as "souvlaki me pita" (souvlaki with pita). Travelers moving between Athens and Thessaloniki encounter this linguistic divide regularly.</p>
+
+        <h3>Corfu: The Red Sauce Variation</h3>
+
+        <p>Corfu adds a distinctive tomato-based "red sauce" (kokkini salasa) to souvlaki. This sauce, similar to a light marinara, provides acidic brightness that cuts through rich pork. The Corfu variation often omits tzatziki entirely, substituting the tomato sauce as the primary condiment. This reflects Italian influence on Ionian island cuisine.</p>
+
+        <h3>Cyprus: Larger Pieces, Different Breads</h3>
+
+        <p>Cypriot souvlaki uses larger chunks of meat—often lamb instead of pork—and a different bread structure. The pita has a pocket-style opening into which meat, tomatoes, cucumbers, cabbage, and parsley are stuffed. Pickled green chili peppers accompany Cypriot souvlaki as standard, not optional. Sheftalia (Cypriot sausage) often replaces or accompanies the skewered meat.</p>
+
+        <h3>Modern Variations: Chicken, Mustard Sauce, and Halloumi</h3>
+
+        <p>Chicken souvlaki has become common, especially for health-conscious consumers. Some regions substitute a yellow mustard sauce and lettuce for the traditional tzatziki and onions when using chicken. Halloumi cheese—grilled until golden—provides a vegetarian option that maintains the grilled texture essential to the experience.</p>
+
+        <hr />
+
+        <h2>The Assembly Method: Preventing Soggy Wraps</h2>
+
+        <p>The final stage—assembly—destroys more home souvlaki attempts than any cooking error. A soggy, falling-apart wrap ruins perfect ingredients. The proper sequence matters.</p>
+
+        <h3>The Component Temperature Rule</h3>
+
+        <p>Hot meat meets cool tzatziki and room-temperature vegetables. This temperature differential is intentional and must be preserved. If tzatziki is too cold, it chills the meat; if too warm, it becomes runny. Remove tzatziki from refrigeration 10 minutes before assembly. Pat tomatoes and onions dry with paper towels—excess moisture is the enemy.</p>
+
+        <h3>The Layering Sequence</h3>
+
+        <p>1. Warm pita (30 seconds per side on the grill)<br/>
+        2. Tzatziki spread thinly (creates a moisture barrier)<br/>
+        3. Meat removed from skewers (rested 3 minutes)<br/>
+        4. Tomatoes and onions (patted dry)<br/>
+        5. Optional: fries (see below)<br/>
+        6. Sprinkle of dried oregano and fresh parsley<br/>
+        7. Wrap tightly, using parchment paper to hold shape</p>
+
+        <h3>The Fries Debate: Inside or Outside?</h3>
+
+        <p>Adding French fries inside the pita divides purists and modernists. Historically, fries were served on the side. The practice of stuffing them into the wrap began in the 1990s and became standard at most Greek stands. The fries serve a structural purpose—absorbing sauce and providing a starchy base that prevents the bottom of the pita from dissolving. They also add heft, making the wrap a complete meal. For authentic modern Greek street food, include them. For traditional preparation, serve them alongside.</p>
+
+        <h3>The Wrapping Technique</h3>
+
+        <p>Fold the bottom third of the pita upward to create a base. Fold one side over the filling, then roll tightly toward the opposite edge. The wrap should be snug enough to hold together when held vertically. Wrap the bottom half in parchment paper or foil—this catches drips and provides structure for eating while walking.</p>
+
+        <hr />
+
+        <h2>Cooking Technique: Replicating Street Food Heat at Home</h2>
+
+        <p>Greek souvlaki stands use charcoal or gas grills that reach temperatures home equipment rarely achieves. Replicating the char and caramelization requires technique adjustments.</p>
+
+        <h3>Grill vs. Grill Pan vs. Broiler</h3>
+
+        <p>An outdoor charcoal grill provides the best results—the high dry heat creates the charred edges and smoky flavor that define authentic souvlaki. A cast-iron grill pan on the stovetop works for apartment cooking: preheat 5 minutes on high until smoking. The broiler serves as last resort: place skewers on a foil-lined pan, broil 4 inches from the element, 3-4 minutes per side.</p>
+
+        <h3>Skewer Technique</h3>
+
+        <p>Leave space between meat pieces on the skewer—packed meat steams instead of sears. Use flat metal skewers if possible; they grip the meat and prevent rotation when turning. If using wooden skewers, soak 30 minutes before grilling to prevent burning. Thread meat onto double skewers (two parallel sticks) for easier flipping—this prevents the meat from spinning when you turn the skewer.</p>
+
+        <h3>The Resting Period</h3>
+
+        <p>Rest meat 3 minutes after grilling before removing from skewers. This allows muscle fibers to relax and retain juices. Cut or pull one piece to check doneness—juices should run clear with a slight pink tint in the center, not be completely gray.</p>
+
+        <hr />
+
+        <h2>Tzatziki: The Sauce That Defines the Wrap</h2>
+
+        <p>No component of souvlaki in pita matters more than tzatziki. A watery, bland sauce ruins the balance; a thick, garlicky, properly acidic sauce elevates the entire experience.</p>
+
+        <h3>The Authentic Ratio</h3>
+
+        <p>Authentic Greek tzatziki uses strained yogurt (Greek yogurt), not regular yogurt. The cucumber must be salted and drained—excess water dilutes the sauce. The garlic is raw and pungent, not roasted. The ratio: 2 cups strained yogurt, 1 cucumber (drained), 3-4 minced garlic cloves, 1 tablespoon olive oil, 1 tablespoon vinegar or lemon juice, salt, and fresh dill.</p>
+
+        <h3>Preparation Sequence</h3>
+
+        <p>Grate cucumber, toss with salt, place in a colander for 15 minutes. Squeeze firmly in a clean towel until no more liquid emerges. This step is non-negotiable—unstrained cucumber releases water that turns tzatziki into soup within hours. Combine with yogurt, garlic, oil, acid, and dill. Refrigerate minimum 1 hour for flavors to meld. Serve within 24 hours—tzatziki loses freshness after the first day.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What is the difference between souvlaki and kalamaki?</h3>
+
+        <p>In Athens, <em>kalamaki</em> refers to the skewered meat itself, while <em>souvlaki</em> refers to the complete wrap with pita, toppings, and sauce. In northern Greece and internationally, <em>souvlaki</em> refers to both the skewer and the wrap. When ordering in Athens, ask for "souvlaki" to receive a wrapped sandwich, "kalamaki" for meat on a stick. This distinction reflects the dish's street food evolution—the wrapped version required separate terminology from the meat itself.</p>
+
+        <h3>Why is my souvlaki meat dry and tough?</h3>
+
+        <p>Three primary causes: using pork loin instead of shoulder (shoulder contains more intramuscular fat that bastes the meat during cooking), overcooking (remove from heat at 145°F internal temperature), or insufficient marinade time (minimum 4 hours required for acid tenderization). The lemon juice in the marinade needs time to break down collagen. Always rest meat 3 minutes after cooking before removing from skewers—this allows juices to redistribute rather than running out when cut.</p>
+
+        <h3>Do authentic Greek souvlaki have fries inside?</h3>
+
+        <p>Yes, though this varies by region and era. The practice of adding fries inside the pita became widespread in the 1990s and is now standard at most Greek souvlaki stands. Traditionalists may serve fries on the side, but <em>souvlaki with fries inside</em> is now considered authentic modern Greek street food. The potatoes serve a functional purpose—absorbing excess sauce and providing structural support to the wrap, preventing the bottom from becoming soggy.</p>
+
+        <h3>Why won't my pita bread puff up?</h3>
+
+        <p>Five common causes prevent pita from ballooning: dough rolled too thin (maintain 1/4-inch thickness), insufficient heat (skillet must reach smoking temperature), insufficient resting after rolling (10 minutes minimum to relax gluten), over-floured work surface (prevents edges from sealing to trap steam), or premature flipping (wait for surface bubbles before turning). Properly made pita inflates within 30 seconds of contact with the hot surface. If your pita does not puff, the steam escaped or never formed.</p>
+
+        <h3>Can I use chicken instead of pork for souvlaki?</h3>
+
+        <p>Yes, chicken souvlaki is common, especially in modern Greece and for health-conscious consumers. Use chicken thighs rather than breast meat—thighs contain more fat and remain juicy when grilled at high heat. Marinate 2-8 hours (do not exceed 8 hours, as acid can make chicken mushy). Cook to 165°F internal temperature. Some regions substitute a yellow mustard sauce and lettuce for tzatziki and onions when using chicken, creating a lighter flavor profile.</p>
+
+        <h3>How do I prevent my pita from tearing when wrapping?</h3>
+
+        <p>Warm the pita immediately before assembly—cold pita is brittle and cracks when folded. Brush lightly with olive oil before warming for additional flexibility. Do not overstuff—a properly constructed souvlaki contains moderate filling that allows the pita to fold completely around it. If your pita tears consistently, you are using pocket pita (too thin) or overfilling. Use the Greek pocketless style or reduce filling volume.</p>
+
+        <h3>What is the difference between souvlaki and gyro?</h3>
+
+        <p>Souvlaki consists of cubed meat marinated and grilled on skewers. Gyro (derived from the Greek word for "turn") is made from stacked layers of meat cooked on a vertical rotisserie and shaved into thin slices. Souvlaki has distinct cubes with charred edges; gyro has thin, uniform slices with crispy edges from the rotisserie. Both can be served in pita with similar toppings, but the cooking method and meat texture differ fundamentally. Outside Greece, the terms are often confused, but the distinction is clear to Greeks.</p>
+
+        <hr />
+
+        <h2>Conclusion: The 4,000-Year Journey to Your Kitchen</h2>
+
+        <p>Greek souvlaki in pita represents one of the world's oldest continuous culinary traditions—cooking meat on skewers dates to Bronze Age Santorini, while the wrapped format reflects mid-20th-century Athens street food culture. Understanding this history matters because it explains why certain elements are non-negotiable: the lemon-oregano-garlic marinade, the soft pocketless pita, the temperature contrast between hot meat and cool sauce.</p>
+
+        <p>The technical challenges that defeat home cooks—dry meat, soggy wraps, torn pita—have specific solutions rooted in the science of the ingredients. Use pork shoulder, not loin. Marinate minimum 4 hours. Rest meat after cooking. Drain cucumbers for tzatziki. Warm pita before assembly. These are not arbitrary steps; they address the specific physics of heat transfer, moisture migration, and structural integrity.</p>
+
+        <p>For the complete Greek experience, pair your souvlaki with a <a href="/greek-recipes/greek-recipes-pita-bread">homemade pita bread recipe</a> and explore the broader tradition of <a href="/greek-recipes">authentic Greek recipes</a>. The souvlaki wrap is not merely a recipe—it is a concentrated expression of Greek culinary philosophy: simple ingredients, properly prepared, with respect for tradition and technique. That philosophy has survived 4,000 years. It will survive your dinner table.</p>
+
+      </div>
+    </div>
+  </div>
+</Layout>

@@ -1,0 +1,312 @@
+{
+  "generado_en": "2026-04-26T16:35:01.218Z",
+  "total_fuentes": 6,
+  "instrucciones_para_ia": [
+    "Usa este JSON como base para crear un artículo original.",
+    "Analiza los títulos, subtítulos y párrafos de cada fuente.",
+    "Crea contenido nuevo inspirado en estas fuentes, no copies textualmente.",
+    "Mantén la estructura H1 > H2 > H3 para mejor SEO.",
+    "El artículo debe tener introducción, desarrollo y conclusión."
+  ],
+  "fuentes": [
+    {
+      "url": "https://realgreekrecipes.com",
+      "titulo": "Healthy And Traditional Greek Recipes - Real Greek Recipes",
+      "descripcion": "Explore the health benefits of Greek Cooking with our simple, homemade Greek dishes. Cooked using fresh ingredients & whole foods.",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Latest",
+          "Find what you're looking for:",
+          "Puff Pastry Spinach & Feta Pie",
+          "Soups & Stews",
+          "reader favorites",
+          "Greek Desserts",
+          "Baked Yums"
+        ],
+        "h3": []
+      },
+      "parrafos": [
+        "This Puff pastry spinach and feta pie skips the phyllo and features a truly creamy filling and a deliciously flaky pastry!",
+        "\"This soup quickly moved up the ranks of our favorite soups. It was so bright and comforting. It’s earned a spot in our regular rotation of meals!\" - Abby",
+        "\"I made this dish last night, and it was delicious. We loved it. Thanks for the recipe. It will immediately go in my \"Best recipes\" folder!\" - Mel",
+        "I'm Fotini and I'm so excited you're here. Hope you enjoy my Greek recipes and have fun cooking them! If you want to know more about me click here ⟶"
+      ],
+      "listas": [
+        [
+          "Appetizers & Sides",
+          "Dips & Sauces",
+          "Main Dishes",
+          "Popular Greek Food"
+        ],
+        [
+          "Mussels In Tomato Sauce (quick and easy!)",
+          "Codfish Stew with Tomato and Greens",
+          "Chicken with Peas Stew (Kotopoulo Me Araka)",
+          "Greek Mushroom Stew (Mushroom Stifado)",
+          "Shrimp Orzotto (Saucy, Creamy Shrimp Orzo)",
+          "Chickpea Spinach Soup"
+        ],
+        [
+          "Appetizers & Sides",
+          "Dips & Sauces",
+          "Pies & Breads",
+          "Main Dishes",
+          "Soups & Stews",
+          "Popular Greek Food"
+        ],
+        [
+          "Greek Pork Stew with Leeks, Egg & Lemon",
+          "Easy Meatball Soup With Rice (Youvarlakia Avgolemono)",
+          "Beef Stifado (Greek beef onion stew)",
+          "Greek Beef Stew In Tomato Sauce (Kokkinisto)"
+        ],
+        [
+          "Easy Baklava Cheesecake Recipe",
+          "Greek Baklava Recipe",
+          "Honey Lemon Cake (with filo and yogurt)",
+          "Orange Semolina Cake (with yogurt)"
+        ],
+        [
+          "Crustless Pumpkin Pie with Feta (Batzina)",
+          "Puff Pastry Spinach and Feta Pie (Spanakopita)",
+          "Crustless Cheese Pie (with Feta and Yogurt)",
+          "Traditional Spanakopita Recipe (with homemade phyllo)"
+        ]
+      ],
+      "total_parrafos": 4,
+      "total_palabras": 108
+    },
+    {
+      "url": "https://sweetsavoryandsteph.com/category/cuisine/greek-recipes",
+      "titulo": "Greek Recipes - Healthier Greek Recipes - Sweet Savory and Steph",
+      "descripcion": "Check out the most recent Greek recipes from Sweet Savory and Steph . Lightened-up Greek recipes can easily be made at home without sacrificing flavor.",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "Greek Recipes"
+        ],
+        "h2": [],
+        "h3": [
+          "green3: Just Launched"
+        ]
+      },
+      "parrafos": [
+        "Sweet Savory & Steph's exclusive line of daily greens. Formulated with superfoods, powered by mushrooms, and made without fake sugars.",
+        "Healthier Greek recipes can easily be made at home without sacrificing flavor. From the warmth of coriander, to the vibrant dill, to the savory garlic and onion, it's hard to get bored of these Greek dishes for lunch or dinner.",
+        "Some of my favorites Greek recipes are my Healthy Greek Sheet Pan Chicken and Vegetables, Greek Mini Beef Sliders, and Greek Turkey Burgers with Cucumber Salad and Yogurt Sauce."
+      ],
+      "listas": [
+        [
+          "Skip to primary navigation",
+          "Skip to main content",
+          "Skip to primary sidebar"
+        ]
+      ],
+      "total_parrafos": 3,
+      "total_palabras": 89
+    },
+    {
+      "url": "https://www.forksoverknives.com/recipes/vegan-menus-collections/easy-greek-recipes-made-plant-based",
+      "titulo": "A Taste of Greece: 15 Easy Greek Recipes Made Plant-Based - Forks Over Knives",
+      "descripcion": "Discover easy Greek recipes with a plant-based twist—fresh, oil-free, and full of flavor. From tzatziki to moussaka, try one today!",
+      "autor": "Lisa Esile, MS",
+      "fecha": "2025-07-24T09:12:59-04:00",
+      "idioma": "en",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "A Taste of Greece: 15 Easy Greek Recipes Made Plant-Based"
+        ],
+        "h2": [
+          "Greek Stuffed Mini Peppers",
+          "Skordalia (Greek Potato Garlic Dip)",
+          "Greek Salad with Air-Fryer Falafel",
+          "Easy Homemade Pita Bread",
+          "Greek Salad with Sun-Dried Tomato Tofu Feta",
+          "Baked Falafel with Vegan Tzatziki Sauce",
+          "Greek-Style Stuffed Tomatoes",
+          "Mediterranean Pasta Bake with Mushrooms and Eggplant",
+          "Gigantes Plaki: Greek Lima Beans with Stewed Tomatoes",
+          "Greek Salad Board",
+          "Mediterranean Green Beans and Potato Toss",
+          "Greek-Style Grilled Eggplant-Steak Supper",
+          "Vegan Pastitsio with Lentils (Greek Lasagna)",
+          "Vegan Moussaka",
+          "Roasted Eggplant Gyros with Watermelon Rind Pickles",
+          "Comments (0)",
+          "Lisa Esile, MS",
+          "MORE FROM FORKS OVER KNIVES",
+          "Join our mailing list"
+        ],
+        "h3": [
+          "10-Minute Tofu Scramble",
+          "Smoky Sweet Potato Fries with Dipping Sauce",
+          "Jammy Blueberry Quinoa Pancakes",
+          "10-Minute Tofu Scramble",
+          "Smoky Sweet Potato Fries with Dipping Sauce",
+          "Jammy Blueberry Quinoa Pancakes"
+        ]
+      },
+      "parrafos": [
+        "Save 42% with the Forks Meal Planner annual plan! SHOP NOW",
+        "The sun-soaked shores of Greece have long inspired meals full of fresh produce and vibrant flavors. This collection of healthy vegan takes on easy Greek recipes features whole foods such as legumes, grains, fresh vegetables, and aromatic fresh herbs, delivering all the flavor without added oil, dairy, or highly processed ingredients. From light and creamy tzatziki sauce to homemade pita, gigantes plaki, pastitsio, skordalia, stuffed bell peppers, moussaka, and more, there's something here for both newcomers to Greek cuisine and seasoned cooks alike. Try one today!For more tasty recipe ideas from the region, check out this collection of Mediterranean recipes.",
+        "Your email address will not be published. Required fields are marked *",
+        "Get free recipes and the latest info on living a happy, healthy plant-based lifestyle.",
+        "By providing your email address, you consent to receive newsletter emails from Forks Over Knives. We value your privacy and will keep your email address safe. You may unsubscribe from our emails at any time."
+      ],
+      "listas": [
+        [
+          "GET STARTED",
+          "Health Topics",
+          "Shop",
+          "Recipes",
+          "Articles",
+          "Our Story"
+        ],
+        [
+          "Recipes",
+          "Vegan Menus & Collections"
+        ]
+      ],
+      "total_parrafos": 5,
+      "total_palabras": 172
+    },
+    {
+      "url": "https://www.hearthealthygreek.com",
+      "titulo": "Home - Heart Healthy Greek",
+      "descripcion": "",
+      "autor": "By Heart Healthy Greek |",
+      "fecha": "",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [
+          "Fresh & New"
+        ],
+        "h2": [
+          "Easy Short Ribs",
+          "Italian Wedding Soup",
+          "Easy Sausage Sheet Pan Dinner",
+          "Easy Gigantes Dip",
+          "Mediterranean Sunrise Squash",
+          "Grilled Halloumi Skewers",
+          "Mediterranean Artichoke Salad",
+          "Easy Summer Fruit Caprese Salad",
+          "Avocado, Cucumber, Tomato Salad With A Creamy Feta Dressing",
+          "Mediterranean Edamame Salad",
+          "Roasted Baby Eggplant With Tomato",
+          "Easy Steamed Cauliflower With Lemon Dressing",
+          "NEW RECIPES DELIVERED FRESH!",
+          "You have Successfully Subscribed!",
+          "Subscribe To Our Newsletter",
+          "You have Successfully Subscribed!"
+        ],
+        "h3": [
+          "WELCOME TO HEART HEALTHY GREEK!",
+          "Pin It on Pinterest"
+        ]
+      },
+      "parrafos": [
+        "A website dedicated to healthy eating and lifestyle choices inspired by our Greek heritage.",
+        "Join our mailing list to receive recipes delivered fresh to your inbox!",
+        "Join our mailing list to receive the latest recipes and updates direct to your e-mail box."
+      ],
+      "listas": [
+        [
+          "Easy Short Ribs",
+          "Italian Wedding Soup",
+          "Easy Sausage sheet Pan dinner",
+          "Easy Gigantes Dip",
+          "Mediterranean Sunrise Squash",
+          "Grilled Halloumi Skewers"
+        ]
+      ],
+      "total_parrafos": 3,
+      "total_palabras": 42
+    },
+    {
+      "url": "https://marilenaskitchen.com/greek-recipes-for-game-day",
+      "titulo": "Ten Healthy Greek Recipes for Game Day - Marilena's Kitchen",
+      "descripcion": "Ten Healthy Greek Recipes for Game Day - delicious appetizers and finger foods that go beyond the usual chips and store-bought dips!",
+      "autor": "Marilena Leavitt",
+      "fecha": "2026-02-06T04:45:38+00:00",
+      "idioma": "en-US",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [
+          "Reader Interactions"
+        ],
+        "h3": [
+          "Ten Healthy Greek Recipes for Game Day",
+          "THANK YOU FOR READING AND FOLLOWING ALONG!",
+          "Share this:",
+          "Like this:",
+          "Related",
+          "Leave a Reply Cancel reply"
+        ]
+      },
+      "parrafos": [
+        "Even though I am clearly not a big football fan, this Sunday’s Super Bowl is always a great excuse to whip up some favorite finger food and crowd pleasing appetizers! No matter how small or large your gathering is this year, it is always a good idea to be prepared with a variety of food so everyone can find something they like!",
+        "These healthy Greek recipes for game day go beyond the usual chips and store-bought dips: they include a couple of crispy filo appetizers, three classic Greek spreads, two easy no-knead skillet breads, and a favorite seafood appetizer–all delicious and perfect for making ahead of time.",
+        "These games are known to go on for some time, so make sure you have enough of these spreads, finger foods and tasty nibbles to last the night! I am sure that you will want to try these Greek appetizers even beyond this Sunday!",
+        "1. Spinach & Feta Filo Triangles (spanakopitakia)",
+        "2. Classic Greek yogurt & cucumber spread (tzatziki)",
+        "4. No-knead Greek Olive Bread (eliopsomo)",
+        "5. Santorini yellow split peas spread (fava)",
+        "6. Filo-Wrapped Feta Bites with Sesame Seeds",
+        "7. Greek Garlic-Potato Spread (skordalia)",
+        "8. Greek Carrot Breadsticks with Sesame Seeds (kritsinia)",
+        "9. Greek Shrimp Saganaki with Feta Cheese",
+        "10. Easy Greek Feta Cheese Skillet Bread (tiropsomo)",
+        "If you are new here: You can subscribe to Marilena’s Kitchen to have every new post delivered right to your inbox",
+        "Your email address will not be published. Required fields are marked *",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "This site uses Akismet to reduce spam. Learn how your comment data is processed."
+      ],
+      "listas": [
+        [
+          "Skip to primary navigation",
+          "Skip to main content",
+          "Skip to primary sidebar"
+        ],
+        [
+          "Share on Pinterest (Opens in new window) Pinterest",
+          "Share on X (Opens in new window) X",
+          "Share on Facebook (Opens in new window) Facebook",
+          "Share on Tumblr (Opens in new window) Tumblr",
+          "Email a link to a friend (Opens in new window) Email",
+          "Print (Opens in new window) Print"
+        ]
+      ],
+      "total_parrafos": 16,
+      "total_palabras": 276
+    },
+    {
+      "url": "https://www.reddit.com/r/greekfood/comments/1nu94bk/need_help_learning_easy_and_healthy_greek_recipes",
+      "titulo": "Reddit - Please wait for verification",
+      "descripcion": "",
+      "autor": "",
+      "fecha": "",
+      "idioma": "en",
+      "keywords": "",
+      "estructura": {
+        "h1": [],
+        "h2": [],
+        "h3": []
+      },
+      "parrafos": [],
+      "listas": [],
+      "total_parrafos": 0,
+      "total_palabras": 1
+    }
+  ]
+}

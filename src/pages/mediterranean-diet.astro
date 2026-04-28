@@ -1,0 +1,438 @@
+---
+import Layout from '../layouts/Layout.astro';
+import MediterraneanArticlesGrid from '../components/mediterranean-articles-grid.astro';
+
+const heroImage = "/images/mediterranean-diet.png";
+---
+
+<Layout 
+  title="Mediterranean Diet - The Complete Beginner's Guide to Healthy Living"
+  description="Learn everything about the Mediterranean diet. A complete guide to healthy eating, meal planning, and long-term wellness."
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Mediterranean Diet" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Mediterranean Diet</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        The Complete Beginner's Guide to Healthy Living
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>For many people, the idea of eating healthier feels complicated. There are endless diets, conflicting advice, and strict rules that seem impossible to maintain. That confusion often leads to frustration, especially when results don't last.</p>
+        
+        <p>The Mediterranean diet offers a different experience.</p>
+        
+        <p>Instead of focusing on restriction or short-term results, it encourages a balanced way of eating built around real food, simple preparation methods, and long-term habits. This approach didn't start in laboratories or diet programs—it developed naturally across generations in countries surrounding the Mediterranean Sea.</p>
+        
+        <p>What makes this eating style unique is not a single food or rule, but a pattern of daily choices that support both physical health and overall well-being.</p>
+        
+        <p>This guide brings together everything you need to understand how the Mediterranean diet works, what foods define it, and how to begin applying it in a realistic way. Whether you're looking to improve energy, manage weight, or simply eat better, this resource provides a clear foundation you can build on.</p>
+        
+        <hr />
+        
+        <h2>What Is the Mediterranean Diet?</h2>
+        
+        <p>The Mediterranean diet is not a strict diet in the traditional sense. It's a way of eating inspired by the traditional food habits of regions such as Greece, southern Italy, and coastal Spain.</p>
+        
+        <p>These cultures relied heavily on locally grown vegetables, seasonal fruits, legumes, grains, and olive oil. Meals were prepared at home using simple ingredients, and food was treated as something to be enjoyed rather than rushed.</p>
+        
+        <p>Over time, researchers began studying populations in Mediterranean regions and noticed patterns of better heart health, longer lifespans, and lower rates of certain chronic diseases. These observations led to increased global interest in Mediterranean-style eating.</p>
+        
+        <p>What makes this approach sustainable is its flexibility. It allows room for personal preferences, cultural adaptations, and seasonal ingredients.</p>
+        
+        <p>If you're new to this eating style, exploring a structured <a href="/mediterranean-diet/mediterranean-diet-food-list">Mediterranean diet food list</a> can help you understand which ingredients form the foundation of daily meals.</p>
+        
+        <hr />
+        
+        <h2>Core Principles of Mediterranean Eating</h2>
+        
+        <p>Understanding the principles behind the Mediterranean diet makes it easier to apply consistently.</p>
+        
+        <p>Rather than memorizing recipes, focus on how meals are structured.</p>
+        
+        <h3>Meals Start With Vegetables</h3>
+        
+        <p>Vegetables are not treated as side dishes—they are central to most meals.</p>
+        
+        <p>Tomatoes, eggplant, zucchini, leafy greens, peppers, and onions appear frequently because they add color, texture, and nutrients without making meals heavy.</p>
+        
+        <p>When vegetables become the base of meals, overall balance improves naturally.</p>
+        
+        <h3>Healthy Fats Replace Processed Oils</h3>
+        
+        <p>Fat plays an important role in Mediterranean cooking, but the type of fat matters.</p>
+        
+        <p>Olive oil is widely used for cooking, dressing salads, and finishing dishes. It adds richness while supporting heart health when used in moderate amounts.</p>
+        
+        <p>Other sources of beneficial fats include nuts, seeds, and olives.</p>
+        
+        <h3>Whole Foods Take Priority</h3>
+        
+        <p>Processed foods are rarely central to Mediterranean meals.</p>
+        
+        <p>Instead, the focus remains on:</p>
+        
+        <ul>
+          <li>Fresh ingredients</li>
+          <li>Simple preparation</li>
+          <li>Natural flavors</li>
+        </ul>
+        
+        <p>Whole grains such as brown rice, oats, and barley provide steady energy and help prevent sudden hunger.</p>
+        
+        <h3>Protein Is Used Thoughtfully</h3>
+        
+        <p>Mediterranean meals often include protein, but not always in large quantities.</p>
+        
+        <p>Fish and seafood are commonly eaten several times per week. Poultry and eggs appear in moderate amounts, while red meat is consumed less frequently.</p>
+        
+        <p>Plant-based proteins such as beans and lentils play an important role.</p>
+        
+        <p>These ingredients help create satisfying meals without overwhelming the plate.</p>
+        
+        <h3>Meals Are Enjoyed, Not Rushed</h3>
+        
+        <p>Food is not only about nutrition—it's also about experience.</p>
+        
+        <p>Mediterranean cultures often treat meals as moments of connection. Eating slowly allows the body to recognize fullness and improves digestion.</p>
+        
+        <p>This habit alone can change how people interact with food.</p>
+        
+        <hr />
+        
+        <h2>Foods That Define the Mediterranean Diet</h2>
+        
+        <p>The Mediterranean diet is built from recognizable ingredients that are widely available in most grocery stores.</p>
+        
+        <p>If you're building your kitchen from scratch, using a structured <a href="/mediterranean-diet/mediterranean-diet-shopping-list">Mediterranean diet shopping list</a> makes the process easier and more organized.</p>
+        
+        <p>Below are the key food groups that shape daily meals.</p>
+        
+        <h3>Vegetables and Fruits</h3>
+        
+        <p>These are the most visible elements of Mediterranean meals.</p>
+        
+        <p>Vegetables commonly used include:</p>
+        
+        <ul>
+          <li>Tomatoes</li>
+          <li>Zucchini</li>
+          <li>Eggplant</li>
+          <li>Spinach</li>
+          <li>Bell peppers</li>
+          <li>Onions</li>
+          <li>Garlic</li>
+        </ul>
+        
+        <p>Fruits such as oranges, grapes, apples, and berries are often eaten as snacks or desserts.</p>
+        
+        <p>Their natural sweetness reduces reliance on processed sugar.</p>
+        
+        <h3>Whole Grains</h3>
+        
+        <p>Whole grains provide structure to many meals.</p>
+        
+        <p>Popular options include:</p>
+        
+        <ul>
+          <li>Brown rice</li>
+          <li>Quinoa</li>
+          <li>Oats</li>
+          <li>Whole wheat pasta</li>
+          <li>Barley</li>
+          <li>Farro</li>
+        </ul>
+        
+        <p>These grains digest more slowly than refined alternatives, helping maintain steady energy levels.</p>
+        
+        <h3>Legumes and Beans</h3>
+        
+        <p>Legumes are one of the most affordable and versatile ingredients in Mediterranean cooking.</p>
+        
+        <p>Common choices include:</p>
+        
+        <ul>
+          <li>Lentils</li>
+          <li>Chickpeas</li>
+          <li>Cannellini beans</li>
+          <li>Black beans</li>
+        </ul>
+        
+        <p>They add both protein and fiber, making meals more filling.</p>
+        
+        <h3>Fish and Seafood</h3>
+        
+        <p>Seafood plays a major role in Mediterranean-style eating.</p>
+        
+        <p>Fish such as salmon, sardines, tuna, and mackerel are valued for their nutrient content and versatility.</p>
+        
+        <p>Regular seafood consumption supports balanced nutrition.</p>
+        
+        <h3>Dairy in Moderation</h3>
+        
+        <p>Dairy products appear in smaller portions compared to some other diets.</p>
+        
+        <p>Greek yogurt and cheeses such as feta are common choices.</p>
+        
+        <p>These foods add flavor and protein without dominating meals.</p>
+        
+        <hr />
+        
+        <h2>Foods to Limit, Not Eliminate</h2>
+        
+        <p>Mediterranean eating does not require strict elimination of foods, but some items are naturally reduced.</p>
+        
+        <p>Understanding moderation helps maintain flexibility.</p>
+        
+        <p>Foods typically limited include:</p>
+        
+        <ul>
+          <li>Highly processed snacks</li>
+          <li>Sugary beverages</li>
+          <li>Refined white bread</li>
+          <li>Processed meats</li>
+          <li>Excessive added sugars</li>
+        </ul>
+        
+        <p>Learning which foods to limit is just as important as knowing what to include.</p>
+        
+        <hr />
+        
+        <h2>Health Benefits Associated With Mediterranean Eating</h2>
+        
+        <p>Many people are drawn to the Mediterranean diet because of its long-term health benefits.</p>
+        
+        <p>These benefits do not come from a single ingredient but from the overall pattern of eating.</p>
+        
+        <p>Consistent Mediterranean-style meals are often associated with:</p>
+        
+        <ul>
+          <li>Improved heart health</li>
+          <li>Better weight management</li>
+          <li>Stable energy levels</li>
+          <li>Enhanced digestion</li>
+          <li>Long-term metabolic balance</li>
+        </ul>
+        
+        <p>If you're interested in deeper insights, reviewing the full <a href="/mediterranean-diet/mediterranean-diet-benefits">Mediterranean diet benefits overview</a> can help explain how these improvements occur over time.</p>
+        
+        <hr />
+        
+        <h2>A Typical Day on the Mediterranean Diet</h2>
+        
+        <p>Understanding how meals fit into a normal day makes the diet feel more approachable.</p>
+        
+        <p>Below is an example of how Mediterranean-style eating may look in daily life.</p>
+        
+        <h3>Morning Meal</h3>
+        
+        <p>Breakfast often includes yogurt, fruit, nuts, or whole grains.</p>
+        
+        <p>These ingredients provide steady energy without feeling heavy.</p>
+        
+        <p>If you're looking for practical ideas, reviewing a collection of <a href="/mediterranean-diet/mediterranean-diet-breakfast-ideas">Mediterranean diet breakfast ideas</a> can help you build consistent morning routines.</p>
+        
+        <h3>Midday Meal</h3>
+        
+        <p>Lunch usually centers around vegetables, legumes, and healthy fats.</p>
+        
+        <p>Meals such as grain bowls, salads, or wraps provide sustained energy throughout the afternoon.</p>
+        
+        <p>For inspiration, exploring <a href="/mediterranean-diet/mediterranean-diet-lunch-ideas">Mediterranean diet lunch ideas</a> can offer flexible options for workdays or home meals.</p>
+        
+        <h3>Evening Meal</h3>
+        
+        <p>Dinner often features vegetables, fish, or poultry with whole grains.</p>
+        
+        <p>Meals are satisfying but rarely excessive.</p>
+        
+        <p>Balanced evening options can be found through curated <a href="/mediterranean-diet/mediterranean-diet-dinner-ideas">Mediterranean diet dinner ideas</a>.</p>
+        
+        <h3>Between Meals</h3>
+        
+        <p>Snacks help maintain steady energy levels when chosen wisely.</p>
+        
+        <p>Common choices include fruit, yogurt, nuts, or hummus.</p>
+        
+        <p>A variety of <a href="/mediterranean-diet/mediterranean-diet-snacks">Mediterranean diet snacks</a> can make healthy snacking feel natural rather than forced.</p>
+        
+        <hr />
+        
+        <h2>How to Start the Mediterranean Diet Without Feeling Overwhelmed</h2>
+        
+        <p>Starting a new way of eating doesn't require dramatic changes.</p>
+        
+        <p>Gradual adjustments tend to be more sustainable.</p>
+        
+        <p>Simple steps include:</p>
+        
+        <ul>
+          <li>Replacing butter with olive oil</li>
+          <li>Adding vegetables to each meal</li>
+          <li>Choosing whole grains instead of refined ones</li>
+          <li>Eating fish more frequently</li>
+          <li>Keeping fresh ingredients available</li>
+        </ul>
+        
+        <p>These small changes create momentum over time.</p>
+        
+        <p>For those seeking structure, a realistic <a href="/mediterranean-diet/mediterranean-diet-meal-plan">Mediterranean diet meal plan</a> can provide helpful guidance.</p>
+        
+        <hr />
+        
+        <h2>Common Mistakes Beginners Make</h2>
+        
+        <p>Even healthy diets can feel difficult when expectations are unrealistic.</p>
+        
+        <p>Many beginners encounter similar challenges.</p>
+        
+        <h3>Trying to Change Everything at Once</h3>
+        
+        <p>Large changes often lead to frustration.</p>
+        
+        <p>It's more effective to introduce one new habit at a time.</p>
+        
+        <h3>Relying Too Much on Processed Alternatives</h3>
+        
+        <p>Some packaged foods claim to be Mediterranean-inspired but contain unnecessary additives.</p>
+        
+        <p>Cooking with fresh ingredients leads to better results.</p>
+        
+        <h3>Ignoring Portion Awareness</h3>
+        
+        <p>Even healthy foods can become excessive if portions are too large.</p>
+        
+        <p>Mindful eating improves balance.</p>
+        
+        <hr />
+        
+        <h2>Who Benefits Most From the Mediterranean Diet</h2>
+        
+        <p>This eating pattern works well for many types of individuals.</p>
+        
+        <p>It is particularly helpful for:</p>
+        
+        <ul>
+          <li>People seeking long-term lifestyle changes</li>
+          <li>Families wanting healthier meal routines</li>
+          <li>Adults managing energy fluctuations</li>
+          <li>Individuals interested in balanced nutrition</li>
+          <li>Those looking for sustainable weight management</li>
+        </ul>
+        
+        <p>For individuals focused specifically on weight goals, exploring <a href="/mediterranean-diet/mediterranean-diet-for-weight-loss">Mediterranean diet for weight loss</a> strategies can provide additional clarity.</p>
+        
+        <hr />
+        
+        <h2>Why the Mediterranean Diet Works Long Term</h2>
+        
+        <p>Many diets fail because they rely on rigid rules.</p>
+        
+        <p>The Mediterranean diet succeeds because it encourages habits rather than restrictions.</p>
+        
+        <p>These habits include:</p>
+        
+        <ul>
+          <li>Cooking more meals at home</li>
+          <li>Choosing seasonal ingredients</li>
+          <li>Eating slowly</li>
+          <li>Prioritizing variety</li>
+        </ul>
+        
+        <p>Over time, these behaviors shape a healthier relationship with food.</p>
+        
+        <hr />
+        
+        <h2>Mediterranean Lifestyle Habits Beyond Food</h2>
+        
+        <p>Food is only one part of the Mediterranean lifestyle.</p>
+        
+        <p>Physical activity, rest, and social interaction also contribute to long-term well-being.</p>
+        
+        <ul>
+          <li>Walking regularly</li>
+          <li>Spending time outdoors</li>
+          <li>Sharing meals with others</li>
+          <li>Maintaining consistent sleep routines</li>
+        </ul>
+        
+        <p>These elements support overall balance.</p>
+        
+        <hr />
+        
+        <h2>Building Your Mediterranean Kitchen</h2>
+        
+        <p>Success often begins with preparation.</p>
+        
+        <p>Stocking your kitchen with essential ingredients reduces reliance on convenience foods.</p>
+        
+        <p>Helpful items include:</p>
+        
+        <ul>
+          <li>Olive oil</li>
+          <li>Whole grains</li>
+          <li>Legumes</li>
+          <li>Fresh vegetables</li>
+          <li>Herbs and spices</li>
+        </ul>
+        
+        <p>Using a detailed <a href="/mediterranean-diet/mediterranean-diet-shopping-list">Mediterranean diet shopping list</a> simplifies the process of building a well-stocked kitchen.</p>
+        
+        <hr />
+        
+        <h2>Frequently Asked Questions About the Mediterranean Diet</h2>
+        
+        <h3>Is the Mediterranean diet expensive?</h3>
+        
+        <p>Not necessarily.</p>
+        
+        <p>Many core ingredients—such as beans, grains, and seasonal vegetables—are affordable.</p>
+        
+        <p>Planning meals carefully helps control costs.</p>
+        
+        <h3>Can beginners follow this diet easily?</h3>
+        
+        <p>Yes.</p>
+        
+        <p>Starting with small changes makes the transition manageable.</p>
+        
+        <p>Learning basic recipes builds confidence.</p>
+        
+        <h3>Is it suitable for families?</h3>
+        
+        <p>Absolutely.</p>
+        
+        <p>Many Mediterranean meals are adaptable to different tastes and preferences.</p>
+        
+        <p>Shared meals often become easier to manage.</p>
+        
+        <hr />
+        
+        <h2>Final Thoughts</h2>
+        
+        <p>The Mediterranean diet is not built on strict limitations or complicated formulas. Instead, it encourages simple habits that gradually improve how people eat and feel.</p>
+        
+        <p>By focusing on whole foods, balanced meals, and mindful preparation, this way of eating becomes more than a temporary diet—it becomes a sustainable lifestyle.</p>
+        
+        <p>Over time, small daily choices begin to shape lasting results. Meals feel more satisfying, energy becomes more stable, and healthy routines become easier to maintain.</p>
+        
+        <p>This guide provides the foundation. From here, exploring specific topics—such as meal planning, recipes, and daily food choices—can help deepen your understanding and make Mediterranean-style eating feel natural in everyday life.</p>
+        
+        <p>For practical recipe ideas, visit our <a href="/mediterranean-diet/mediterranean-diet-recipes">Mediterranean diet recipes</a> collection.</p>
+      </div>
+    </div>
+  </div>
+
+  <MediterraneanArticlesGrid maxCards={15} />
+</Layout>

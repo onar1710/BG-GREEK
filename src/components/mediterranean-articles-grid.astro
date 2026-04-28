@@ -1,0 +1,108 @@
+---
+const articles = [
+  {
+    title: "Mediterranean Diet Food List",
+    description: "Complete guide to foods you can eat every day on the Mediterranean diet.",
+    imageBase: "/images/mediterranean-food-list",
+    url: "/mediterranean-diet/mediterranean-diet-food-list"
+  },
+  {
+    title: "Mediterranean Diet Meal Plan",
+    description: "A simple 7-day Mediterranean diet meal plan you can actually follow.",
+    imageBase: "/images/mediterranean-meal-plan",
+    url: "/mediterranean-diet/mediterranean-diet-meal-plan"
+  },
+  {
+    title: "Mediterranean Diet Recipes",
+    description: "Simple and delicious Mediterranean diet recipes for breakfast, lunch, and dinner.",
+    imageBase: "/images/mediterranean-recipes",
+    url: "/mediterranean-diet/mediterranean-diet-recipes"
+  },
+  {
+    title: "Benefits of the Mediterranean Diet",
+    description: "Discover the proven health benefits of the Mediterranean diet for long-term wellness.",
+    imageBase: "/images/mediterranean-benefits",
+    url: "/mediterranean-diet/mediterranean-diet-benefits"
+  },
+  {
+    title: "Mediterranean Diet for Weight Loss",
+    description: "A realistic approach to weight management with the Mediterranean diet.",
+    imageBase: "/images/mediterranean-weight-loss",
+    url: "/mediterranean-diet/mediterranean-diet-for-weight-loss"
+  },
+  {
+    title: "Mediterranean Diet Breakfast Ideas",
+    description: "Simple and balanced Mediterranean breakfast ideas for busy mornings.",
+    imageBase: "/images/mediterranean-breakfast",
+    url: "/mediterranean-diet/mediterranean-diet-breakfast-ideas"
+  },
+  {
+    title: "Mediterranean Diet Lunch Ideas",
+    description: "Practical Mediterranean lunch ideas for busy days at work or school.",
+    imageBase: "/images/mediterranean-lunch",
+    url: "/mediterranean-diet/mediterranean-diet-lunch-ideas"
+  },
+  {
+    title: "Mediterranean Diet Dinner Ideas",
+    description: "Light and healthy Mediterranean dinner ideas for busy weeknights.",
+    imageBase: "/images/mediterranean-dinner",
+    url: "/mediterranean-diet/mediterranean-diet-dinner-ideas"
+  },
+  {
+    title: "Mediterranean Diet Shopping List",
+    description: "Complete shopping list for preparing healthy Mediterranean meals.",
+    imageBase: "/images/mediterranean-shopping",
+    url: "/mediterranean-diet/mediterranean-diet-shopping-list"
+  },
+  {
+    title: "Mediterranean Diet Snacks",
+    description: "Smart Mediterranean snack ideas to keep you full and energized.",
+    imageBase: "/images/mediterranean-snacks",
+    url: "/mediterranean-diet/mediterranean-diet-snacks"
+  }
+];
+
+interface Props {
+  maxCards?: number;
+}
+
+const { maxCards = 15 } = Astro.props;
+
+const displayArticles = articles.slice(0, maxCards);
+
+// Helper function to get image with fallback
+const getImage = (base: string) => {
+  return `${base}.png`;
+};
+---
+
+<section class="bg-gray-50 py-16 mt-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Explore Mediterranean Diet Articles</h2>
+    
+    <div class="grid md:grid-cols-3 gap-8">
+      {displayArticles.map(article => (
+        <a href={article.url} class="group">
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+            <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 relative overflow-hidden">
+              <img 
+                src={getImage(article.imageBase)} 
+                alt={article.title}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3 text-gray-800 group-hover:text-blue-600 transition-colors">
+                {article.title}
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed">
+                {article.description}
+              </p>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

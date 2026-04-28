@@ -1,0 +1,25 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-blue-900 text-white pt-8 pb-8">
+  <div class="container mx-auto px-4">
+    <!-- Legal Links -->
+    <div class="flex flex-col md:flex-row justify-center items-center text-sm text-blue-400">
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+        <a href="/about" class="hover:text-white transition-colors">About Us</a>
+        <a href="/contact" class="hover:text-white transition-colors">Contact</a>
+        <a href="/privacy" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="/cookies" class="hover:text-white transition-colors">Cookies</a>
+        <a href="/terms" class="hover:text-white transition-colors">Terms of Service</a>
+        <a href="/disclaimer" class="hover:text-white transition-colors">Disclaimer</a>
+        <a href="/affiliate-disclosure" class="hover:text-white transition-colors">Affiliate Disclosure</a>
+      </nav>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-6 pt-6 border-t border-blue-800 text-center text-xs text-blue-500/60 tracking-wide">
+      <p>&copy; {currentYear} BG GREEK Editorial. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,523 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-vegetarian-pastitsio.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Greek Vegetarian Pastitsio",
+    "description": "Three authentic approaches to Greek vegetarian pastitsio — mushroom-lentil, spinach-feta, and leek-cheese — each with a step-by-step guide, protein analysis, and troubleshooting tips.",
+    "image": "/images/greek-vegetarian-pastitsio.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT45M",
+    "cookTime": "PT1H",
+    "totalTime": "PT1H45M",
+    "recipeYield": "8-10 servings",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "vegetarian pastitsio, greek vegetarian pastitsio, vegetarian greek recipes, spinach feta pastitsio, mushroom pastitsio, greek pasta bake",
+    "recipeIngredient": [
+      "1 lb (450g) bucatini or penne pasta",
+      "3 tablespoons olive oil",
+      "1 large onion, finely diced",
+      "4 cloves garlic, minced",
+      "8 oz (225g) cremini mushrooms, finely chopped",
+      "1 cup cooked green or brown lentils",
+      "1 can (14 oz) crushed tomatoes",
+      "2 tablespoons tomato paste",
+      "1/2 cup dry red wine",
+      "1 teaspoon ground cinnamon",
+      "1/2 teaspoon ground nutmeg",
+      "1/2 teaspoon dried oregano",
+      "Salt and black pepper to taste",
+      "For the béchamel: 4 tablespoons olive oil",
+      "1/4 cup all-purpose flour",
+      "3 cups whole milk",
+      "2 egg yolks",
+      "1/4 teaspoon ground nutmeg",
+      "1/2 cup grated kefalotyri or parmesan cheese",
+      "Salt to taste",
+      "For the spinach-feta filling: 1.5 lbs fresh spinach",
+      "200g feta cheese, crumbled",
+      "1/4 cup fresh dill, chopped",
+      "1/2 cup scallions, sliced"
+    ],
+    "recipeInstruction": [
+      "Preheat oven to 375°F (190°C). Cook pasta to just under al dente, about 2 minutes less than package directions. Drain and toss with a drizzle of olive oil.",
+      "Heat olive oil in a large skillet. Sauté onion until translucent, about 8 minutes. Add garlic and cook 1 minute.",
+      "Add mushrooms and cook until browned and liquid evaporates, about 8-10 minutes. Stir in tomato paste and cook 2 minutes.",
+      "Pour in wine, scrape the fond, then add crushed tomatoes, lentils, cinnamon, nutmeg, oregano, salt, and pepper. Simmer 20 minutes until thick.",
+      "Make béchamel: heat olive oil, whisk in flour, cook 2 minutes. Gradually add milk, whisking constantly. Cook until thick. Remove from heat, stir in egg yolks, nutmeg, and half the cheese.",
+      "Layer half the pasta in a 9x13 dish. Spread all the filling. Top with remaining pasta. Pour béchamel evenly over top. Sprinkle remaining cheese.",
+      "Bake 40-45 minutes until golden and bubbling. Rest 30-45 minutes before slicing for clean cuts."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "380 calories",
+      "proteinContent": "18g protein",
+      "fiberContent": "6g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is vegetarian pastitsio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vegetarian pastitsio is a Greek layered pasta bake that replaces the traditional meat filling with plant-based ingredients such as mushrooms, lentils, spinach, or cheese. It retains the signature structure of pastitsio: a pasta base, a flavorful filling, and a golden béchamel top layer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best filling for vegetarian pastitsio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mushroom and lentil is the most versatile filling, delivering umami depth and hearty texture similar to the meat original. Spinach and feta offers a lighter, tangier alternative inspired by spanakopita. The best choice depends on preference and dietary restrictions — the mushroom-lentil version is also vegan-adaptable."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can pastitsio be made without eggs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Greek béchamel traditionally uses eggs, but you can omit them entirely. The sauce will be slightly less custard-like but still sets properly when baked. For a vegan version, replace the béchamel entirely with a cashew cream or oat milk-based sauce."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you keep vegetarian pastitsio from falling apart?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most important step is resting the baked dish for at least 30 to 45 minutes before slicing. Cutting too early causes the layers to slide apart. Using pasta that is slightly undercooked prevents a mushy base, and ensuring the filling is thick (not watery) keeps the structure intact."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What pasta is traditional for pastitsio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bucatini is the traditional pasta for pastitsio in Greece, though penne and ziti are common regional alternatives. The key is to use a tubular shape that holds the béchamel and creates distinct layers. Always undercook the pasta by about 2 minutes before baking, as it continues cooking in the oven."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Vegetarian Pastitsio: The Complete Guide With 3 Authentic Fillings"
+  description="Master Greek vegetarian pastitsio with three authentic approaches: mushroom-lentil, spinach-feta, and leek-cheese. Includes protein guide, bechamel tips, troubleshooting, and make-ahead instructions."
+  keywords={["vegetarian pastitsio", "greek vegetarian pastitsio", "vegetarian greek recipes", "best vegetarian greek recipes", "spinach feta pastitsio", "greek pasta bake"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Greek vegetarian pastitsio with golden béchamel and three distinct layers"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Vegetarian · Greek · Comfort Food</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Vegetarian Pastitsio</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">Three authentic ways to build Greece's most layered comfort dish — without meat</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <div id="intro" class="bg-emerald-50 border-l-4 border-emerald-800 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-emerald-900 leading-relaxed"><strong>Pastitsio is Greece's answer to lasagna</strong> — and it was never entirely dependent on meat to begin with. The dish's architecture (tubular pasta, rich filling, béchamel crown) is so structurally sound that the filling can change completely while the identity of the dish remains intact. What makes Greek <strong>vegetarian pastitsio</strong> different from a generic pasta bake is the same thing that makes all great Greek cooking different: restraint in technique, generosity in olive oil, and the quiet authority of warm spices — cinnamon, nutmeg, allspice — that signal this is unmistakably Greek. This guide covers three authentic filling approaches, each with a distinct character, so you can choose the version that fits your table.</p>
+        </div>
+
+        <h2 id="history">Why Vegetarian Pastitsio Is Not a Modern Adaptation</h2>
+        <p>There is a persistent myth that vegetarian versions of Greek classics are modern inventions — concessions to dietary trends. Pastitsio tells a different story.</p>
+        <p>Orthodox Christianity prescribes approximately <strong>180 fasting days per year</strong>, during which adherents abstain from meat, dairy, and eggs. These are not occasional holidays but extended periods — Great Lent alone lasts 40 days. Greek cooks did not simply stop eating during these periods. They developed an enormous repertoire of <em>nistisimo</em> (fasting-appropriate) dishes, many of which became as beloved as their meat-containing counterparts.</p>
+        <p>Pastitsio, while not traditionally a fasting dish in its canonical form (which uses eggs and dairy béchamel), belongs to the broader category of <strong>Greek layered bakes</strong> — a family that includes <a href="/greek-recipes/greek-vegan-moussaka">vegan moussaka</a>, <a href="/greek-recipes/greek-vegetarian-vegan-recipes">briam</a>, and various vegetable casseroles. The idea that a pasta bake needs meat to be complete would confuse generations of Greek village cooks who built entire meals from legumes, vegetables, and olive oil.</p>
+        <p>The three approaches in this guide draw directly from this tradition. The mushroom-lentil filling echoes the hearty <em>kokinisto</em> stews. The spinach-feta version mirrors <a href="/greek-recipes/greek-vegetarian-vegan-recipes">spanakopita</a> in a new format. The leek-and-cheese approach connects to the simple <em>prassopita</em> tradition of Greek leek pies. None of these are improvisations. They are translations.</p>
+
+        <hr />
+
+        <h2 id="three-fillings">Three Vegetarian Filling Approaches</h2>
+        <p>Each filling produces a different dish. Understanding what each one does — and doesn't do — helps you choose.</p>
+
+        <h3>Approach 1: Mushroom and Lentil (The Heartiest)</h3>
+        <p>This is the filling that comes closest to the satisfaction level of the traditional meat version. Finely chopped mushrooms provide <strong>umami depth and meaty texture</strong>. Cooked lentils add body, protein, and the starchy richness that makes each bite feel complete. Together, they create a filling that even dedicated meat-eaters accept without reservation.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Ingredients</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>3 tablespoons olive oil</li>
+            <li>1 large onion, finely diced</li>
+            <li>4 cloves garlic, minced</li>
+            <li>250g cremini mushrooms, finely chopped (not sliced)</li>
+            <li>150g shiitake mushrooms, finely chopped (optional, adds depth)</li>
+            <li>1 cup cooked green or brown lentils</li>
+            <li>1 can (400g) crushed tomatoes</li>
+            <li>2 tablespoons tomato paste</li>
+            <li>120ml dry red wine</li>
+            <li>1 teaspoon ground cinnamon</li>
+            <li>1/4 teaspoon ground cloves</li>
+            <li>1/2 teaspoon ground nutmeg</li>
+            <li>1 tablespoon soy sauce</li>
+            <li>Salt and black pepper</li>
+          </ul>
+        </div>
+
+        <p><strong>The technique matters:</strong> Chop the mushrooms finely — almost to a mince. You want them to integrate into the sauce, not appear as separate pieces. Cook them in a single layer in a hot pan without stirring for the first 4 minutes. This lets them brown rather than steam. Only after they develop color should you stir. The liquid they release must cook off completely before adding other ingredients.</p>
+        <p>Add the tomato paste directly to the browned mushrooms and cook for 2 minutes, stirring constantly. This caramelizes the paste and deepens the sauce color. Deglaze with wine, scraping the fond from the bottom of the pan. Add crushed tomatoes, lentils, and all spices. Simmer for a minimum of 20 minutes. The filling should be thick — when you draw a spoon through it, the trail should hold for 2-3 seconds. A watery filling will destroy the layers.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-emerald-100">
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Component</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Mushroom-Lentil</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Traditional Meat</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-emerald-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Protein per serving</td>
+                <td class="py-3 px-4 text-stone-600">~12g</td>
+                <td class="py-3 px-4 text-stone-600">~22g</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Umami sources</td>
+                <td class="py-3 px-4 text-stone-600">Mushrooms, soy sauce, tomato paste</td>
+                <td class="py-3 px-4 text-stone-600">Browned meat, fond</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Calories per serving</td>
+                <td class="py-3 px-4 text-stone-600">~350</td>
+                <td class="py-3 px-4 text-stone-600">~520</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Prep time</td>
+                <td class="py-3 px-4 text-stone-600">25 min</td>
+                <td class="py-3 px-4 text-stone-600">15 min</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Simmer time</td>
+                <td class="py-3 px-4 text-stone-600">20-25 min</td>
+                <td class="py-3 px-4 text-stone-600">30-40 min</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Approach 2: Spinach and Feta (The Classic Greek)</h3>
+        <p>This version replaces the meat sauce entirely with a spanakopita-inspired filling: wilted spinach, crumbled feta, scallions, dill, and a touch of cream cheese for binding. It produces a lighter, tangier pastitsio that feels distinctly Greek — as if <a href="/greek-recipes/greek-vegetarian-vegan-recipes">spanakopita</a> decided to become a pasta bake.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Ingredients</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>1.5 lbs fresh spinach, washed</li>
+            <li>3 tablespoons olive oil</li>
+            <li>5-6 scallions, thinly sliced</li>
+            <li>3 cloves garlic, minced</li>
+            <li>200g feta cheese, crumbled</li>
+            <li>60g cream cheese (optional, for binding)</li>
+            <li>1/4 cup fresh dill, chopped</li>
+            <li>Salt and pepper</li>
+          </ul>
+        </div>
+
+        <p><strong>The critical step is removing moisture.</strong> Spinach holds enormous amounts of water. If you skip the wilting and squeezing step, your pastitsio will be a watery disaster. Add spinach in batches to a hot pan — no oil needed at first — and cook over high heat until fully wilted, about 3 minutes per batch. Transfer to a colander and press firmly with a spoon. Then wrap in a clean kitchen towel and squeeze over the sink until no more liquid comes out. You should have about 2 cups of tightly packed, dry spinach.</p>
+        <p>Sauté scallions and garlic in olive oil until soft. Remove from heat, add the squeezed spinach, cream cheese (if using), dill, and most of the feta. Mix gently — you want pockets of feta, not a homogeneous paste. This filling does not go between pasta layers like the meat version. Instead, it sits as a <strong>distinct middle layer</strong>, creating a clear three-layer cross-section when sliced.</p>
+
+        <h3>Approach 3: Leek and Cheese (The Simplest)</h3>
+        <p>Inspired by <em>prassopita</em> — the traditional Greek leek pie — this filling uses slowly sweated leeks with gruyère or graviera cheese. It is the fastest to prepare and produces the most elegant, subtle flavor. The leeks become silky and almost sweet when cooked low and slow, while the cheese melts into the pasta layers to create a cohesive, gooey result.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Ingredients</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>3 tablespoons olive oil or butter</li>
+            <li>4 large leeks, cleaned and sliced into half-moons</li>
+            <li>2 cloves garlic, minced</li>
+            <li>200g gruyère or graviera cheese, grated</li>
+            <li>1/4 teaspoon ground nutmeg</li>
+            <li>1/4 cup fresh parsley, chopped</li>
+            <li>Salt and pepper</li>
+          </ul>
+        </div>
+
+        <p>Cook the leeks in olive oil over <strong>low heat for 20-25 minutes</strong>, stirring occasionally. They should become completely soft and translucent without taking on any color. High heat will brown them and create a bitter edge that fights the delicate flavor. Add garlic in the last 2 minutes. Season with nutmeg, salt, and pepper. The filling is ready when the leeks are jammy and all moisture has evaporated.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-emerald-100">
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Filling</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Flavor Profile</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Best For</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Difficulty</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-emerald-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Mushroom-Lentil</td>
+                <td class="py-3 px-4 text-stone-600">Hearty, umami-rich, warming spices</td>
+                <td class="py-3 px-4 text-stone-600">Dinner parties, skeptical omnivores</td>
+                <td class="py-3 px-4 text-stone-600">Medium</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Spinach-Feta</td>
+                <td class="py-3 px-4 text-stone-600">Tangy, fresh, herbaceous</td>
+                <td class="py-3 px-4 text-stone-600">Spring/summer, lighter meals</td>
+                <td class="py-3 px-4 text-stone-600">Easy-Medium</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Leek-Cheese</td>
+                <td class="py-3 px-4 text-stone-600">Subtle, sweet, elegant</td>
+                <td class="py-3 px-4 text-stone-600">Weeknights, elegant simplicity</td>
+                <td class="py-3 px-4 text-stone-600">Easy</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr />
+
+        <h2 id="bechamel">The Béchamel Layer: Greek-Style, Not French-Style</h2>
+        <p>Greek béchamel is not the French mother sauce. It contains <strong>eggs</strong> (or yolks), making it closer to a savory custard that sets during baking. This is what creates the golden, slightly firm top layer that distinguishes pastitsio from any other pasta bake.</p>
+        <p>The standard ratio: 4 tablespoons olive oil, 1/4 cup flour, 3 cups milk, 2 egg yolks, nutmeg, and grated cheese. Heat the oil, whisk in flour, and cook for 2 minutes to eliminate raw flour taste. Gradually add cold milk while whisking constantly. The mixture will thicken as it heats — keep whisking until it coats the back of a spoon. Remove from heat. Temper the egg yolks by whisking a small amount of hot sauce into them before adding them back to the pot (this prevents scrambling). Stir in nutmeg and half the grated cheese.</p>
+
+        <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-emerald-700 uppercase tracking-wider mb-2">Béchamel tips</p>
+          <ul class="text-sm text-emerald-900 space-y-2">
+            <li><strong>Keep it on the thinner side</strong> in the pot. It will thicken significantly during 40+ minutes of baking.</li>
+            <li><strong>Use kefalotyri or parmesan</strong> for the nutty, salty depth. Pecorino works in a pinch.</li>
+            <li><strong>A pinch of nutmeg is essential.</strong> It's the flavor that makes Greek béchamel taste Greek. Skimp and it becomes generic white sauce.</li>
+            <li><strong>If making vegan:</strong> Blend 1.5 cups soaked cashews with 1 cup oat milk, 3 tbsp nutritional yeast, and nutmeg. Pourable and bakeable, no roux needed.</li>
+          </ul>
+        </div>
+
+        <hr />
+
+        <h2 id="assembly">Assembly and Baking: Where Most Vegetarian Pastitsio Fails</h2>
+        <p>The layers matter. Get them right and you get clean, beautiful slices. Get them wrong and you get a pile of pasta with sauce.</p>
+
+        <div class="space-y-3 my-6 not-prose">
+          <div class="flex items-start gap-3 bg-emerald-50 rounded-lg p-4">
+            <span class="bg-emerald-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Bottom: pasta base</p>
+              <p class="text-sm text-stone-600">Spread half the undercooked pasta in the dish. Toss with a ladle of béchamel to prevent sticking. For the spinach version, add a light scattering of feta here too.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-emerald-50 rounded-lg p-4">
+            <span class="bg-emerald-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Middle: the filling</p>
+              <p class="text-sm text-stone-600">Spread all of your chosen filling evenly. Press it gently to eliminate air pockets. The filling should be thick — any excess liquid here will turn the bottom layer to mush.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-emerald-50 rounded-lg p-4">
+            <span class="bg-emerald-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Upper: remaining pasta</p>
+              <p class="text-sm text-stone-600">Layer the rest of the pasta over the filling. Toss with another ladle of béchamel. This creates the buffer between filling and topping.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-emerald-50 rounded-lg p-4">
+            <span class="bg-emerald-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Crown: béchamel</p>
+              <p class="text-sm text-stone-600">Pour remaining béchamel over everything. It should completely cover the pasta — no noodles poking through. Sprinkle remaining grated cheese on top. This is what browns.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Baking and the Non-Negotiable Rest</h3>
+        <p>Bake at <strong>375°F (190°C) for 40-45 minutes</strong>. The béchamel should be golden brown and the edges bubbling. For extra browning, switch to broil for the last 2-3 minutes — but watch it constantly, as it can go from golden to burned in seconds.</p>
+        <p>The rest period is not optional. <strong>Allow at least 30-45 minutes before slicing</strong>. An hour is better. The layers need time to set. Cut it hot and everything slides apart into a shapeless mass. The dish can sit at room temperature for up to 2 hours, which makes it ideal for serving at gatherings — it doesn't need to be piping hot.</p>
+        <p>For the cleanest possible slices, many Greek cooks make pastitsio the day before. Refrigerate the assembled (unbaked) dish overnight, then bake the next day. The flavors meld, the layers set even more firmly, and the béchamel develops deeper color. If baking from cold, add 10-15 minutes to the baking time.</p>
+
+        <hr />
+
+        <h2 id="protein">Protein Guide: How Vegetarian Pastitsio Measures Up</h2>
+        <p>A fair question: can a vegetarian pasta bake actually satisfy as a main course? The answer depends on your filling choice.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-emerald-100">
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Filling</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">Protein/Serving</th>
+                <th class="text-left py-3 px-4 font-semibold text-emerald-700">To Boost</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-emerald-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Mushroom-Lentil</td>
+                <td class="py-3 px-4 text-stone-600">12-14g</td>
+                <td class="py-3 px-4 text-stone-600">Add 1/2 cup white beans mashed into the sauce (+5g)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Spinach-Feta</td>
+                <td class="py-3 px-4 text-stone-600">16-18g</td>
+                <td class="py-3 px-4 text-stone-600">Increase feta to 300g or add ricotta layer (+4g)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Leek-Cheese</td>
+                <td class="py-3 px-4 text-stone-600">14-16g</td>
+                <td class="py-3 px-4 text-stone-600">Add 1 cup cooked white beans to the leek layer (+6g)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Traditional meat</td>
+                <td class="py-3 px-4 text-stone-600">20-24g</td>
+                <td class="py-3 px-4 text-stone-600">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Served with a generous portion of crusty bread and a side salad, any of these versions delivers a complete, satisfying meal. The mushroom-lentil version in particular, when paired with pasta, provides <strong>complete protein</strong> through the grain-legume combination — the same principle behind dishes like <a href="/greek-recipes/greek-vegetarian-vegan-recipes">fasolada</a> and <a href="/greek-recipes/greek-vegetarian-vegan-recipes">gigantes plaki</a>.</p>
+
+        <hr />
+
+        <h2 id="troubleshooting">Common Problems and How to Fix Them</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "It falls apart when I cut it"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Rested less than 30 minutes, pasta overcooked before assembly, or filling too wet. <strong>Fix:</strong> Always rest 30-45 minutes minimum. Cook pasta 2 minutes under package directions. Reduce filling until thick and spreadable — if a spoon dragged through it leaves a clear trail, it's ready.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "It tastes bland compared to the meat version"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Underseasoned filling or missing warm spices. <strong>Fix:</strong> The cinnamon-nutmeg combination is non-negotiable for the mushroom-lentil version. Season the filling assertively before assembling — the pasta and béchamel will dilute the flavor. Soy sauce or a splash of vinegar at the end brightens a flat-tasting filling.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The bottom layer is mushy"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Pasta fully cooked before assembly, or wet filling seeping downward. <strong>Fix:</strong> Undercook the pasta by 2 minutes. Toss the bottom pasta layer with a ladle of béchamel to create a moisture barrier. And above all, make sure your filling is thick before it goes in.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The béchamel didn't brown"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Egg yolks not included, or oven too low. <strong>Fix:</strong> The egg yolks and grated cheese are what brown the top. Make sure you include both. If your oven runs cool, increase the temperature by 10°C for the last 10 minutes, or broil briefly at the end.</p>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2>Make-Ahead and Freezing</h2>
+        <p>Pastitsio — including all three vegetarian versions — is one of the best make-ahead dishes in Greek cooking. It actually improves with time as the flavors meld and the layers set.</p>
+
+        <h3>Refrigerator (Up to 3 Days)</h3>
+        <p>Cool the fully baked dish completely, then cover tightly with plastic wrap or transfer portions to airtight containers. Reheat in a 325°F (160°C) oven for 20-25 minutes, covered with foil to prevent the top from over-browning. Microwave works for individual portions but the béchamel loses some of its texture.</p>
+
+        <h3>Freezer (Up to 3 Months)</h3>
+        <p>Portion into individual servings before freezing — reheating a whole frozen pastitsio takes too long and results in uneven heating. Wrap each portion in plastic wrap, then foil. Reheat from frozen at 325°F (160°C) for 35-40 minutes, covered. The mushroom-lentil version freezes best. The spinach-feta version may release some liquid upon reheating — this is normal and doesn't affect flavor.</p>
+
+        <hr />
+
+        <h2>What to Serve With Vegetarian Pastitsio</h2>
+        <p>Pastitsio is rich and substantial. The accompaniments should be simple and fresh to provide contrast.</p>
+
+        <ul>
+          <li><strong>A large green salad</strong> with lemon-olive oil dressing. The acidity cuts through the richness of the béchamel.</li>
+          <li><strong>Crusty bread</strong> for soaking up any sauce. Traditional in Greek households.</li>
+          <li><strong>Simple roasted vegetables</strong> — green beans or Brussels sprouts with olive oil and oregano.</li>
+          <li><strong><a href="/greek-recipes/greek-vegetarian-vegan-recipes">Dolmades</a></strong> as a starter, served at room temperature with lemon wedges.</li>
+        </ul>
+
+        <p>For more plant-based Greek mains to round out your table, explore the full collection of <a href="/greek-recipes/greek-vegetarian-vegan-recipes">Greek vegetarian and vegan recipes</a>.</p>
+
+        <hr />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What is vegetarian pastitsio?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Vegetarian pastitsio is a Greek layered pasta bake that replaces the traditional ground meat filling with plant-based ingredients such as mushrooms and lentils, spinach and feta, or leeks and cheese. It retains the signature structure — tubular pasta, flavorful filling, golden béchamel top — that defines the dish.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What is the best filling for vegetarian pastitsio?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Mushroom and lentil is the most versatile filling, delivering umami depth and hearty texture that satisfies even dedicated meat-eaters. Spinach and feta offers a lighter, tangier alternative inspired by spanakopita. Leek and cheese is the fastest and most elegant. The best choice depends on the occasion and your guests' preferences.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can pastitsio be made without eggs?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes. Greek béchamel traditionally includes eggs, but you can omit them entirely. The sauce will be slightly less custard-like but still sets when baked. For a fully vegan version, replace the béchamel with cashew cream blended with oat milk, nutritional yeast, and nutmeg — it bakes into a golden top layer indistinguishable from the dairy version.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>How do you keep vegetarian pastitsio from falling apart?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Rest the baked dish for at least 30 to 45 minutes before slicing — an hour is ideal. Cut it too early and the layers slide apart. Also, undercook the pasta by about 2 minutes before assembly (it finishes cooking in the oven), and make sure your filling is thick and well-reduced before layering. Watery filling is the number one structural enemy.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What pasta is traditional for pastitsio?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Bucatini — thick, hollow spaghetti — is the traditional choice in Greece. Penne and ziti are common alternatives depending on the region. The key is using a tubular shape that creates distinct layers and traps the béchamel. Always undercook the pasta before assembly; it will absorb moisture from the filling and béchamel during baking.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can you make vegetarian pastitsio ahead of time?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Absolutely, and it's recommended. Assemble the complete dish, cover, and refrigerate for up to 24 hours before baking. This allows the flavors to meld and makes weeknight cooking faster. Add 10-15 minutes to baking time if going directly from the fridge. Fully baked pastitsio also freezes well for up to 3 months — portion before freezing for easiest reheating.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Is vegetarian pastitsio healthy?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Vegetarian pastitsio provides a good balance of protein (12-18g per serving depending on filling), complex carbohydrates from pasta, fiber from legumes and vegetables, and healthy fats from olive oil. The mushroom-lentil version is approximately 35% lower in calories than the traditional meat version while maintaining comparable satisfaction. Serving with a large salad and crusty bread completes the nutritional profile.
+            </div>
+          </details>
+        </div>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+        <p>Vegetarian pastitsio is not a compromise — it is a different expression of the same dish that has made Greek home cooking one of the world's most enduring culinary traditions. The architecture remains: pasta, filling, béchamel. The spices remain: cinnamon, nutmeg, warmth. What changes is the middle layer, and as this guide demonstrates, that middle layer can take many forms — each one authentic, each one satisfying.</p>
+        <p>The mushroom-lentil version delivers the heft that makes pastitsio a complete main course. The spinach-feta version brings the bright, tangy character of <a href="/greek-recipes/greek-vegetarian-vegan-recipes">spanakopita</a> into a new format. The leek-and-cheese version offers an elegance that proves simplicity and richness are not opposites.</p>
+        <p>Whatever filling you choose, the technique remains the same: cook the filling until thick, undercook the pasta, make the béchamel assertive, assemble with care, bake until golden, and <em>wait</em>. That patience — the 30-45 minutes of rest before slicing — is what transforms a tray of ingredients into something worthy of the tradition it belongs to.</p>
+        <p>For the complete collection of plant-based Greek dishes, visit the <a href="/greek-recipes/greek-vegetarian-vegan-recipes">Greek vegetarian and vegan recipes</a> hub. For the meat-based original, see the <a href="/greek-recipes/greek-moussaka-recipe">traditional Greek moussaka</a>, a close cousin that shares the same layered philosophy with a different protein.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

@@ -1,0 +1,391 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-pita-bread-recipe.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Authentic Greek Pita Bread",
+    "description": "Traditional Greek pita bread recipe — soft, fluffy, pocketless flatbread cooked in a hot pan. Includes flour comparisons, yeast troubleshooting, make-ahead tips, and serving suggestions.",
+    "image": "/images/greek-pita-bread-recipe.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT2H",
+    "cookTime": "PT20M",
+    "totalTime": "PT2H20M",
+    "recipeYield": "8 pitas",
+    "recipeCategory": "Bread",
+    "recipeCuisine": "Greek",
+    "keywords": "greek pita bread, greek recipes with pita bread, homemade pita bread, traditional greek pita, pocketless pita",
+    "recipeIngredient": [
+      "3 1/2 cups all-purpose flour (450g)",
+      "1 1/2 cups warm water (360ml)",
+      "2 1/4 teaspoons active dry yeast (1 packet)",
+      "1 teaspoon sugar",
+      "1 teaspoon salt",
+      "2 tablespoons olive oil, plus more for cooking",
+      "Extra flour for dusting"
+    ],
+    "recipeInstruction": [
+      "Combine warm water, sugar, and yeast in a large bowl. Stir gently and let sit 5-10 minutes until foamy.",
+      "Add flour, salt, and olive oil to the yeast mixture. Stir with a wooden spoon until a shaggy dough forms.",
+      "Turn dough onto a lightly floured surface and knead for 5-7 minutes until smooth and elastic. The dough should feel soft but not sticky.",
+      "Lightly oil a clean bowl. Place dough inside, turn to coat with oil, and cover with a damp towel. Let rise in a warm spot for 1-2 hours until doubled in size.",
+      "Punch down the dough and turn onto a floured surface. Divide into 8 equal pieces. Shape each into a ball.",
+      "Cover dough balls with a damp towel and let rest 15 minutes. This relaxes the gluten for easier rolling.",
+      "Roll each ball into a 6-inch circle about 1/4 inch thick. Keep rolled pitas covered with a damp towel.",
+      "Heat a non-stick skillet over medium-high heat. Brush lightly with olive oil. Cook one pita at a time for 2-3 minutes per side until golden with charred spots.",
+      "The pita should puff up during cooking. Transfer to a plate and cover with a clean towel to keep warm and soft."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "236 calories per pita",
+      "proteinContent": "6g protein",
+      "fiberContent": "1.8g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between Greek pita and Middle Eastern pita?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Greek pita is pocketless — a soft, fluffy flatbread without the hollow center found in Middle Eastern pita. Greek pita is also thicker and more pliable, designed for wrapping around souvlaki and gyros rather than splitting open. The dough contains olive oil, which keeps it soft even when cooled."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my pita bread not puffing up?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pita bread fails to puff when the pan is not hot enough, the dough is too thick, or the yeast is inactive. The pan must be hot enough that the water in the dough turns to steam immediately, creating the air pocket. Roll dough to 1/4 inch thickness — too thick prevents even cooking. Always proof yeast first to ensure it's alive."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I make pita bread without yeast?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Traditional Greek pita requires yeast for its characteristic soft, fluffy texture. Without yeast, you would produce a flatbread more like lavash or tortilla — thinner and denser. For a yeast-free option, use baking powder flatbread recipes, but understand the result will not be authentic pita."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What flour is best for pita bread?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All-purpose flour produces the best balance of softness and structure for Greek pita. Bread flour creates a chewier result with more gluten development. Whole wheat flour can replace up to half the all-purpose flour for a nuttier flavor, but too much whole wheat makes the pita dense and heavy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I store and reheat pita bread?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Store cooled pita in a resealable plastic bag at room temperature for up to 2 days, or refrigerate for up to 5 days. For longer storage, freeze with parchment paper between each pita for up to 3 months. Reheat in a dry skillet over medium heat for 30 seconds per side, or wrap in foil and warm in a 350°F oven for 5 minutes. Never microwave — it makes pita rubbery."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Pita Bread Recipe: Authentic Pocketless Flatbread"
+  description="Master traditional Greek pita bread — soft, fluffy, pocketless flatbread perfect for souvlaki and gyros. Includes flour comparisons, yeast troubleshooting, make-ahead tips, and serving guide."
+  keywords={["greek pita bread", "greek recipes with pita bread", "homemade pita bread", "traditional greek pita", "pocketless pita"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-amber-600 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Fresh homemade Greek pita bread stacked on a wooden board"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-amber-200 text-sm mb-3 tracking-wider uppercase">Bread · Traditional · Essential</p>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Greek Pita Bread</h1>
+      <p class="text-xl text-amber-100 max-w-2xl mx-auto">The soft, pocketless flatbread that defines Greek street food</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <div id="intro" class="bg-amber-50 border-l-4 border-amber-700 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-amber-900 leading-relaxed"><strong>Greek pita bread is not Middle Eastern pita.</strong> This distinction matters because the two breads serve different purposes and require different techniques. Middle Eastern pita — the kind you find at Lebanese or Israeli restaurants — has a hollow pocket that splits open to create a sandwich. Greek pita is pocketless: a soft, fluffy, slightly chewy flatbread designed to wrap around grilled meat without splitting. It contains olive oil in the dough, which keeps it pliable even when cooled. It is thicker than pocket pita, with a tender crumb that absorbs sauces rather than containing them. This is the bread that makes <a href="/greek-recipes/greek-souvlaki-recipe">souvlaki</a> and <a href="/greek-recipes/greek-gyro-recipe">gyros</a> possible. Without it, Greek street food as we know it does not exist. This guide covers everything: the flour choice that determines texture, the yeast activation that ensures rise, the pan temperature that creates the signature puff, and the serving methods that make the most of fresh pita.</p>
+        </div>
+
+        <h2 id="difference">Greek Pita vs Middle Eastern Pita: The Critical Distinction</h2>
+        <p>The confusion is understandable. Both are round, flat, leavened breads from the eastern Mediterranean. Both use similar ingredients: flour, water, yeast, salt. But the results are fundamentally different.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-amber-100">
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Characteristic</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Greek Pita</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Middle Eastern Pita</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-amber-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Structure</td>
+                <td class="py-3 px-4 text-stone-600">Solid, pocketless</td>
+                <td class="py-3 px-4 text-stone-600">Hollow pocket that splits open</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Thickness</td>
+                <td class="py-3 px-4 text-stone-600">1/4 inch (6mm)</td>
+                <td class="py-3 px-4 text-stone-600">1/8 inch (3mm)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Fat content</td>
+                <td class="py-3 px-4 text-stone-600">Contains olive oil (keeps it soft)</td>
+                <td class="py-3 px-4 text-stone-600">Usually fat-free</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Primary use</td>
+                <td class="py-3 px-4 text-stone-600">Wrapping souvlaki, gyros, scooping dips</td>
+                <td class="py-3 px-4 text-stone-600">Splitting and filling like a sandwich</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Texture when cooled</td>
+                <td class="py-3 px-4 text-stone-600">Remains soft and pliable</td>
+                <td class="py-3 px-4 text-stone-600">Becomes stiff and crackly</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Cooking method</td>
+                <td class="py-3 px-4 text-stone-600">Hot skillet or griddle</td>
+                <td class="py-3 px-4 text-stone-600">Very hot oven (500°F+) or tandoor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>This distinction matters because you cannot substitute one for the other. A souvlaki wrapped in pocket pita splits open and spills its contents. A falafel sandwich made with Greek pita is too thick and bready. The breads evolved for different purposes, and understanding this prevents disappointment.</p>
+
+        <hr />
+
+        <h2 id="flour">Flour Comparison: What Each Type Does</h2>
+        <p>The flour you choose determines the final texture of your pita. Here's what each option produces.</p>
+
+        <h3>All-Purpose Flour (Recommended)</h3>
+        <p>The standard choice for a reason. All-purpose flour produces a pita that is soft but holds its shape, with enough gluten development for chewiness without becoming tough. It is forgiving, consistent, and produces results closest to what you find at Greek tavernas. Use unbleached if available — the slight difference in protein content (10-12%) creates the ideal balance.</p>
+
+        <h3>Bread Flour</h3>
+        <p>Higher protein content (12-14%) means more gluten development and a chewier result. Greek pita made with bread flour has more "bite" and holds up better to heavy fillings like lamb gyros. The trade-off: it can become rubbery if over-kneaded or overcooked. If using bread flour, reduce kneading time by 1-2 minutes and watch carefully during cooking.</p>
+
+        <h3>Whole Wheat Flour</h3>
+        <p>Can replace up to half the all-purpose flour for a nuttier, more substantial pita. Beyond 50% whole wheat, the pita becomes dense and heavy — the bran interferes with gluten development. If going 100% whole wheat, increase the water by 2 tablespoons and extend the rising time by 30 minutes. The result is healthier but not traditional.</p>
+
+        <h3>00 Flour (Italian)</h3>
+        <p>Finely milled and lower in protein, 00 flour produces an exceptionally tender pita with a silky crumb. Some Greek bakeries use it for this reason. The trade-off is less structure — the pita tears more easily when wrapping meat. Use only if you prioritize tenderness over durability.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Our recommendation</p>
+          <p class="text-sm text-stone-700">For your first batch, use all-purpose flour. It is the most forgiving and produces results closest to authentic Greek pita. Once you have the technique down, experiment with 25% whole wheat or bread flour to find your preferred texture.</p>
+        </div>
+
+        <hr />
+
+        <h2 id="recipe">The Recipe: Step-by-Step</h2>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Ingredients (makes 8 pitas)</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>3 1/2 cups all-purpose flour (450g), plus extra for dusting</li>
+            <li>1 1/2 cups warm water (360ml) — about 100°F/38°C</li>
+            <li>2 1/4 teaspoons active dry yeast (1 packet / 7g)</li>
+            <li>1 teaspoon sugar</li>
+            <li>1 teaspoon salt</li>
+            <li>2 tablespoons olive oil, plus more for cooking</li>
+          </ul>
+        </div>
+
+        <h3>Step 1: Activate the Yeast</h3>
+        <p>Combine warm water, sugar, and yeast in a large bowl. Stir gently to dissolve. Let sit 5-10 minutes. The surface should become foamy with small bubbles — this confirms the yeast is alive. If no bubbles appear after 10 minutes, your yeast is dead. Discard and start with fresh yeast. This step is non-negotiable. Adding dead yeast to flour produces flat, dense bread.</p>
+
+        <h3>Step 2: Mix the Dough</h3>
+        <p>Add flour, salt, and olive oil to the yeast mixture. Stir with a wooden spoon until a shaggy dough forms. The dough will look messy and uneven at this stage — this is correct. Turn onto a lightly floured surface. The dough should feel soft and slightly tacky but not sticky. If it sticks to your hands excessively, add flour 1 tablespoon at a time.</p>
+
+        <h3>Step 3: Knead</h3>
+        <p>Knead for 5-7 minutes until smooth and elastic. Push the dough away with the heel of your hand, fold it back over itself, rotate a quarter turn, and repeat. The dough is ready when it springs back slowly when poked. Under-kneaded dough produces dense pita; over-kneaded dough becomes tough.</p>
+
+        <h3>Step 4: First Rise</h3>
+        <p>Lightly oil a clean bowl. Place dough inside, turn to coat with oil, and cover with a damp towel. Let rise in a warm, draft-free spot for 1-2 hours until doubled in size. The time depends on room temperature — cooler rooms require longer rising. The dough is ready when a finger pressed into it leaves an indentation that does not spring back.</p>
+
+        <h3>Step 5: Divide and Rest</h3>
+        <p>Punch down the dough to release air. Turn onto a floured surface. Divide into 8 equal pieces — use a kitchen scale for precision (about 85g each). Shape each piece into a ball by tucking the edges underneath. Cover with a damp towel and let rest 15 minutes. This relaxes the gluten, making the dough easier to roll without shrinking back.</p>
+
+        <h3>Step 6: Roll</h3>
+        <p>Working with one ball at a time, roll into a 6-inch circle about 1/4 inch thick. Roll from the center outward, rotating the dough as you go. Keep rolled pitas covered with a damp towel to prevent drying. If the dough springs back while rolling, let it rest 5 more minutes — the gluten needs more time to relax.</p>
+
+        <h3>Step 7: Cook</h3>
+        <p>Heat a non-stick skillet over medium-high heat. Brush lightly with olive oil. Cook one pita at a time for 2-3 minutes per side. The pita should puff up slightly and develop golden-brown spots with some charring. The first pita always takes longer — subsequent pitas cook faster as the pan heats evenly. Transfer to a plate and cover with a clean towel to keep warm and soft.</p>
+
+        <hr />
+
+        <h2 id="puff">The Puff: Why It Happens and How to Control It</h2>
+        <p>The signature puff of pita bread — when the center balloons up during cooking — is created by steam. Water in the dough turns to vapor when it hits the hot pan. The steam pushes the top and bottom layers apart, creating the characteristic bubble.</p>
+
+        <h3>Why Your Pita Isn't Puffing</h3>
+        <ul>
+          <li><strong>Pan not hot enough:</strong> The water must turn to steam instantly. If the pan is too cool, the dough cooks before steam forms. The pan should be hot enough that water droplets sizzle and evaporate within 2 seconds.</li>
+          <li><strong>Dough too thick:</strong> If rolled thicker than 1/4 inch, the center doesn't heat fast enough to create steam before the exterior sets. Roll thinner.</li>
+          <li><strong>Dough too thin:</strong> If rolled too thin, there's not enough moisture to create sufficient steam. The pita cooks flat without puffing.</li>
+          <li><strong>Overworked dough:</strong> If you roll and re-roll the same piece multiple times, you press out air bubbles that help the puff. Roll each piece once, gently.</li>
+        </ul>
+
+        <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-emerald-700 uppercase tracking-wider mb-2">Pro tip</p>
+          <p class="text-sm text-emerald-900">The puff is desirable but not essential for Greek pita. Unlike Middle Eastern pita, where the pocket is the point, Greek pita functions perfectly well without a full puff. Some of the best pitas are only partially puffed. Focus on even cooking and proper texture — the puff is a bonus, not a requirement.</p>
+        </div>
+
+        <hr />
+
+        <h2 id="troubleshooting">Troubleshooting Common Problems</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My pita is dense and heavy"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Dead yeast, not enough rising time, or too much flour. <strong>Fix:</strong> Always proof yeast first — if it doesn't foam, don't proceed. Let the dough rise until truly doubled, not just "kind of bigger." Measure flour by weight if possible; cup measurements vary by 20% or more.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My pita is tough and chewy"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Over-kneaded dough or cooked too long. <strong>Fix:</strong> Knead only until smooth and elastic — about 5-7 minutes. If using bread flour, knead even less. Cook just until golden spots appear, 2-3 minutes per side. Overcooking dries out the pita.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My pita burns on the outside but is raw inside"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Pan too hot or dough too thick. <strong>Fix:</strong> Reduce heat to medium. The pan should be hot but not smoking. Roll dough to consistent 1/4 inch thickness — thicker dough requires lower heat and longer cooking.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My pita tears when I wrap it"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Under-kneaded dough, cooked too long, or not enough olive oil in the dough. <strong>Fix:</strong> Knead until the dough passes the windowpane test (stretch a small piece — it should thin to transparency without tearing). Don't skip the olive oil — it's what keeps Greek pita pliable.</p>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2 id="storage">Storage and Reheating</h2>
+
+        <h3>Short-Term Storage (1-2 Days)</h3>
+        <p>Store cooled pita in a resealable plastic bag at room temperature. The bag traps moisture and keeps the pita soft. Do not refrigerate for short-term storage — the cold air dries out bread faster than room temperature.</p>
+
+        <h3>Medium-Term Storage (3-5 Days)</h3>
+        <p>Refrigerate in a sealed bag. The pita will firm up slightly but remains usable. Bring to room temperature before serving, or reheat to restore softness.</p>
+
+        <h3>Freezing (Up to 3 Months)</h3>
+        <p>Cool completely. Place parchment paper between each pita to prevent sticking. Stack and transfer to a freezer bag, pressing out as much air as possible. Freeze flat. Reheat directly from frozen — no need to thaw first.</p>
+
+        <h3>Reheating Methods</h3>
+        <p><strong>Skillet (best):</strong> Heat a dry skillet over medium heat. Warm pita 30 seconds per side until soft and pliable. This restores the fresh-cooked texture.</p>
+        <p><strong>Oven:</strong> Wrap stacked pitas in foil. Heat at 350°F for 5-7 minutes. Good for reheating multiple pitas at once.</p>
+        <p><strong>Grill:</strong> Brush with olive oil and grill 30 seconds per side until marked. Adds char flavor — excellent for serving with dips.</p>
+        <p><strong>Microwave (avoid):</strong> Makes pita rubbery and tough. Only use if no other option exists — wrap in a damp paper towel and heat 10-15 seconds.</p>
+
+        <hr />
+
+        <h2 id="serving">Serving Suggestions: What to Do With Fresh Pita</h2>
+
+        <h3>The Souvlaki Wrap</h3>
+        <p>The classic use. Warm pita, <a href="/greek-recipes/greek-souvlaki-recipe">grilled meat skewers</a>, <a href="/greek-recipes/greek-tzatziki-sauce">tzatziki</a>, sliced tomato, red onion, and fries tucked inside. The pita's softness and pliability make it possible to wrap everything tightly without tearing.</p>
+
+        <h3>The Gyros Roll</h3>
+        <p>Similar to souvlaki but with <a href="/greek-recipes/greek-gyro-recipe">rotisserie meat</a>. The pita is warmed, the meat is piled on, sauce and vegetables are added, and the whole thing is rolled into a handheld package. The pocketless structure prevents the filling from falling out the bottom.</p>
+
+        <h3>Dip Scooping</h3>
+        <p>Tear warm pita into wedges and serve with <a href="/greek-recipes/greek-tzatziki-sauce">tzatziki</a>, hummus, <a href="/greek-recipes/greek-vegetarian-vegan-recipes">melitzanosalata</a> (eggplant dip), or <a href="/greek-recipes/greek-vegetarian-vegan-recipes">taramasalata</a> (fish roe dip). The soft texture absorbs dips better than crackers or raw vegetables.</p>
+
+        <h3>Pita Pizza</h3>
+        <p>Brush with olive oil, top with tomato sauce, cheese, and toppings. Bake at 425°F for 8-10 minutes until crisp. The pita becomes a thin, crispy crust — faster than making pizza dough from scratch.</p>
+
+        <h3>Breakfast Pita</h3>
+        <p>Split a warm pita and fill with scrambled eggs, feta, and fresh herbs. Or spread with Greek yogurt and honey. The neutral flavor of pita complements both savory and sweet fillings.</p>
+
+        <hr />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What is the difference between Greek pita and Middle Eastern pita?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Greek pita is pocketless — a soft, fluffy flatbread without the hollow center found in Middle Eastern pita. Greek pita contains olive oil, which keeps it soft and pliable even when cooled. It is thicker and designed for wrapping around grilled meat rather than splitting open. Middle Eastern pita is thinner, usually fat-free, and relies on a pocket for filling.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Why is my pita bread not puffing up?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Three common causes: the pan is not hot enough, the dough is rolled too thick or too thin, or the yeast was not active. The pan must be hot enough that water in the dough turns to steam immediately. Roll to consistent 1/4 inch thickness. Always proof yeast first — if it doesn't foam within 10 minutes, it is dead and will not produce rise.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can I make pita bread without yeast?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Traditional Greek pita requires yeast for its characteristic soft, fluffy texture. Without yeast, you would produce a flatbread more like lavash or tortilla — thinner and denser without the airy crumb. For a yeast-free option, use baking powder flatbread recipes, but understand the result will not be authentic pita.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What flour is best for pita bread?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              All-purpose flour produces the best balance of softness and structure for Greek pita. Bread flour creates a chewier result with more gluten development. Whole wheat flour can replace up to half the all-purpose flour for a nuttier flavor, but too much whole wheat makes the pita dense and heavy. For beginners, all-purpose is the most forgiving choice.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>How do I store and reheat pita bread?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Store cooled pita in a resealable bag at room temperature for up to 2 days, or refrigerate for up to 5 days. For longer storage, freeze with parchment paper between each pita for up to 3 months. Reheat in a dry skillet over medium heat for 30 seconds per side, or wrap in foil and warm in a 350°F oven for 5 minutes. Never microwave — it makes pita rubbery.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can I make the dough ahead of time?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes. After the first rise, punch down the dough and refrigerate it for up to 24 hours. The cold slows fermentation and actually improves flavor. When ready to cook, let the dough sit at room temperature for 30 minutes, then divide, rest, and proceed with rolling and cooking. This is an excellent strategy for dinner parties — do the work the day before, cook fresh pitas just before serving.
+            </div>
+          </details>
+        </div>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+        <p>Greek pita bread is the foundation of Greek street food — the soft, pliable flatbread that makes <a href="/greek-recipes/greek-souvlaki-recipe">souvlaki</a> and <a href="/greek-recipes/greek-gyro-recipe">gyros</a> possible. Unlike its Middle Eastern cousin, it has no pocket, contains olive oil, and remains soft even when cooled. These characteristics are not accidents — they are the result of centuries of evolution to serve a specific purpose: wrapping grilled meat without splitting, absorbing sauces without disintegrating, and tasting good even at room temperature.</p>
+        <p>Making pita at home requires patience — the rising, the resting, the rolling — but the reward is bread that tastes nothing like the packaged versions at the grocery store. Fresh pita, still warm from the pan, has a tenderness and flavor that cannot be replicated industrially. It is one of the most satisfying breads to make at home because the technique is straightforward, the ingredients are simple, and the result is immediately useful.</p>
+        <p>Whether you are building a <a href="/greek-recipes">complete Greek meal</a> or just need something to scoop up hummus, this recipe delivers. The flour choice determines texture. The yeast activation ensures rise. The pan temperature creates the puff. And the olive oil keeps everything soft. Master these elements, and you have mastered Greek pita.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

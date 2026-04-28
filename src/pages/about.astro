@@ -1,0 +1,439 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { AUTHORS } from '../data/authors';
+
+const canonicalURL = new URL('/about', Astro.site).href;
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Organization',
+			'@id': new URL('/#organization', Astro.site).href,
+			name: 'BG GREEK',
+			url: new URL('/', Astro.site).href,
+			logo: new URL('/favicon.ico?v=2', Astro.site).href,
+		},
+		{
+			'@type': 'AboutPage',
+			'@id': new URL('/about#about', Astro.site).href,
+			url: canonicalURL,
+			name: 'About BG GREEK',
+			isPartOf: { '@id': new URL('/#website', Astro.site).href },
+			about: { '@id': new URL('/#organization', Astro.site).href },
+		},
+		...AUTHORS.map((a) => ({
+			'@type': 'Person',
+			'@id': a.url,
+			name: a.name,
+			description: a.description,
+			image: new URL(a.imagePath, Astro.site).href,
+			affiliation: { '@id': new URL('/#organization', Astro.site).href },
+		})),
+	],
+};
+---
+
+<Layout 
+  title="About BG GREEK - Premium Health, Fitness & Recipes Editorial"
+  description="Learn about BG GREEK, our mission to help people live healthier lives through food, nutrition, and wellness."
+	canonicalURL={canonicalURL}
+	jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">About BG GREEK</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Empowering healthier lives through food, nutrition, and wellness.
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>Welcome to <strong>BG GREEK</strong>, a premium editorial platform dedicated to helping individuals live healthier, happier, and more balanced lives through food, nutrition, and wellness.</p>
+        
+        <p>At BG GREEK, we believe that healthy living begins in the kitchen and extends into every aspect of daily life—from the meals we prepare to the habits we build.</p>
+        
+        <p>Our mission is simple:</p>
+        
+        <p><strong>To empower people with reliable recipes, practical cooking knowledge, nutrition guidance, and fitness insights that improve everyday well-being.</strong></p>
+        
+        <hr />
+        
+        <h2>Our Story</h2>
+        
+        <p>BG GREEK was created with the vision of building a trusted resource where food, health, and lifestyle come together in one place.</p>
+        
+        <p>What started as a passion for sharing flavorful recipes and cooking techniques has grown into a comprehensive platform covering:</p>
+        
+        <ul>
+          <li>Everyday cooking</li>
+          <li>Healthy recipes</li>
+          <li>Nutrition guidance</li>
+          <li>Fitness and rehabilitation support</li>
+          <li>Kitchen technology and appliances</li>
+        </ul>
+        
+        <p>Inspired by Mediterranean traditions and global culinary practices, BG GREEK blends classic techniques with modern health-focused living.</p>
+        
+        <p>Our platform reflects years of culinary inspiration, research, and dedication to helping readers make better lifestyle choices through food and movement.</p>
+        
+        <hr />
+        
+        <h2>Our Mission</h2>
+        
+        <p>Our mission is to make healthy living accessible, practical, and enjoyable for everyone.</p>
+        
+        <p>We aim to:</p>
+        
+        <ul>
+          <li>Deliver reliable and easy-to-follow recipes</li>
+          <li>Promote balanced nutrition habits</li>
+          <li>Share practical cooking methods</li>
+          <li>Support active and healthy lifestyles</li>
+          <li>Provide trusted information on diet and fitness</li>
+          <li>Help readers build long-term wellness habits</li>
+        </ul>
+        
+        <p>We believe food is more than nourishment—it's a foundation for better health and stronger communities.</p>
+        
+        <hr />
+        
+        <h2>What We Cover</h2>
+        
+        <p>BG GREEK delivers expert-driven content across several core categories.</p>
+        
+        <p>Each section is designed to support different aspects of your daily life.</p>
+        
+        <hr />
+        
+        <h3>Recipes</h3>
+        
+        <p>Our Recipes section features:</p>
+        
+        <ul>
+          <li>Easy everyday meals</li>
+          <li>One-pot comfort dishes</li>
+          <li>Healthy meal options</li>
+          <li>Traditional and international cuisine</li>
+          <li>Mediterranean-inspired recipes</li>
+          <li>Family-friendly meals</li>
+        </ul>
+        
+        <p>We focus on recipes that are:</p>
+        
+        <ul>
+          <li>Simple to follow</li>
+          <li>Flavor-rich</li>
+          <li>Balanced and nutritious</li>
+          <li>Suitable for modern lifestyles</li>
+        </ul>
+        
+        <p>Every recipe is developed to help readers cook with confidence.</p>
+        
+        <hr />
+        
+        <h3>Cooking</h3>
+        
+        <p>Our Cooking section focuses on improving kitchen skills and techniques.</p>
+        
+        <p>Topics include:</p>
+        
+        <ul>
+          <li>Cooking methods</li>
+          <li>Ingredient preparation</li>
+          <li>Flavor layering techniques</li>
+          <li>Kitchen organization</li>
+          <li>Food safety practices</li>
+          <li>Meal planning strategies</li>
+        </ul>
+        
+        <p>We help readers transform basic ingredients into exceptional meals.</p>
+        
+        <hr />
+        
+        <h3>Diet & Nutrition</h3>
+        
+        <p>Nutrition plays a key role in overall health.</p>
+        
+        <p>Our Diet section provides:</p>
+        
+        <ul>
+          <li>Balanced eating strategies</li>
+          <li>Healthy meal planning ideas</li>
+          <li>Nutrition education</li>
+          <li>Dietary lifestyle insights</li>
+          <li>Weight management guidance</li>
+          <li>Wellness-focused nutrition tips</li>
+        </ul>
+        
+        <p>Our goal is to simplify healthy eating without sacrificing flavor.</p>
+        
+        <hr />
+        
+        <h3>Fitness & Rehabilitation</h3>
+        
+        <p>Health goes beyond food.</p>
+        
+        <p>Our Fitness section includes:</p>
+        
+        <ul>
+          <li>Strength exercises</li>
+          <li>Mobility training</li>
+          <li>Rehabilitation techniques</li>
+          <li>Home workout guidance</li>
+          <li>Injury recovery tips</li>
+          <li>Wellness routines</li>
+        </ul>
+        
+        <p>We support readers in maintaining strength, flexibility, and long-term physical health.</p>
+        
+        <hr />
+        
+        <h3>Appliances & Kitchen Tools</h3>
+        
+        <p>Modern kitchens rely on efficient tools.</p>
+        
+        <p>Our Appliances section helps readers:</p>
+        
+        <ul>
+          <li>Choose reliable kitchen equipment</li>
+          <li>Understand product features</li>
+          <li>Improve cooking efficiency</li>
+          <li>Compare appliance options</li>
+          <li>Maintain kitchen tools properly</li>
+        </ul>
+        
+        <p>We provide clear and practical information to help readers make informed purchasing decisions.</p>
+        
+        <hr />
+        
+        <h2>Our Editorial Philosophy</h2>
+        
+        <p>At BG GREEK, accuracy and clarity are core values.</p>
+        
+        <p>We follow strict editorial principles:</p>
+        
+        <ul>
+          <li>Content is carefully researched</li>
+          <li>Recipes are reviewed for accuracy</li>
+          <li>Health-related topics are written responsibly</li>
+          <li>Information is regularly updated</li>
+          <li>Sources are reviewed when necessary</li>
+        </ul>
+        
+        <p>Our editorial process prioritizes:</p>
+        
+        <p><strong>Clarity</strong></p>
+        
+        <p><strong>Reliability</strong></p>
+        
+        <p><strong>Usability</strong></p>
+        
+        <p><strong>Trust</strong></p>
+        
+        <p>We aim to create content that readers can rely on daily.</p>
+        
+        <hr />
+        
+        <h2>Our Contributors</h2>
+        
+        <p>BG GREEK content is developed by contributors with diverse backgrounds in:</p>
+        
+        <ul>
+          <li>Culinary arts</li>
+          <li>Nutrition</li>
+          <li>Health education</li>
+          <li>Fitness training</li>
+          <li>Kitchen technology</li>
+        </ul>
+        
+        <p>Our writers, recipe developers, and editors work together to produce content that is both informative and practical.</p>
+        
+        <p>Featured contributors may include:</p>
+        
+        <p><strong>Chef Maria</strong></p>
+        
+        <p>Recipe Developer & Culinary Writer</p>
+        
+        <p><strong>Chef Thomas</strong></p>
+        
+        <p>Cooking Techniques Specialist</p>
+        
+        <p>Our team focuses on delivering recipes and guides that are both accessible and effective for home cooks.</p>
+
+			<div class="not-prose mt-10">
+				<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+					{AUTHORS.map((author) => (
+						<div id={author.id} class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+							<div class="aspect-[3/4] bg-slate-100">
+								<img
+									src={author.imagePath}
+									alt={author.name}
+									class="w-full h-full object-cover object-top"
+									loading="lazy"
+								/>
+							</div>
+							<div class="p-6">
+								<a href={author.url} class="text-lg font-bold text-slate-900 hover:underline">{author.name}</a>
+								<div class="text-sm font-semibold text-blue-700 mt-1">{author.education}</div>
+								<p class="text-slate-600 mt-3 leading-relaxed">{author.description}</p>
+							</div>
+						</div>
+					))}
+				</div>
+			</div>
+        
+        <hr />
+        
+        <h2>Our Commitment to Quality</h2>
+        
+        <p>We are committed to delivering content that meets high editorial standards.</p>
+        
+        <p>Our content is designed to:</p>
+        
+        <ul>
+          <li>Be clear and easy to follow</li>
+          <li>Provide practical value</li>
+          <li>Encourage healthier choices</li>
+          <li>Improve daily routines</li>
+          <li>Support long-term wellness</li>
+        </ul>
+        
+        <p>We continuously improve our content based on:</p>
+        
+        <ul>
+          <li>Reader feedback</li>
+          <li>Research updates</li>
+          <li>Culinary innovation</li>
+          <li>Health and wellness trends</li>
+        </ul>
+        
+        <hr />
+        
+        <h2>Our Vision</h2>
+        
+        <p>Our long-term vision is to become a trusted global resource for:</p>
+        
+        <ul>
+          <li>Healthy recipes</li>
+          <li>Practical cooking knowledge</li>
+          <li>Nutrition education</li>
+          <li>Fitness and rehabilitation support</li>
+          <li>Kitchen innovation insights</li>
+        </ul>
+        
+        <p>We aim to inspire individuals and families to take control of their health through smarter food and lifestyle decisions.</p>
+        
+        <hr />
+        
+        <h2>Our Website Development</h2>
+        
+        <p>The BG GREEK platform was carefully designed and developed to deliver a fast, reliable, and user-friendly experience across all devices.</p>
+        
+        <p>Our website redesign and performance optimization were led by a <strong><a href="https://www.omarfuentes.com/" rel="noopener noreferrer" target="_blank">especialista técnico profesional en optimización web de Omar Fuentes</a></strong>, who focused on creating a modern structure, improving page speed, and ensuring a clean navigation experience for our readers.</p>
+        
+        <p>Thanks to this work, BG GREEK benefits from:</p>
+        
+        <ul>
+          <li>Improved loading speed and performance</li>
+          <li>Mobile-friendly responsive design</li>
+          <li>Optimized content structure</li>
+          <li>Enhanced user experience</li>
+          <li>SEO-ready technical foundation</li>
+        </ul>
+        
+        <p>We are committed to maintaining a high-quality digital environment that supports our readers and allows them to access valuable content quickly and efficiently.</p>
+        
+        <hr />
+        
+        <h2>Transparency & Trust</h2>
+        
+        <p>Transparency is essential to maintaining reader trust.</p>
+        
+        <p>We may:</p>
+        
+        <ul>
+          <li>Display advertisements</li>
+          <li>Participate in affiliate programs</li>
+          <li>Publish sponsored content</li>
+        </ul>
+        
+        <p>These partnerships help support the ongoing operation of the website.</p>
+        
+        <p>However:</p>
+        
+        <p><strong>Editorial integrity always comes first.</strong></p>
+        
+        <p>We strive to recommend products and services that offer genuine value to our readers.</p>
+        
+        <hr />
+        
+        <h2>Community & Readers</h2>
+        
+        <p>Our readers are at the center of everything we do.</p>
+        
+        <p>We serve:</p>
+        
+        <ul>
+          <li>Home cooks</li>
+          <li>Health-conscious individuals</li>
+          <li>Fitness enthusiasts</li>
+          <li>Families</li>
+          <li>Beginners learning to cook</li>
+          <li>Experienced cooks expanding their skills</li>
+        </ul>
+        
+        <p>We are committed to creating a welcoming and inclusive environment for all readers.</p>
+        
+        <hr />
+        
+        <h2>Stay Connected</h2>
+        
+        <p>We encourage readers to stay connected and informed.</p>
+        
+        <p>You can:</p>
+        
+        <ul>
+          <li>Explore our latest recipes</li>
+          <li>Discover cooking techniques</li>
+          <li>Learn new fitness routines</li>
+          <li>Subscribe to updates</li>
+          <li>Follow our content regularly</li>
+        </ul>
+        
+        <p>New content is published regularly to help readers continue learning and improving.</p>
+        
+        <hr />
+        
+        <h2>Contact Us</h2>
+        
+        <p>We value communication with our readers.</p>
+        
+        <p>If you have questions, feedback, or collaboration inquiries, please contact us:</p>
+        
+        <p><strong>BG GREEK Editorial Office</strong></p>
+        
+        <p>Bowling Green, KY</p>
+        
+        <p>Phone: (270) 495-1284</p>
+        
+        <p>Email: <a href="mailto:contact@bggreek.com">contact@bggreek.com</a></p>
+        
+        <p>Business Hours:</p>
+        
+        <p>9:00 AM – 6:00 PM CST</p>
+        
+        <hr />
+        
+        <h2>Thank You for Being Part of BG GREEK</h2>
+        
+        <p>Thank you for visiting BG GREEK and being part of our growing community.</p>
+        
+        <p>We are committed to helping you cook better, eat smarter, and live healthier—one meal at a time.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

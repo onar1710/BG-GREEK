@@ -1,0 +1,84 @@
+---
+const articles = [
+  {
+    title: "Greek Chicken Recipes",
+    description: "Easy and authentic Greek chicken recipes from souvlaki to lemon chicken with potatoes.",
+    imageBase: "/images/greek-chicken-recipes",
+    url: "/greek-recipes/greek-chicken-recipes"
+  },
+  {
+    title: "Easy Greek Recipes",
+    description: "Simple Greek recipes perfect for busy weeknights and beginner cooks.",
+    imageBase: "/images/easy-greek-recipes",
+    url: "/greek-recipes/easy-greek-recipes"
+  },
+  {
+    title: "Authentic Traditional Greek Recipes",
+    description: "Time-honored Greek recipes passed down through generations.",
+    imageBase: "/images/authentic-greek-recipes",
+    url: "/greek-recipes/authentic-traditional-greek-recipes"
+  },
+  {
+    title: "Greek Vegetarian & Vegan Recipes",
+    description: "Plant-based Greek dishes full of flavor and Mediterranean goodness.",
+    imageBase: "/images/greek-vegetarian-recipes",
+    url: "/greek-recipes/greek-vegetarian-vegan-recipes"
+  },
+  {
+    title: "Greek Recipes with Pita & Bread",
+    description: "From homemade pita to gyro and souvlaki wraps.",
+    imageBase: "/images/greek-pita-recipes",
+    url: "/greek-recipes/greek-recipes-pita-bread"
+  },
+  {
+    title: "Healthy Greek Recipes",
+    description: "Nutritious Greek dishes that support a healthy Mediterranean lifestyle.",
+    imageBase: "/images/healthy-greek-recipes",
+    url: "/greek-recipes/healthy-greek-recipes"
+  }
+];
+
+interface Props {
+  maxCards?: number;
+}
+
+const { maxCards = 6 } = Astro.props;
+
+const displayArticles = articles.slice(0, maxCards);
+
+// Helper function to get image with fallback
+const getImage = (base: string) => {
+  return `${base}.png`;
+};
+---
+
+<section class="bg-gray-50 py-16 mt-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Explore Greek Recipe Collections</h2>
+    
+    <div class="grid md:grid-cols-3 gap-8">
+      {displayArticles.map(article => (
+        <a href={article.url} class="group">
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+            <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 relative overflow-hidden">
+              <img 
+                src={getImage(article.imageBase)} 
+                alt={article.title}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-3 text-gray-800 group-hover:text-blue-600 transition-colors">
+                {article.title}
+              </h3>
+              <p class="text-gray-600 text-sm leading-relaxed">
+                {article.description}
+              </p>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

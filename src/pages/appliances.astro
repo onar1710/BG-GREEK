@@ -1,0 +1,179 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const canonicalURL = new URL('/appliances', Astro.site).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Appliances Articles - BG GREEK',
+  description: 'Explore our latest kitchen appliance reviews, guides, and recommendations on BG GREEK.',
+  url: canonicalURL,
+};
+
+const allArticles = await getCollection('articles');
+
+const getArticleDate = (article: (typeof allArticles)[number]): Date => {
+  return (article.data.pubDate ?? article.data.date ?? new Date());
+};
+
+const getArticleImage = (article: (typeof allArticles)[number]) => {
+  return (article.data.heroImage ?? article.data.image);
+};
+
+const getArticleSlug = (article: (typeof allArticles)[number]) => {
+  return article.id.split('/').pop()!;
+};
+
+const getArticleCategoryLabel = (article: (typeof allArticles)[number]) => {
+  return article.data.category ?? article.id.split('/')[0];
+};
+
+const toArticleUrl = (article: (typeof allArticles)[number]) => {
+  const category = getArticleCategoryLabel(article).toLowerCase();
+  const slug = getArticleSlug(article);
+  return `/${category}/${slug}`;
+};
+
+const articles = allArticles
+  .filter((a) => (a.data.category ?? a.id.split('/')[0]).toLowerCase() === 'appliances')
+  .sort((a, b) => getArticleDate(b).valueOf() - getArticleDate(a).valueOf());
+
+const latestArticle = articles[0];
+const otherArticles = articles.slice(1);
+
+const heroImage = '/images/mediterranean-recipes.png';
+---
+
+<Layout 
+  title="Appliances Articles - BG GREEK"
+  description="Find the best kitchen appliances with our reviews, buying guides, and expert recommendations."
+  canonicalURL={canonicalURL}
+  openGraphType="website"
+  jsonLd={jsonLd}
+>
+  <section class="relative min-h-[50vh] py-16 md:py-0 flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img 
+        src={heroImage}
+        alt="Appliances"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-blue-900/90 to-blue-900/20"></div>
+    </div>
+    
+    <div class="container mx-auto px-4 relative z-10 text-white">
+      <nav class="text-sm mb-4 text-blue-200">
+        <a href="/" class="hover:text-white transition-colors">Home</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-medium">Appliances</span>
+      </nav>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 md:mb-6 max-w-4xl leading-tight">Appliances</h1>
+      <p class="text-xl text-blue-100 mb-6 md:mb-8 max-w-2xl">Find the best kitchen appliances with our reviews, buying guides, and expert recommendations.</p>
+    </div>
+  </section>
+
+  <div class="container mx-auto px-4 py-16">
+    {latestArticle ? (
+      <div class="space-y-14">
+        <section>
+          <div class="flex items-center space-x-4 mb-8">
+            <h2 class="text-3xl font-bold text-slate-900">Latest in Appliances</h2>
+            <div class="flex-grow h-px bg-slate-200"></div>
+          </div>
+
+          <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-slate-100">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+              <a href={toArticleUrl(latestArticle)} class="relative overflow-hidden aspect-video lg:aspect-auto lg:h-full">
+                <img
+                  src={getArticleImage(latestArticle)}
+                  alt={latestArticle.data.title}
+                  class="w-full h-full object-contain bg-slate-50 p-6 hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6">
+                  <span class="inline-block bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-bold uppercase tracking-wider mb-3">Featured</span>
+                  <h3 class="text-2xl md:text-3xl font-bold text-white mb-2 line-clamp-2">{latestArticle.data.title}</h3>
+                </div>
+              </a>
+
+              <div class="p-8 lg:p-12 flex flex-col justify-center">
+                <div class="flex items-center space-x-4 text-sm text-slate-500 mb-4">
+                  <time datetime={getArticleDate(latestArticle).toISOString()}>
+                    {getArticleDate(latestArticle).toLocaleDateString('en-US', {
+                      month: 'long',
+                      day: 'numeric',
+                      year: 'numeric'
+                    })}
+                  </time>
+                  <span>•</span>
+                  <span class="font-medium text-slate-900">{latestArticle.data.author}</span>
+                </div>
+
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">{latestArticle.data.description}</p>
+
+                <a href={toArticleUrl(latestArticle)} class="inline-flex items-center text-blue-600 font-bold hover:text-blue-800 transition-colors">
+                  Read Article
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {otherArticles.length > 0 && (
+          <section>
+            <div class="flex items-center space-x-4 mb-8">
+              <h2 class="text-3xl font-bold text-slate-900">More Articles</h2>
+              <div class="flex-grow h-px bg-slate-200"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {otherArticles.map((article) => (
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 flex flex-col group">
+                  <a href={toArticleUrl(article)} class="relative overflow-hidden aspect-video">
+                    <img 
+                      src={getArticleImage(article)}
+                      alt={article.data.title}
+                      class="w-full h-full object-contain bg-slate-50 p-4 transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div class="absolute top-4 left-4">
+                      <span class="bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded uppercase">Appliances</span>
+                    </div>
+                  </a>
+                  <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors line-clamp-2">
+                      <a href={toArticleUrl(article)}>{article.data.title}</a>
+                    </h3>
+                    <p class="text-slate-600 mb-4 flex-grow line-clamp-3">{article.data.description}</p>
+                    <div class="flex items-center justify-between text-sm text-slate-500 mt-auto pt-4 border-t border-slate-100">
+                      <time datetime={getArticleDate(article).toISOString()}>
+                        {getArticleDate(article).toLocaleDateString('en-US', {
+                          month: 'short',
+                          day: 'numeric',
+                          year: 'numeric'
+                        })}
+                      </time>
+                      <span class="font-medium text-slate-900">{article.data.author}</span>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+    ) : (
+      <div class="text-center py-20 bg-white rounded-3xl border-2 border-dashed border-slate-200">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-slate-300 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+        </svg>
+        <p class="text-xl text-slate-500 font-medium">No articles found in this category yet.</p>
+        <a href="/" class="mt-6 inline-block text-blue-600 font-bold hover:underline">Return to Home</a>
+      </div>
+    )}
+  </div>
+</Layout>

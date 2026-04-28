@@ -1,0 +1,325 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-lemon-chicken.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Lemon Chicken",
+  "description": "Juicy roasted Greek lemon chicken with crispy skin, ladolemono sauce, and roasted potatoes. A one-pan Mediterranean classic ready in under an hour.",
+  "image": "/images/greek-lemon-chicken.png",
+  "author": {
+    "@type": "Organization",
+    "name": "BG Greek"
+  },
+  "prepTime": "PT15M",
+  "cookTime": "PT45M",
+  "totalTime": "PT60M",
+  "recipeYield": "4 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": "chicken breast greek recipes, greek recipes with chicken breast, greek lemon chicken, lemon chicken",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "380 calories",
+    "proteinContent": "42g",
+    "fatContent": "18g",
+    "carbohydrateContent": "12g"
+  },
+  "recipeIngredient": [
+    "3 pounds bone-in, skin-on chicken pieces",
+    "1/3 cup fresh lemon juice",
+    "1/4 cup extra virgin olive oil",
+    "6 cloves garlic, minced",
+    "2 tablespoons dried oregano",
+    "1 teaspoon dried thyme",
+    "1 teaspoon salt",
+    "1/2 teaspoon black pepper",
+    "1 lemon, sliced",
+    "1.5 pounds Yukon Gold potatoes, cut into wedges",
+    "1/2 cup chicken broth",
+    "Fresh parsley for garnish"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Whisk lemon juice, olive oil, garlic, oregano, thyme, salt, and pepper to make the ladolemono marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry and coat with marinade. Refrigerate 30 minutes to 4 hours."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange potato wedges in a roasting pan, drizzle with remaining marinade and chicken broth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken skin-side up over potatoes. Roast at 425°F for 45-50 minutes until skin is golden and internal temperature reaches 165°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rest 10 minutes, then serve with pan juices, lemon slices, and fresh parsley."
+    }
+  ]
+};
+---
+
+<Layout 
+  title="Greek Lemon Chicken - Juicy Roasted Chicken Breast with Potatoes"
+  description="The best Greek lemon chicken recipe with crispy skin, tangy ladolemono sauce, and roasted potatoes. Learn the technique for perfectly juicy chicken breast every time."
+  keywords={["chicken breast greek recipes", "greek recipes with chicken breast", "greek lemon chicken", "lemon chicken recipe", "greek chicken with potatoes"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Lemon Chicken with Roasted Potatoes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Lemon Chicken</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        The One-Pan Mediterranean Classic That Never Fails
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p>Few dishes capture the essence of Greek home cooking like <strong>lemon chicken roasted with potatoes</strong>. The combination of crispy golden skin, juicy meat infused with citrus and herbs, and potatoes that have absorbed every drop of pan sauce creates a meal that has sustained Greek families for generations.</p>
+
+        <p>This <strong>Greek lemon chicken</strong> recipe goes beyond the basics. You will learn the ladolemono technique that professional Greek cooks rely on, the science behind keeping <strong>chicken breast</strong> perfectly juicy, and the exact timing that separates a good roast from an extraordinary one.</p>
+
+        <p>While <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a> delivers bold grilled flavors on skewers, this preparation offers a completely different experience: slow-roasted, deeply infused, and built around a pan sauce that becomes part of the meal. Both belong in your rotation of <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a>, but they serve different occasions.</p>
+
+        <hr />
+
+        <h2>What Makes Greek Lemon Chicken Different</h2>
+
+        <p>Lemon chicken exists in many cuisines. Chinese-American cooking coats fried chicken in sweet lemon sauce. Italian piccata pairs thin cutlets with a butter-caper-lemon pan sauce. Greek lemon chicken takes a fundamentally different approach.</p>
+
+        <h3>The Ladolemono Foundation</h3>
+
+        <p>The soul of this dish is <strong>ladolemono</strong> (λαδολέμονο), a cold emulsion of extra virgin olive oil and fresh lemon juice, seasoned with garlic and oregano. Unlike cooked sauces, ladolemono preserves the bright acidity of raw lemon while the olive oil carries fat-soluble flavors deep into the meat.</p>
+
+        <p>During roasting, the ladolemono breaks down and mingles with rendered chicken fat and starchy potato juices to create a pan sauce that requires no additional thickening. This is why Greek cooks insist on roasting chicken directly above the potatoes: everything builds flavor together.</p>
+
+        <h3>Why Chicken Breast Works Here</h3>
+
+        <p>Many <strong>chicken breast Greek recipes</strong> fail because cooks treat breast meat the same as thighs. Breast meat has less intramuscular fat, which means it dries out faster. However, three techniques in this recipe counteract that tendency:</p>
+
+        <ul>
+          <li><strong>Acid-marinating:</strong> The lemon juice in ladolemono gently denatures the surface proteins, allowing the marinade to penetrate and the meat to retain moisture during cooking.</li>
+          <li><strong>Bone-in, skin-on:</strong> The bone conducts heat gently and the skin protects the surface from direct oven heat. Removing the skin before cooking is the fastest path to dry chicken breast.</li>
+          <li><strong>Temperature control:</strong> Pulling the chicken at 160°F instead of 165°F allows carryover cooking to finish the job without overcooking the fibers.</li>
+        </ul>
+
+        <p>If you prefer boneless cuts, pound the <strong>chicken breast</strong> to even thickness before marinating. This prevents the thin end from drying out while the thick end finishes cooking.</p>
+
+        <hr />
+
+        <h2>The Complete Recipe</h2>
+
+        <h3>Ingredients</h3>
+
+        <p><strong>For the Chicken:</strong></p>
+        <ul>
+          <li>3 pounds bone-in, skin-on chicken pieces (thighs, drumsticks, and breasts combined)</li>
+          <li>1 teaspoon salt</li>
+          <li>1/2 teaspoon black pepper</li>
+          <li>1 lemon, thinly sliced for roasting</li>
+        </ul>
+
+        <p><strong>For the Ladolemono Marinade:</strong></p>
+        <ul>
+          <li>1/3 cup fresh lemon juice (about 2 large lemons)</li>
+          <li>1/4 cup extra virgin olive oil</li>
+          <li>6 cloves garlic, minced</li>
+          <li>2 tablespoons dried Greek oregano</li>
+          <li>1 teaspoon dried thyme</li>
+          <li>1/2 teaspoon sweet paprika (optional, for color)</li>
+        </ul>
+
+        <p><strong>For the Potatoes:</strong></p>
+        <ul>
+          <li>1.5 pounds Yukon Gold potatoes, cut into wedges</li>
+          <li>1/2 cup chicken broth</li>
+          <li>2 tablespoons olive oil</li>
+          <li>1 tablespoon lemon juice</li>
+          <li>1 teaspoon dried oregano</li>
+        </ul>
+
+        <p><strong>For Garnish:</strong></p>
+        <ul>
+          <li>Fresh parsley, chopped</li>
+          <li>Lemon wedges for serving</li>
+          <li>Crumbled feta cheese (optional)</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p><strong>Step 1: Prepare the Ladolemono</strong></p>
+        <p>Whisk the lemon juice and olive oil together until emulsified. Add the minced garlic, oregano, thyme, and paprika. The mixture should look slightly creamy and unified, not separated.</p>
+
+        <p><strong>Step 2: Marinate the Chicken</strong></p>
+        <p>Pat the chicken pieces thoroughly dry with paper towels. Season with salt and pepper. Place in a large bowl and pour two-thirds of the ladolemono over the chicken, turning to coat every surface. Cover and refrigerate for at least 30 minutes, up to 4 hours. Reserve the remaining ladolemono for the potatoes.</p>
+
+        <p><strong>Step 3: Prepare the Potato Base</strong></p>
+        <p>Preheat oven to 425°F. Toss the potato wedges with the reserved ladolemono, chicken broth, olive oil, and additional oregano. Spread evenly in a large roasting pan or cast-iron skillet. The potatoes should form a single layer.</p>
+
+        <p><strong>Step 4: Roast</strong></p>
+        <p>Remove chicken from refrigerator 15 minutes before cooking. Arrange the chicken pieces skin-side up directly on top of the potatoes. Tuck lemon slices between and around the chicken. The skin should not touch the liquid below.</p>
+
+        <p>Roast for 45-50 minutes, until the chicken skin is deeply golden and an instant-read thermometer inserted into the thickest part reads 160°F. The potatoes should be tender and the pan juices should be reduced and flavorful.</p>
+
+        <p><strong>Step 5: Rest and Serve</strong></p>
+        <p>Transfer chicken to a serving platter and tent loosely with foil. Rest for 10 minutes. During this time, the internal temperature will rise to 165°F and the juices will redistribute throughout the meat.</p>
+
+        <p>Spoon the pan juices and some potatoes around the chicken. Garnish with fresh parsley, lemon wedges, and crumbled feta if desired.</p>
+
+        <hr />
+
+        <h2>Alternative Cooking Methods</h2>
+
+        <h3>Sheet Pan Method</h3>
+
+        <p>For easier cleanup, use a large sheet pan lined with parchment. Spread potatoes in a single layer and place chicken on top. The results are nearly identical, though the pan sauce may be slightly thinner due to more surface area.</p>
+
+        <h3>Skillet Method (Stovetop Start)</h3>
+
+        <p>Begin by searing the marinated chicken skin-side down in a cast-iron skillet over medium-high heat for 5-6 minutes until the skin crisps. Flip, add the potatoes and liquid around the chicken, then transfer the entire skillet to a 400°F oven for 30-35 minutes. This method produces the crispiest skin.</p>
+
+        <h3>Slow Cooker Adaptation</h3>
+
+        <p>While not traditional, the slow cooker works for busy weeknights. Place potatoes in the bottom of the slow cooker, add the ladolemono and broth, then arrange chicken on top. Cook on low for 6-7 hours or high for 3-4 hours. The chicken will be tender but will lack the crispy skin. For crispiness, broil the chicken pieces for 3-4 minutes after removing from the slow cooker.</p>
+
+        <hr />
+
+        <h2>Choosing the Right Chicken Cut</h2>
+
+        <h3>Bone-In, Skin-On Thighs</h3>
+
+        <p>The most forgiving cut for this recipe. Thighs have more intramuscular fat, which keeps them juicy even if slightly overcooked. They also develop better browning due to the higher fat content rendering during roasting.</p>
+
+        <h3>Chicken Breast (Bone-In, Skin-On)</h3>
+
+        <p>The preferred cut for those seeking leaner results. Bone-in, skin-on breast meat stays significantly juicier than boneless alternatives. Position the breasts in the center of the pan where heat is most consistent, and monitor the internal temperature carefully.</p>
+
+        <h3>Chicken Breast (Boneless, Skinless)</h3>
+
+        <p>Acceptable but requires modifications. Pound to even thickness, reduce marinating time to 30 minutes maximum (the acid will make the surface mushy otherwise), and reduce cooking time to 20-25 minutes at 425°F. Check temperature at 18 minutes.</p>
+
+        <h3>Whole Cut-Up Chicken</h3>
+
+        <p>The traditional Greek approach. A whole chicken cut into 8 pieces provides a mix of dark and white meat, satisfying everyone at the table. Separate the pieces by a few inches in the pan to ensure even cooking.</p>
+
+        <hr />
+
+        <h2>Common Mistakes and How to Avoid Them</h2>
+
+        <h3>Soggy Chicken Skin</h3>
+
+        <p>The number one complaint. If the chicken sits in the liquid during roasting, the skin steams instead of crisps. Always place chicken skin-side up above the liquid level. If using a deep pan, elevate the chicken on a rack above the potatoes.</p>
+
+        <h3>Dry Chicken Breast</h3>
+
+        <p>Usually caused by overcooking. Use an instant-read thermometer and remove chicken at 160°F, not 165°F. The carryover heat during resting will bring it to the safe temperature. Cutting into the chicken to check doneness releases the juices you worked to retain.</p>
+
+        <h3>Bitter Marinade</h3>
+
+        <p>Using bottled lemon juice or excessive lemon zest can create bitterness. Fresh-squeezed juice only. The zest is optional and should be used sparingly if at all, as the pith beneath contains compounds that turn bitter when heated.</p>
+
+        <h3>Mushy Potatoes</h3>
+
+        <p>Usually caused by cutting potato pieces too small or overcrowding the pan. Cut wedges at least 1 inch thick and arrange in a single layer. Yukon Gold potatoes hold their shape better than russets in this preparation.</p>
+
+        <h3>Burnt Garlic</h3>
+
+        <p>Minced garlic burns quickly at 425°F. By incorporating the garlic into the ladolemono emulsion rather than applying it directly to the chicken surface, the oil insulates the garlic from direct heat. Do not add extra garlic to the top of the chicken before roasting.</p>
+
+        <hr />
+
+        <h2>Meal Prep and Storage</h2>
+
+        <p>This recipe works exceptionally well for meal prep. The flavors actually improve overnight as the lemon and garlic continue to penetrate the meat.</p>
+
+        <h3>Make-Ahead Strategy</h3>
+
+        <p>Marinate the chicken up to 24 hours in advance. Prepare the potatoes and ladolemono the morning of cooking. When ready to eat, assemble and roast. Total hands-on time at dinner is under 10 minutes.</p>
+
+        <h3>Storing Leftovers</h3>
+
+        <p>Refrigerate leftover chicken and potatoes separately in airtight containers for up to 4 days. Store the pan juices in a small container; they will gelatinize when cold, which is normal.</p>
+
+        <h3>Reheating</h3>
+
+        <p>Reheat in a 350°F oven for 15-20 minutes, covered with foil to prevent drying. Add a splash of chicken broth to the potatoes before reheating. Avoid the microwave, which makes the skin rubbery and the meat tough.</p>
+
+        <h3>Freezing</h3>
+
+        <p>Cooked chicken freezes well for up to 3 months. Freeze without the potatoes for best texture. Thaw overnight in the refrigerator before reheating.</p>
+
+        <hr />
+
+        <h2>What to Serve with Greek Lemon Chicken</h2>
+
+        <p>The potatoes in this recipe serve as a built-in side dish, but these accompaniments complete the meal:</p>
+
+        <ul>
+          <li><strong>Horiatiki salad</strong> - The classic Greek village salad provides a fresh, crunchy contrast to the rich roasted chicken</li>
+          <li><strong>Tzatziki</strong> - Cool yogurt-cucumber sauce that balances the lemon acidity</li>
+          <li><strong>Warm pita bread</strong> - For soaking up the pan juices</li>
+          <li><strong>Steamed green beans with lemon</strong> - A light vegetable side that echoes the citrus theme</li>
+          <li><strong>Rice pilaf</strong> - Absorbs the pan sauce beautifully</li>
+        </ul>
+
+        <p>For a complete Greek spread, consider adding <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a> as an appetizer or pairing with dishes from our <a href="/greek-recipes">Greek recipes</a> collection.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Can I use chicken breast instead of thighs?</h3>
+
+        <p>Yes. Bone-in, skin-on breast works best. If using boneless breast, pound to even thickness and reduce cooking time to 20-25 minutes. Monitor the internal temperature carefully to avoid drying out.</p>
+
+        <h3>How long should I marinate the chicken?</h3>
+
+        <p>Thirty minutes provides noticeable flavor improvement. Two to four hours is optimal. Beyond four hours, the lemon acid begins to break down the surface proteins too much, creating a mushy texture. This is especially true for <strong>chicken breast</strong>.</p>
+
+        <h3>Can I make this without potatoes?</h3>
+
+        <p>Absolutely. Roast the chicken alone on a sheet pan and serve with rice or crusty bread to soak up the pan juices. The cooking time remains the same.</p>
+
+        <h3>What is ladolemono?</h3>
+
+        <p>Ladolemono is a cold Greek sauce made by emulsifying extra virgin olive oil with fresh lemon juice, garlic, and herbs. It serves as both marinade and finishing sauce in Greek cooking. Unlike vinaigrettes, ladolemono has a creamy consistency achieved through vigorous whisking.</p>
+
+        <h3>Is this the same as Greek chicken souvlaki?</h3>
+
+        <p>No. Souvlaki consists of marinated chicken pieces grilled on skewers, typically served in pita bread with tzatziki. Greek lemon chicken is a whole-piece roast with potatoes. Both use similar flavor profiles but differ in technique, presentation, and serving style. See our <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki recipe</a> for the skewered version.</p>
+
+        <h3>Can I make this recipe in a slow cooker?</h3>
+
+        <p>Yes. Place potatoes on the bottom, pour ladolemono and broth over them, then arrange chicken on top. Cook on low for 6-7 hours or high for 3-4 hours. For crispy skin, broil the chicken for 3-4 minutes after cooking.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p><strong>Greek lemon chicken</strong> represents the best of Mediterranean home cooking: simple ingredients, honest technique, and results that exceed the effort invested. The ladolemono marinade penetrates deep into the meat while the potatoes absorb the concentrated pan juices, creating a complete meal from a single pan.</p>
+
+        <p>Whether you are exploring <strong>chicken breast Greek recipes</strong> for the first time or adding a reliable weeknight dinner to your rotation, this recipe delivers consistent, flavorful results. The techniques you learn here—proper marinating, temperature control, and resting—apply across all Greek chicken preparations and will improve your cooking beyond this single dish.</p>
+
+        <p>For more Mediterranean chicken ideas, explore our complete collection of <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a> or visit the main <a href="/greek-recipes">Greek recipes</a> hub for dozens of authentic dishes.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

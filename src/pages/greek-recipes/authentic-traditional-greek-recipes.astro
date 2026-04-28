@@ -1,0 +1,271 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AuthenticGreekRecipesGrid from '../../components/authentic-greek-recipes-grid.astro';
+
+const heroImage = "/images/authentic-greek-recipes.png";
+---
+
+<Layout 
+  title="Authentic Traditional Greek Recipes - Time-Honored Mediterranean Classics"
+  description="Discover authentic traditional Greek recipes passed down through generations. From moussaka to pastitsio, learn the techniques behind Greece's most beloved classics."
+  showTOC={true}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Authentic Traditional Greek Recipes" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Authentic Traditional Greek Recipes</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        Time-Honored Mediterranean Classics
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+        <p>The culinary traditions of Greece represent one of the world's oldest continuous food cultures, with roots extending back thousands of years. These <strong>authentic Greek recipes</strong> have been preserved and passed down through generations, maintaining their essential character while adapting to changing times.</p>
+
+        <p>What distinguishes <strong>traditional Greek recipes</strong> from modern interpretations is their adherence to time-honored techniques and regional ingredients. These are the dishes prepared in Greek village kitchens, at family celebrations, and during religious observances. They represent not merely sustenance but cultural heritage embodied in food.</p>
+
+        <p>This exploration of <strong>classic Greek recipes</strong> covers the essential preparations that define the cuisine. From the layered complexity of moussaka to the humble simplicity of fasolada, these recipes provide a comprehensive introduction to authentic Greek home cooking and represent one dimension of the broader world of <a href="/greek-recipes">traditional Greek recipes</a>.</p>
+
+        <hr />
+
+        <h2>The Character of Traditional Greek Cooking</h2>
+
+        <p>Authentic Greek cuisine developed in a specific geographical and cultural context. The mountainous mainland, countless islands, and surrounding seas created distinct regional variations while shared historical experiences produced common threads throughout the cuisine.</p>
+
+        <h3>Regional Diversity</h3>
+
+        <p>Greek cooking varies significantly by region. The Peloponnese is known for rich stews and olive oil-based dishes. The islands emphasize seafood and simpler preparations. Northern Greece shows influences from neighboring Balkan cuisines. Understanding these regional differences enriches appreciation of the cuisine's breadth.</p>
+
+        <p>Despite this diversity, certain elements unite Greek cooking across regions. The prominence of olive oil, the use of lemon and oregano, the importance of fresh vegetables, and the tradition of philoxenia—generous hospitality—appear everywhere.</p>
+
+        <h3>Seasonal and Religious Cycles</h3>
+
+        <p>Traditional Greek cooking follows natural rhythms. Certain dishes associate with specific seasons: artichokes in spring, tomatoes in summer, wild greens after winter rains. Religious observances also shape the culinary calendar. Lenten periods require vegan preparations. Easter demands specific celebratory foods. Christmas and New Year have their own traditional dishes.</p>
+
+        <p>These cycles are not merely customs but practical adaptations to climate and resource availability that have proven their wisdom over centuries.</p>
+
+        <hr />
+
+        <h2>Essential Traditional Recipes</h2>
+
+        <p>The following recipes represent the core repertoire of authentic Greek cooking. Mastering these provides foundation for countless variations and regional adaptations.</p>
+
+        <h3>Moussaka</h3>
+
+        <p>This iconic casserole exemplifies the complexity possible in Greek cuisine. Layers of eggplant, spiced meat sauce, and béchamel create a dish that is simultaneously rustic and elegant.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>3 large eggplants, sliced</li>
+          <li>1.5 pounds ground lamb or beef</li>
+          <li>1 large onion, grated</li>
+          <li>2 cloves garlic, minced</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>1/2 cup red wine</li>
+          <li>1 teaspoon cinnamon</li>
+          <li>1/2 teaspoon allspice</li>
+          <li>1/4 cup fresh parsley, chopped</li>
+          <li>1/2 cup olive oil, divided</li>
+          <li>Salt and pepper</li>
+          <li>For béchamel: 4 tablespoons butter, 1/4 cup flour, 2 cups milk, 2 egg yolks, 1/2 cup grated kefalotyri or Parmesan</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Slice eggplants and salt generously. Let drain for 30 minutes to remove bitterness. Rinse and pat dry. Fry or brush with olive oil and roast at 400°F until tender and golden.</p>
+
+        <p>For meat sauce, sauté onion in olive oil until soft. Add garlic and cook 1 minute. Add ground meat and brown thoroughly. Add tomatoes, wine, cinnamon, allspice, parsley, salt, and pepper. Simmer 30 minutes until thickened.</p>
+
+        <p>For béchamel, melt butter and whisk in flour. Cook 2 minutes. Gradually add milk, whisking constantly until smooth and thickened. Remove from heat. Temper egg yolks with a little hot sauce, then whisk into béchamel. Stir in cheese.</p>
+
+        <p>Layer eggplant, meat sauce, and béchamel in a baking dish. Bake at 375°F for 45 minutes until golden and bubbling. Rest 20 minutes before serving.</p>
+
+        <h3>Pastitsio</h3>
+
+        <p>Often called Greek lasagna, pastitsio is properly understood as a distinct dish with unique character. The cinnamon-scented meat sauce and tubular pasta create something entirely different from its Italian counterpart.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>1 pound bucatini or thick spaghetti</li>
+          <li>1.5 pounds ground beef</li>
+          <li>1 large onion, grated</li>
+          <li>2 cloves garlic, minced</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>1/2 cup red wine</li>
+          <li>1 teaspoon cinnamon</li>
+          <li>1/4 teaspoon nutmeg</li>
+          <li>1/2 cup olive oil</li>
+          <li>1/2 cup grated kefalotyri or Parmesan</li>
+          <li>2 eggs, beaten</li>
+          <li>For béchamel: 5 tablespoons butter, 1/3 cup flour, 3 cups milk, 3 egg yolks, 1 cup grated cheese</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Cook pasta until al dente. Drain and toss with 2 tablespoons olive oil, 1/4 cup cheese, and beaten eggs. Set aside.</p>
+
+        <p>For meat sauce, sauté onion in olive oil until golden. Add garlic and cook 1 minute. Add beef and brown thoroughly. Add tomatoes, wine, cinnamon, nutmeg, salt, and pepper. Simmer 45 minutes until thick.</p>
+
+        <p>Prepare béchamel as for moussaka, using larger quantities.</p>
+
+        <p>Layer half the pasta in a buttered baking dish. Top with all the meat sauce. Layer remaining pasta. Pour béchamel over top. Sprinkle with remaining cheese. Bake at 375°F for 45-50 minutes until golden. Rest 20 minutes before serving.</p>
+
+        <h3>Stifado</h3>
+
+        <p>This beef stew demonstrates the Greek mastery of slow-cooked dishes. The quantity of onions—traditionally equal to the meat—creates a sweet, rich sauce that defines the preparation.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>2 pounds beef stew meat, cubed</li>
+          <li>2 pounds small pearl onions, peeled</li>
+          <li>1/2 cup olive oil</li>
+          <li>1/2 cup red wine vinegar</li>
+          <li>1 cup red wine</li>
+          <li>2 cloves garlic, minced</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>2 tablespoons tomato paste</li>
+          <li>1 cinnamon stick</li>
+          <li>3 cloves</li>
+          <li>1 teaspoon sugar</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Season beef with salt and pepper. Brown in olive oil in batches. Remove and set aside.</p>
+
+        <p>Add onions to the pot and sauté until lightly golden. Add garlic and cook 1 minute. Add vinegar and scrape up browned bits. Add wine, tomatoes, tomato paste, cinnamon, cloves, sugar, and beef.</p>
+
+        <p>Bring to a boil, then reduce heat to very low. Cover and simmer 2-2.5 hours until beef is fork-tender and onions have melted into the sauce. Remove cinnamon stick before serving.</p>
+
+        <h3>Youvetsi</h3>
+
+        <p>This baked orzo dish represents the Greek tradition of oven-baked pasta preparations. Chicken and orzo cook together in a rich tomato sauce, creating a comforting one-dish meal.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>6 chicken thighs, bone-in, skin-on</li>
+          <li>2 cups orzo pasta</li>
+          <li>1 large onion, diced</li>
+          <li>3 cloves garlic, minced</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>2 cups chicken broth</li>
+          <li>1/2 cup red wine</li>
+          <li>1/4 cup olive oil</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>1 bay leaf</li>
+          <li>1/2 cup grated kefalotyri or Parmesan</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Season chicken with salt, pepper, and oregano. Brown in olive oil in an oven-safe pot. Remove and set aside.</p>
+
+        <p>Sauté onion until soft. Add garlic and cook 1 minute. Add orzo and toast 2 minutes. Add tomatoes, broth, wine, and bay leaf. Bring to a simmer.</p>
+
+        <p>Nestle chicken into the orzo. Cover and bake at 375°F for 45 minutes. Remove cover, sprinkle with cheese, and bake 15 minutes more until golden.</p>
+
+        <h3>Yemista</h3>
+
+        <p>Stuffed vegetables represent the Greek art of ladera—olive oil-based dishes. Tomatoes, peppers, zucchini, and eggplant are filled with herbed rice and baked until meltingly tender.</p>
+
+        <p><strong>Ingredients:</strong></p>
+        <ul>
+          <li>4 large tomatoes</li>
+          <li>2 bell peppers</li>
+          <li>2 zucchini</li>
+          <li>1 eggplant (optional)</li>
+          <li>1.5 cups rice</li>
+          <li>1 large onion, grated</li>
+          <li>3 cloves garlic, minced</n          <li>1/2 cup fresh parsley, chopped</li>
+          <li>1/4 cup fresh mint, chopped</li>
+          <li>1/3 cup olive oil, plus more for drizzling</li>
+          <li>1 can (14 ounces) crushed tomatoes</li>
+          <li>2 potatoes, cut into wedges (for the pan)</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <p><strong>Method:</strong></p>
+        <p>Cut tops off tomatoes and peppers. Scoop out flesh and seeds, reserving tomato pulp. Cut zucchini and eggplant in half lengthwise and scoop out centers.</p>
+
+        <p>Sauté onion in olive oil until soft. Add garlic and cook 1 minute. Add rice and toast 2 minutes. Add reserved tomato pulp, crushed tomatoes, herbs, salt, and pepper. Cook 5 minutes. Remove from heat.</p>
+
+        <p>Fill vegetables three-quarters full with rice mixture. Arrange in a baking dish with potato wedges. Drizzle generously with olive oil. Add water to come halfway up vegetables.</p>
+
+        <p>Cover and bake at 375°F for 45 minutes. Uncover and bake 30 minutes more until vegetables are tender and rice is cooked.</p>
+
+        <hr />
+
+        <h2>Traditional Techniques Worth Mastering</h2>
+
+        <h3>Working with Eggplant</h3>
+
+        <p>Many traditional recipes require proper eggplant preparation. Salting removes bitterness and excess moisture. Roasting rather than frying reduces oil absorption while developing flavor. These techniques transform eggplant from potentially problematic to silky and delicious.</p>
+
+        <h3>The Art of the Avgolemono</h3>
+
+        <p>This egg-lemon sauce thickens soups and dresses vegetables. The key is tempering—adding hot liquid slowly to beaten eggs to prevent curdling. Mastering avgolemono opens doors to numerous classic preparations.</p>
+
+        <h3>Slow Cooking</h3>
+
+        <p>Many traditional dishes cannot be rushed. Stifado, kokkinisto, and braised vegetables develop depth only through extended, gentle cooking. These are weekend projects, not weeknight meals, but the results justify the investment.</p>
+
+        <h3>Proper Use of Olive Oil</h3>
+
+        <p>Traditional Greek cooking uses olive oil generously. It is not merely a cooking medium but a primary ingredient. Understanding when to add it—at the beginning for sautéing, at the end for finishing—makes the difference between good and exceptional results.</p>
+
+        <hr />
+
+        <h2>Preserving Tradition in Modern Kitchens</h2>
+
+        <p>Cooking traditional recipes in contemporary settings requires adaptation without compromise. Quality ingredients remain essential—seek out authentic feta, good olive oil, and fresh herbs. Time-saving techniques can help: canned tomatoes when fresh are unavailable, food processors for chopping, slow cookers for braises.</p>
+
+        <p>But some elements cannot be rushed. The slow caramelization of onions, the gradual melding of flavors in a stew, the resting time for baked dishes—these remain non-negotiable.</p>
+
+        <p>The reward is connection to a culinary tradition that has sustained generations. These recipes carry history, geography, and culture in every bite.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What makes a recipe "authentic"?</h3>
+
+        <p>Authenticity in Greek cooking means adherence to traditional techniques and ingredient combinations. It does not require impossible-to-source ingredients or prohibit sensible adaptations. The spirit of the recipe matters more than rigid adherence to every detail.</p>
+
+        <h3>Are traditional Greek recipes difficult?</h3>
+
+        <p>Some are, some are not. Many traditional dishes are quite simple. Others, like moussaka, involve multiple components and require time. The recipes in this collection span the range, allowing cooks to choose based on their skill level and available time.</p>
+
+        <h3>Can traditional recipes be made ahead?</h3>
+
+        <p>Absolutely. Most traditional Greek dishes improve with time. Stews and braises taste better the next day. Baked dishes can be assembled in advance. This make-ahead quality makes them practical for entertaining.</p>
+
+        <h3>Where can I find authentic ingredients?</h3>
+
+        <p>Greek or Middle Eastern markets offer the best selection. Online sources provide access to specialty items. Some ingredients—good olive oil, fresh vegetables, quality meat—are available anywhere but require careful selection.</p>
+
+        <h3>How do I learn more about regional variations?</h3>
+
+        <p>Each region of Greece has distinct specialties. Exploring cookbooks focused on specific areas, seeking out Greek cooking classes, and connecting with Greek home cooks all deepen understanding of the cuisine's diversity.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>Authentic traditional Greek recipes offer more than instructions for preparing food. They provide connection to a living culinary tradition that has evolved over millennia while maintaining its essential character.</p>
+
+        <p>These recipes reward patience, respect for ingredients, and attention to technique. They demonstrate that the best cooking does not require novelty or complexity—only quality, care, and time.</p>
+
+        <p>The dishes presented here represent starting points. As familiarity grows, so does confidence to adapt, improvise, and make these recipes your own while honoring their origins.</p>
+      </div>
+    </div>
+  </div>
+
+  <AuthenticGreekRecipesGrid maxCards={4} />
+</Layout>

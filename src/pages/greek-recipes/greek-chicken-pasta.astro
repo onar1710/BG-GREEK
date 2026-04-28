@@ -1,0 +1,350 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-chicken-pasta.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Chicken Pasta",
+  "description": "Greek chicken pasta with lemon-herb sauce, sun-dried tomatoes, artichoke hearts, and crumbled feta. A 30-minute Mediterranean weeknight dinner that outperforms any Italian-American version.",
+  "image": "/images/greek-chicken-pasta.png",
+  "author": {
+    "@type": "Organization",
+    "name": "BG Greek"
+  },
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M",
+  "recipeYield": "4 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": "greek recipes pasta, greek recipes with chicken, greek chicken pasta, chicken pasta recipe",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "520 calories",
+    "proteinContent": "38g",
+    "fatContent": "18g",
+    "carbohydrateContent": "52g"
+  },
+  "recipeIngredient": [
+    "12 ounces penne or fusilli pasta",
+    "1.5 pounds boneless, skinless chicken breast",
+    "3 tablespoons olive oil",
+    "4 cloves garlic, minced",
+    "1/2 cup sun-dried tomatoes in oil, sliced",
+    "1 can (14 oz) artichoke hearts, drained and quartered",
+    "1/2 cup kalamata olives, halved",
+    "1/2 cup chicken broth",
+    "1/4 cup fresh lemon juice",
+    "1 teaspoon lemon zest",
+    "2 teaspoons dried oregano",
+    "1/2 teaspoon dried thyme",
+    "1 cup crumbled feta cheese",
+    "1/4 cup fresh parsley, chopped",
+    "Salt and pepper to taste"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cook pasta in salted boiling water until al dente. Reserve 1 cup of pasta water before draining."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season and sear chicken breast in olive oil until golden and cooked through. Rest 5 minutes, then slice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sauté garlic, sun-dried tomatoes, and artichoke hearts. Deglaze with chicken broth and lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss pasta with sauce, sliced chicken, olives, feta, and parsley. Adjust with pasta water if needed."
+    }
+  ]
+};
+---
+
+<Layout 
+  title="Greek Chicken Pasta - Lemon-Herb Sauce, Feta, Ready in 30 Minutes"
+  description="The best Greek chicken pasta recipe with lemon-herb sauce, sun-dried tomatoes, artichoke hearts, and feta. Includes creamy version, pasta shape guide, and meal prep tips."
+  keywords={["greek recipes pasta", "greek recipes with chicken", "greek chicken pasta", "chicken pasta recipe", "mediterranean chicken pasta"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-emerald-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Chicken Pasta with Feta and Lemon-Herb Sauce" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Chicken Pasta</h1>
+      <p class="text-xl md:text-2xl text-emerald-100 max-w-3xl mx-auto leading-relaxed">
+        Lemon, Herbs, Feta, and 30 Minutes to the Table
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p><strong>Greek chicken pasta</strong> sits at the intersection of two comfort food traditions: the bold, sun-drenched flavors of Greece and the satisfying simplicity of a pasta dinner. The combination of lemon, oregano, garlic, and olive oil with tender chicken and briny toppings like feta, olives, and artichoke hearts creates a dish that is brighter and more complex than a standard chicken pasta, yet just as fast to prepare.</p>
+
+        <p>Most recipes for this dish treat it as a basic toss-and-serve. This page goes further. You will learn why certain pasta shapes work better than others for capturing Greek-style sauces, which cheese delivers the best result for each version, and how to build a creamy variation that does not rely on heavy cream. If you are working through a set of <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a>, this one fills the weeknight-fast niche that <a href="/greek-recipes/chicken-souvlaki-recipe">souvlaki</a> and <a href="/greek-recipes/greek-lemon-chicken">roast lemon chicken</a> do not.</p>
+
+        <hr />
+
+        <h2>What Makes Greek Chicken Pasta Different from Italian</h2>
+
+        <p>The distinction is not just about adding feta to an Italian pasta. Greek and Italian cooking approach flavor building from different directions.</p>
+
+        <h3>Acid as the Foundation</h3>
+
+        <p>Italian pasta sauces often build depth through long simmering: tomatoes reduce, garlic mellows, and fats emulsify over time. Greek cooking starts with bright, immediate acid. Lemon juice and red wine vinegar are added near the end of cooking, preserving their sharpness. The result is a sauce that tastes vibrant and fresh rather than deep and slow-cooked.</p>
+
+        <h3>Fat Source</h3>
+
+        <p>Where Italian cooking relies on butter, pancetta, or Parmesan for richness, Greek cooking uses extra virgin olive oil and brined cheeses like feta. The fat carries different flavor compounds: olive oil brings peppery, grassy notes that complement lemon and oregano, while butter carries richness that pairs with cream and basil.</p>
+
+        <h3>Herb Profile</h3>
+
+        <p>Dried oregano is the backbone of Greek chicken pasta. It is used generously, not as a garnish but as a primary flavor. Fresh dill, parsley, or mint appear as finishing herbs. Italian chicken pasta leans on basil, rosemary, or thyme. The herb choice alone shifts the entire flavor profile of the dish.</p>
+
+        <hr />
+
+        <h2>The Complete Recipe</h2>
+
+        <h3>Ingredients</h3>
+
+        <p><strong>For the Pasta:</strong></p>
+        <ul>
+          <li>12 ounces penne, fusilli, or cavatappi</li>
+          <li>Salt for the pasta water</li>
+        </ul>
+
+        <p><strong>For the Chicken:</strong></p>
+        <ul>
+          <li>1.5 pounds boneless, skinless chicken breast</li>
+          <li>2 tablespoons olive oil</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>1/2 teaspoon salt</li>
+          <li>1/4 teaspoon black pepper</li>
+        </ul>
+
+        <p><strong>For the Sauce:</strong></p>
+        <ul>
+          <li>1 tablespoon olive oil</li>
+          <li>4 cloves garlic, minced</li>
+          <li>1/2 cup sun-dried tomatoes in oil, drained and sliced</li>
+          <li>1 can (14 oz) artichoke hearts, drained and quartered</li>
+          <li>1/2 cup kalamata olives, halved</li>
+          <li>1/2 cup chicken broth</li>
+          <li>1/4 cup fresh lemon juice</li>
+          <li>1 teaspoon lemon zest</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>1/2 teaspoon dried thyme</li>
+        </ul>
+
+        <p><strong>For Finishing:</strong></p>
+        <ul>
+          <li>1 cup crumbled feta cheese</li>
+          <li>1/4 cup fresh parsley, chopped</li>
+          <li>Extra virgin olive oil for drizzling</li>
+          <li>Lemon wedges for serving</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p><strong>Step 1: Cook the Pasta</strong></p>
+        <p>Bring a large pot of generously salted water to a rolling boil. Cook the pasta until 1 minute short of al dente (it will finish cooking in the sauce). Reserve 1 cup of starchy pasta water before draining. This water is your safety net: if the sauce tightens too much, a splash of pasta water loosens it while adding body.</p>
+
+        <p><strong>Step 2: Sear the Chicken</strong></p>
+        <p>While the pasta cooks, season the chicken breast with oregano, salt, and pepper. Heat olive oil in a large skillet over medium-high heat until shimmering. Add the chicken and sear without moving for 5-6 minutes until a golden crust forms. Flip and cook another 5-6 minutes until the internal temperature reaches 160°F. Transfer to a cutting board, tent with foil, and rest for 5 minutes. Slice into thin strips.</p>
+
+        <p><strong>Step 3: Build the Sauce</strong></p>
+        <p>In the same skillet (do not wipe it; the fond from the chicken is flavor), add another tablespoon of olive oil. Sauté the garlic for 30 seconds until fragrant. Add the sun-dried tomatoes and artichoke hearts, cooking for 2 minutes. Pour in the chicken broth and lemon juice, scraping the bottom of the pan to deglaze. Add the oregano, thyme, and lemon zest. Simmer for 2 minutes.</p>
+
+        <p><strong>Step 4: Combine</strong></p>
+        <p>Add the drained pasta to the skillet and toss to coat in the sauce. If the mixture looks dry, add pasta water a few tablespoons at a time until the sauce clings to the pasta. Add the sliced chicken, kalamata olives, and half the feta. Toss gently to combine.</p>
+
+        <p><strong>Step 5: Serve</strong></p>
+        <p>Transfer to a serving platter or individual bowls. Top with remaining feta, fresh parsley, a generous drizzle of extra virgin olive oil, and lemon wedges on the side.</p>
+
+        <hr />
+
+        <h2>Pasta Shape Guide: Which One to Choose</h2>
+
+        <p>The pasta shape matters more than most cooks realize, especially for a sauce built on olive oil and lemon juice rather than a thick, clingy tomato or cream base.</p>
+
+        <h3>Best Choices</h3>
+
+        <ul>
+          <li><strong>Penne:</strong> The tubular shape catches pieces of garlic, sun-dried tomato, and small olive fragments inside the tube. The ridged variety (penne rigate) holds sauce better than smooth penne.</li>
+          <li><strong>Fusilli:</strong> The spiral shape traps the lemon-olive oil sauce in its grooves. Every forkful carries sauce and small ingredients. This is the best all-around shape for this dish.</li>
+          <li><strong>Cavatappi:</strong> The corkscrew shape with ridges provides maximum sauce adhesion. Excellent choice if you can find it.</li>
+          <li><strong>Radiatori:</strong> The ruffled, chunky shape grabs onto everything. Not traditional, but extremely functional for this style of sauce.</li>
+        </ul>
+
+        <h3>Acceptable Choices</h3>
+
+        <ul>
+          <li><strong>Rigatoni:</strong> Works well but the large tubes may overpower the smaller ingredients.</li>
+          <li><strong>Rotini:</strong> Similar to fusilli but with tighter spirals. Good option.</li>
+          <li><strong>Orzo:</strong> Works for a cold pasta salad version but gets lost in a hot dish.</li>
+        </ul>
+
+        <h3>Avoid</h3>
+
+        <ul>
+          <li><strong>Spaghetti/linguine:</strong> Long, smooth strands do not hold olive oil-based sauces well. The sauce slides off and pools at the bottom of the bowl.</li>
+          <li><strong>Angel hair:</strong> Too thin to stand up to the chunky ingredients.</li>
+          <li><strong>Lasagna sheets:</strong> Obviously wrong for this application.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Greek Cheese Guide for Pasta</h2>
+
+        <p>Not all feta is equal, and feta is not the only Greek cheese that works in pasta.</p>
+
+        <h3>Feta</h3>
+
+        <p>The default choice. Bulgarian or Greek feta made from sheep's milk has a creamier, tangier profile than cow's milk feta. Look for feta sold in brine rather than pre-crumbled dry packages. Brined feta is moister and melts slightly when tossed with hot pasta, creating small pockets of creamy, salty richness. Crumble it by hand for irregular pieces that melt unevenly in a more interesting way.</p>
+
+        <h3>Halloumi</h3>
+
+        <p>This Cypriot cheese does not melt; it crisps. Cut halloumi into cubes, pan-fry until golden on all sides, and add to the finished pasta as a textural element. The salty, squeaky cheese against the soft pasta and tender chicken creates a contrast that feta alone cannot provide. Jamie Oliver uses grated halloumi as a finishing touch on his version of this dish, and it works well as a Parmesan substitute.</p>
+
+        <h3>Kasseri</h3>
+
+        <p>A mild, slightly elastic Greek cheese that melts beautifully. If you want a gooey, stretchy element in your pasta, kasseri is the right choice. It lacks the sharp tang of feta but adds a creamy richness that balances the lemon acidity.</p>
+
+        <h3>Combining Cheeses</h3>
+
+        <p>The best approach for this dish is a combination: crumbled feta for tang and salt during the toss, and a small amount of grated halloumi or kasseri as a finishing element on top. This gives you both the briny punch of feta and the textural interest of a firmer cheese.</p>
+
+        <hr />
+
+        <h2>Creamy Version: Without Heavy Cream</h2>
+
+        <p>The most common variation people search for is a creamy Greek chicken pasta. Most recipes achieve this by adding heavy cream, which works but masks the bright lemon-herb character that defines the dish. Here are three better approaches.</p>
+
+        <h3>Yogurt Cream Sauce</h3>
+
+        <p>Stir 1/2 cup of full-fat Greek yogurt into the finished sauce off the heat. The yogurt adds creaminess and tang while preserving the Mediterranean flavor profile. Important: add it off the heat and toss quickly. Direct heat will cause the yogurt to curdle.</p>
+
+        <h3>Sun-Dried Tomato Cream</h3>
+
+        <p>Blend 1/3 cup of the sun-dried tomatoes (plus a tablespoon of their oil) with 1/4 cup of the pasta cooking water until smooth. Stir this paste into the sauce. The emulsified tomatoes create a creamy, intensely flavored sauce without any dairy. This is the most flavorful option.</p>
+
+        <h3>Feta Cream</h3>
+
+        <p>Reserve 1/2 cup of the crumbled feta and blend it with 1/4 cup of hot pasta water until smooth. Stir this into the finished pasta. The feta melts into a creamy, tangy sauce that clings to every piece of pasta. This is the most authentically Greek approach.</p>
+
+        <hr />
+
+        <h2>One-Pot Method for Meal Prep</h2>
+
+        <p>If you want to minimize cleanup and prepare this dish in advance, the one-pot method works with a few modifications.</p>
+
+        <h3>Adaptation</h3>
+
+        <p>Use a deep skillet or Dutch oven. Sear the chicken first and set aside. In the same pot, build the sauce, then add the uncooked pasta directly with 2 cups of chicken broth (instead of boiling separately). Cover and simmer for 12-15 minutes, stirring every 3-4 minutes to prevent sticking. The pasta absorbs the broth and develops a more concentrated flavor than the traditional boil-and-toss method.</p>
+
+        <h3>Meal Prep Storage</h3>
+
+        <p>Cooked Greek chicken pasta refrigerates well for 3-4 days. Store in airtight containers. When reheating, add a splash of chicken broth or lemon juice to revive the sauce, as the pasta absorbs liquid during storage. Reheat in a skillet over medium heat for best texture, or microwave in 90-second intervals, stirring between.</p>
+
+        <h3>Cold Pasta Salad Variation</h3>
+
+        <p>This recipe adapts well to a cold pasta salad for summer meals. Undercook the pasta by 2 minutes, rinse under cold water, and toss with all the ingredients plus an extra tablespoon of olive oil and lemon juice. The flavors develop further as it sits in the refrigerator. It keeps for 3 days and works well for packed lunches or potlucks.</p>
+
+        <hr />
+
+        <h2>Common Mistakes and How to Avoid Them</h2>
+
+        <h3>Dry Pasta</h3>
+
+        <p>The most common complaint. If the finished dish looks and tastes dry, the sauce was too tight. Always reserve pasta water and add it gradually until the sauce has enough body to coat the pasta. Olive oil-based sauces thin out as they cool, so err on the side of slightly saucier when serving hot.</p>
+
+        <h3>Dry Chicken</h3>
+
+        <p>Overcooked chicken breast is the culprit. Pull the chicken at 160°F, not 165°F. The carryover heat during resting brings it to the safe temperature. If you are worried about timing, pound the breast to even thickness before cooking so both ends finish at the same time.</p>
+
+        <h3>Burnt Garlic</h3>
+
+        <p>Garlic burns in seconds at the temperatures needed for searing. Add it to the pan after the sun-dried tomatoes and artichokes, which act as a buffer. The moisture from the vegetables prevents the garlic from hitting the hot pan surface directly.</p>
+
+        <h3>Mushy Artichoke Hearts</h3>
+
+        <p>Canned artichoke hearts are already cooked. Add them late in the process and cook only long enough to warm through and pick up the garlic flavor. Extended cooking turns them to mush.</p>
+
+        <h3>Feta That Disappears</h3>
+
+        <p>If you add all the feta to the hot skillet, it melts completely and you lose the distinct crumbles. Add half during the toss (for flavor) and the other half on top just before serving (for texture and visual appeal).</p>
+
+        <h3>Flat Flavor</h3>
+
+        <p>If the dish tastes one-dimensional, it is almost certainly missing acid or salt. Add more lemon juice first. If that does not fix it, add salt. If the dish still tastes flat, a splash of red wine vinegar will wake it up. Greek cooking relies on bright acid to balance the olive oil richness.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What pasta shape is best for Greek chicken pasta?</h3>
+
+        <p>Fusilli, penne, or cavatappi. Short, ridged shapes hold the olive oil-based sauce and trap small ingredients like garlic, olive slices, and sun-dried tomato pieces. Avoid long, smooth pasta like spaghetti, which does not hold this style of sauce.</p>
+
+        <h3>Can I use chicken thighs instead of breast?</h3>
+
+        <p>Yes. Boneless, skinless thighs work well and are more forgiving if slightly overcooked. They add more richness to the dish. Adjust cooking time: thighs need an additional 2-3 minutes per side compared to breast.</p>
+
+        <h3>Can I make this creamy without heavy cream?</h3>
+
+        <p>Yes. Blend sun-dried tomatoes with pasta water for an emulsified sauce, or stir Greek yogurt in off the heat. Both methods create creaminess while preserving the bright Greek flavor profile. See the creamy version section above for detailed instructions.</p>
+
+        <h3>Is this the same as Greek lemon chicken pasta?</h3>
+
+        <p>This recipe uses lemon as a primary flavor component, so the terms overlap. However, the full Greek chicken pasta experience includes briny elements (olives, feta, artichokes) that a simple lemon pasta does not. If you want a pure lemon-forward dish, see our <a href="/greek-recipes/greek-lemon-chicken">Greek lemon chicken</a> recipe.</p>
+
+        <h3>Can I use feta cheese from a container or should it be in brine?</h3>
+
+        <p>Brined feta is significantly better. It is moister, tangier, and melts partially when tossed with hot pasta, creating pockets of creamy saltiness. Pre-crumbled dry feta tends to be chalky and bland. If brined feta is unavailable, crumble block feta yourself and add a tiny splash of lemon juice to the crumbles before using.</p>
+
+        <h3>How do I reheat leftover Greek chicken pasta?</h3>
+
+        <p>Reheat in a skillet over medium heat with a splash of chicken broth or lemon juice. The pasta absorbs liquid during storage, so the added liquid revives the sauce. Avoid the microwave if possible, as it makes the chicken rubbery and the feta tough.</p>
+
+        <hr />
+
+        <h2>What to Serve with Greek Chicken Pasta</h2>
+
+        <p>This dish is a complete meal, but these sides complement it well:</p>
+
+        <ul>
+          <li><strong>Horiatiki salad:</strong> Classic Greek village salad with tomatoes, cucumbers, olives, and feta in a separate form</li>
+          <li><strong>Warm pita bread:</strong> For scooping up any sauce left in the bowl</li>
+          <li><strong>Tzatziki:</strong> A cool yogurt-cucumber sauce that contrasts the warm, lemony pasta</li>
+          <li><strong>Roasted vegetables:</strong> Zucchini, eggplant, or bell peppers roasted with olive oil and oregano</li>
+          <li><strong>Crusty bread:</strong> To soak up the lemon-olive oil sauce</li>
+        </ul>
+
+        <p>For a full Greek dinner spread, start with <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a> as an appetizer, serve this pasta as the main, and add a dessert from the <a href="/greek-recipes">Greek recipes</a> collection.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p><strong>Greek chicken pasta</strong> delivers the brightness of lemon and oregano, the saltiness of feta and olives, and the satisfaction of a complete pasta dinner in under 30 minutes. The key to making it better than the versions published by major recipe sites is attention to three details: choosing the right pasta shape for the sauce, using brined feta instead of dry, and building the sauce with pasta water for proper body.</p>
+
+        <p>Whether you make the classic version, the creamy feta variation, or the one-pot meal prep adaptation, the foundation remains the same: bright acid, quality olive oil, and generous herbs. These elements define Greek cooking and distinguish this dish from the dozens of generic chicken pasta recipes available online.</p>
+
+        <p>For more Mediterranean chicken ideas, explore the complete <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a> collection, including <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a>, <a href="/greek-recipes/greek-lemon-chicken">Greek lemon chicken</a>, and <a href="/greek-recipes/greek-chicken-gyro">Greek chicken gyro</a>, or visit the main <a href="/greek-recipes">Greek recipes</a> hub.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

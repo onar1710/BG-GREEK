@@ -1,0 +1,342 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-vegan-moussaka.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Greek Vegan Moussaka",
+    "description": "Authentic-tasting vegan Greek moussaka with rich lentil-mushroom ragù and a creamy cashew béchamel. No dairy, no meat, all the flavor of the original.",
+    "image": "/images/greek-vegan-moussaka.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT40M",
+    "cookTime": "PT1H",
+    "totalTime": "PT1H40M",
+    "recipeYield": "8 servings",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "vegan moussaka, greek vegan moussaka, vegan greek recipes, dairy-free moussaka, lentil moussaka",
+    "recipeIngredient": [
+      "2 large eggplants, sliced 1/4 inch thick",
+      "3 tablespoons olive oil plus more for brushing",
+      "1 large yellow onion, finely diced",
+      "4 cloves garlic, minced",
+      "8 oz cremini mushrooms, finely chopped",
+      "1 cup brown or green lentils, cooked",
+      "1 can (14 oz) crushed tomatoes",
+      "2 tablespoons tomato paste",
+      "1 teaspoon ground cinnamon",
+      "1 teaspoon ground cumin",
+      "1/2 teaspoon ground allspice",
+      "1/2 teaspoon dried oregano",
+      "1/4 teaspoon ground nutmeg",
+      "1/2 cup dry red wine",
+      "1 cup vegetable broth",
+      "1 tablespoon soy sauce",
+      "Salt and black pepper to taste",
+      "For the béchamel: 1 1/2 cups raw cashews soaked 2 hours",
+      "1 cup unsweetened oat milk",
+      "3 tablespoons nutritional yeast",
+      "2 tablespoons olive oil",
+      "1 tablespoon lemon juice",
+      "1/2 teaspoon garlic powder",
+      "1/4 teaspoon ground nutmeg",
+      "Salt to taste"
+    ],
+    "recipeInstruction": [
+      "Salt eggplant slices and let sit 30 minutes. Pat dry, brush with olive oil, and roast at 400°F for 20 minutes until golden.",
+      "Sauté onion and garlic in olive oil until soft. Add mushrooms, cook 8 minutes until liquid evaporates.",
+      "Add lentils, crushed tomatoes, tomato paste, wine, broth, and all spices. Simmer 20 minutes until thick.",
+      "Blend soaked cashews, oat milk, nutritional yeast, olive oil, lemon juice, garlic powder, and nutmeg until silky smooth.",
+      "Layer half the eggplant in a 9x13 dish. Spread all the lentil ragù. Top with remaining eggplant. Pour béchamel over the top.",
+      "Bake at 375°F for 35-40 minutes until golden and bubbling. Rest 20 minutes before cutting."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "320 calories",
+      "proteinContent": "14g protein",
+      "fiberContent": "9g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can moussaka be completely vegan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Traditional moussaka uses ground meat and dairy béchamel, but both can be fully replaced. Lentils and mushrooms replace the meat ragù, while cashew cream or silken tofu replaces the dairy béchamel. The result is a dish that retains the layered structure and warm spice profile of the original."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best substitute for béchamel in vegan moussaka?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cashew cream blended with nutritional yeast, oat milk, and nutmeg produces the closest result to traditional béchamel. It bakes into a golden, slightly set top layer. Silken tofu blended smooth is a nut-free alternative. Coconut cream works but adds a noticeable coconut flavor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my vegan moussaka watery?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Watery vegan moussaka is almost always caused by skipping the eggplant salting step. Eggplants release significant moisture when cooked. Slice, salt generously, and let sit for 30 minutes, then pat dry before roasting. Also make sure your lentil ragù is thick — it should be spreadable, not saucy. Let it reduce until most liquid has evaporated."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I make vegan moussaka ahead of time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, and it actually improves. Assemble the complete dish, cover, and refrigerate up to 24 hours before baking. This allows the flavors to meld and the layers to set. Add 10-15 minutes to the baking time if going straight from the fridge. Fully baked moussaka also freezes well for up to 3 months."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What protein should I use in vegan moussaka?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A combination of brown lentils and finely chopped mushrooms gives the best result. Lentils provide the hearty base and protein (about 14g per serving), while mushrooms add umami depth and a meaty texture that lentils alone cannot achieve. Some cooks also add crumbled walnuts for extra richness."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Vegan Moussaka: The Authentic Recipe Without Meat or Dairy"
+  description="Make a rich, layered Greek vegan moussaka with lentil-mushroom ragù and cashew béchamel. Includes protein guide, bechamel alternatives, and troubleshooting for watery results."
+  keywords={["vegan moussaka", "greek vegan recipes", "greek recipes moussaka", "dairy-free moussaka", "lentil moussaka", "vegan greek food"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Greek vegan moussaka with golden cashew béchamel and layered eggplant and lentil ragù"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Vegan · Dairy-Free · Plant-Based</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Vegan Moussaka</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">All the layers, all the spice, none of the meat or dairy</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <div id="intro" class="bg-violet-50 border-l-4 border-violet-800 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-violet-900 leading-relaxed"><strong>Moussaka is the crown jewel of Greek home cooking</strong> — and making it vegan doesn't mean gutting it of everything that makes it special. This recipe keeps the architecture (layered eggplant, warm-spiced ragù, golden béchamel top) and replaces only the ingredients that need replacing. The lentil-mushroom filling delivers the same hearty depth as the traditional <a href="/greek-recipes/greek-moussaka-recipe">lamb-based version</a>. The cashew béchamel bakes into the same golden crust. And the warm spices — cinnamon, allspice, nutmeg — are identical to what any Greek yiayia would use. This is not a "healthier substitute." It's a genuinely different dish that stands on its own.</p>
+        </div>
+
+        <h2 id="ingredients">What Makes This Different From Other Vegan Moussakas</h2>
+        <p>Most vegan moussaka recipes make the same mistake: they treat the meat replacement as an afterthought. They dump lentils into tomato sauce and call it a day. The result is flat, one-dimensional, and nothing like the real thing.</p>
+        <p>The difference is <strong>umami layering</strong>. Traditional moussaka gets its depth from browned lamb rendered with tomatoes and wine. To replicate that without meat, you need multiple umami sources working together — not just one. This recipe uses four: mushrooms (natural glutamates), soy sauce (fermented umami), tomato paste (concentrated glutamates), and nutritional yeast (nucleotides that multiply the effect of the other three). Together, they produce a richness that a single ingredient cannot.</p>
+        <p>The other critical difference is <strong>texture</strong>. Lentils alone are soft and uniform. Mushrooms alone shrink into nothing. Combined — lentils for body, mushrooms for meaty chew — the filling has the irregular, satisfying texture that makes traditional moussaka interesting to eat.</p>
+
+        <h2 id="ragu">The Lentil-Mushroom Ragù</h2>
+        <p>This is where the flavor lives. A properly made ragù for vegan moussaka needs to be <strong>thick, intensely seasoned, and deeply reduced</strong>. If it's watery or thin, the whole dish falls apart — literally.</p>
+
+        <h3>Choosing the Right Lentils</h3>
+        <p><strong>Brown or green lentils</strong> are the only correct choice. They hold their shape after cooking, providing distinct texture in the finished dish. Red lentils disintegrate into mush — they'll turn your ragù into soup. Black beluga lentils work too but are harder to find and more expensive.</p>
+        <p>Cook the lentils separately until just tender (about 20-25 minutes), then drain well. Adding raw lentils directly to the tomato sauce risks undercooking them and absorbing too much liquid, leaving your ragù dry and your lentils hard.</p>
+
+        <h3>The Mushroom Technique</h3>
+        <p>Don't slice the mushrooms. <strong>Chop them finely</strong> — almost to a mince. You want them to integrate into the sauce, not stand out as separate pieces. Cremini mushrooms have the best flavor-to-price ratio, but a mix of cremini and shiitake adds extra umami depth.</p>
+        <p>Cook the mushrooms in a single layer in a hot pan <em>without stirring</em> for the first 3-4 minutes. This lets them brown rather than steam. Stir only after they've developed color. The liquid they release should cook off completely before you add any other ingredients.</p>
+
+        <h3>Building the Sauce</h3>
+        <p>The sequence matters. Onions first (until translucent), then mushrooms (until browned and dry), then tomato paste (cook it for 2 minutes to caramelize), then wine (scrape the fond), then crushed tomatoes and broth, then spices. Simmer 20 minutes minimum — you want the sauce thick enough to hold its shape when spread in the dish. If you can drag a spoon through it and see the bottom of the pan, it's ready. If liquid pools back in, keep reducing.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Spice profile</p>
+          <p class="text-sm text-stone-700">The warm spice blend is non-negotiable: <strong>cinnamon, allspice, cumin, and nutmeg</strong>. This is what makes it Greek, not Italian. The cinnamon should be barely perceptible — a background warmth, not a forward flavor. If you can distinctly taste cinnamon, you've added too much.</p>
+        </div>
+
+        <h2 id="bechamel">Vegan Béchamel: Three Ways</h2>
+        <p>The béchamel is the dealbreaker. Get it right and nobody will question whether the dish is vegan. Get it wrong and the whole thing collapses into a soggy mess.</p>
+
+        <h3>Option 1: Cashew Cream (Best Result)</h3>
+        <p>Soak 1.5 cups raw cashews in boiling water for 2 hours (or cold water for 8 hours). Drain. Blend with 1 cup oat milk, 3 tbsp nutritional yeast, 2 tbsp olive oil, 1 tbsp lemon juice, 1/2 tsp garlic powder, 1/4 tsp nutmeg, and salt. Blend for 3-4 minutes until completely smooth — any graininess will show in the baked result. This produces a creamy, pourable sauce that bakes into a golden top layer indistinguishable from dairy béchamel in color and texture.</p>
+
+        <h3>Option 2: Silken Tofu (Nut-Free)</h3>
+        <p>Blend 1 block (12 oz) silken tofu with 2 tbsp nutritional yeast, 1 tbsp olive oil, 1 tbsp lemon juice, 1/2 tsp garlic powder, 1/4 tsp nutmeg, and salt. Silken tofu sets firmer than cashew cream when baked, so the top layer will be slightly more solid — less creamy, more custard-like. It works well if you prefer clean slices.</p>
+
+        <h3>Option 3: Coconut Cream (Quickest)</h3>
+        <p>Mix 1 can full-fat coconut cream (the thick part, not the liquid) with 2 tbsp nutritional yeast, 1 tbsp lemon juice, and nutmeg. Quick and effective, but the coconut flavor is noticeable — not overwhelming, but present. If you're serving this to skeptics, this is not the option to choose.</p>
+
+        <h2 id="assembly">Assembly and Baking</h2>
+        <p>The architecture matters. Every layer has a job.</p>
+
+        <div class="space-y-3 my-6 not-prose">
+          <div class="flex items-start gap-3 bg-violet-50 rounded-lg p-4">
+            <span class="bg-violet-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Bottom layer: eggplant</p>
+              <p class="text-sm text-stone-600">Half the roasted slices, overlapping slightly. This creates a moisture barrier so the bottom doesn't get soggy.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-violet-50 rounded-lg p-4">
+            <span class="bg-violet-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Middle layer: ragù</p>
+              <p class="text-sm text-stone-600">All of the lentil-mushroom filling. Spread evenly. This is the flavor core — it should be the thickest layer.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-violet-50 rounded-lg p-4">
+            <span class="bg-violet-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Upper layer: eggplant</p>
+              <p class="text-sm text-stone-600">Remaining slices. This seals the ragù and provides structure for the béchamel to sit on.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-violet-50 rounded-lg p-4">
+            <span class="bg-violet-800 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Top layer: béchamel</p>
+              <p class="text-sm text-stone-600">Pour evenly over everything. It should cover completely — no eggplant poking through. Sprinkle with nutritional yeast for extra browning.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Baking and the Critical Rest</h3>
+        <p>Bake at 375°F (190°C) for 35-40 minutes. The top should be golden brown and the edges should be bubbling. But here's the part most recipes skip: <strong>you must let it rest for at least 20 minutes before cutting</strong>. Vegan moussaka needs time to set. Cut it hot and the layers slide apart. Wait 20 minutes and it slices cleanly into squares. For the cleanest slices, let it cool for 30 minutes — or even refrigerate overnight and reheat (the flavors improve overnight, which is why <a href="/greek-recipes/greek-moussaka-recipe">traditional moussaka</a> is often made the day before).</p>
+
+        <h2 id="protein">Protein Guide: Getting Enough Without Meat</h2>
+        <p>A common concern with vegan moussaka is protein. Traditional moussaka delivers about 20-25g per serving from lamb. This version delivers approximately <strong>14g per serving</strong> from the lentil-mushroom combination. Here's how to boost it if needed:</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-violet-100">
+                <th class="text-left py-3 px-4 font-semibold text-violet-700">Addition</th>
+                <th class="text-left py-3 px-4 font-semibold text-violet-700">Extra Protein</th>
+                <th class="text-left py-3 px-4 font-semibold text-violet-700">Flavor Impact</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-violet-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Crumbled walnuts (1/4 cup)</td>
+                <td class="py-3 px-4 text-stone-600">+3g</td>
+                <td class="py-3 px-4 text-stone-600">Adds richness and fat. Very traditional in some regions.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">White beans, mashed (1/2 cup)</td>
+                <td class="py-3 px-4 text-stone-600">+5g</td>
+                <td class="py-3 px-4 text-stone-600">Neutral flavor, adds creaminess to ragù.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Extra lentils (1/2 cup)</td>
+                <td class="py-3 px-4 text-stone-600">+6g</td>
+                <td class="py-3 px-4 text-stone-600">More bulk. Reduces the mushroom proportion — use only if you don't mind a denser ragù.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Hemp seeds (2 tbsp on top)</td>
+                <td class="py-3 px-4 text-stone-600">+4g</td>
+                <td class="py-3 px-4 text-stone-600">Sprinkled on béchamel before baking. Adds a subtle nutty crunch.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="troubleshooting">Common Problems and Fixes</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ Problem: "It's watery and falls apart when I cut it"</p>
+            <p class="text-sm text-red-700">Cause: Eggplant not salted and drained, or ragù too thin. <strong>Fix:</strong> Salt eggplant slices 30 minutes before cooking, pat dry thoroughly. Simmer ragù until it's spreadable — when you drag a spoon through it, the trail should hold for 2-3 seconds before filling in. And rest the baked dish 20-30 minutes before cutting.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ Problem: "It tastes bland — nothing like the real thing"</p>
+            <p class="text-sm text-red-700">Cause: Underseasoned ragù or missing warm spices. <strong>Fix:</strong> The ragù needs salt, soy sauce, AND the warm spice blend (cinnamon, allspice, cumin, nutmeg). If you skip any one of these, the flavor falls flat. Taste the ragù before assembling — it should be slightly over-seasoned because the eggplant and béchamel will dilute it.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ Problem: "The béchamel didn't brown"</p>
+            <p class="text-sm text-red-700">Cause: Not enough nutritional yeast, or oven too low. <strong>Fix:</strong> Add an extra tablespoon of nutritional yeast to the béchamel and make sure your oven has fully preheated to 375°F. If the top still won't brown, broil for the last 2-3 minutes — watch it closely.</p>
+          </div>
+        </div>
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can moussaka be completely vegan?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes. Traditional moussaka uses ground meat and dairy béchamel, but both can be fully replaced. Lentils and mushrooms replace the meat ragù, while cashew cream or silken tofu replaces the dairy béchamel. The result retains the layered structure and warm spice profile of the original.
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What's the best substitute for béchamel in vegan moussaka?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Cashew cream blended with nutritional yeast, oat milk, and nutmeg produces the closest result to traditional béchamel — creamy, pourable, and bakes into a golden top layer. Silken tofu blended smooth is a nut-free alternative that sets firmer. Coconut cream works but adds a noticeable coconut flavor.
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Why is my vegan moussaka watery?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              The most common cause is skipping the eggplant salting step. Eggplants release significant moisture when cooked. Slice, salt generously, and let sit for 30 minutes, then pat dry before roasting. Also make sure your lentil ragù is thick — it should be spreadable, not saucy. Let it reduce until most liquid has evaporated.
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can I make vegan moussaka ahead of time?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes, and it actually improves. Assemble the complete dish, cover, and refrigerate up to 24 hours before baking. This allows the flavors to meld and the layers to set more firmly. Add 10-15 minutes to the baking time if going straight from the fridge. Fully baked moussaka freezes well for up to 3 months — wrap individual portions in foil, then a freezer bag.
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>How much protein does vegan moussaka have?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              The base recipe provides approximately 14g of protein per serving from lentils and mushrooms. You can boost this to 18-20g by adding crumbled walnuts, mashed white beans, or extra lentils to the ragù. See the protein guide section above for specific additions and their impact.
+            </div>
+          </details>
+        </div>
+
+        <div class="bg-violet-50 border border-violet-200 rounded-xl p-6 my-10 not-prose">
+          <p class="text-xs text-violet-500 uppercase tracking-wider mb-3">Related recipes</p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+            <a href="/greek-recipes/greek-moussaka-recipe" class="block p-4 bg-white rounded-lg border border-violet-200 hover:border-violet-400 transition">
+              <p class="font-semibold text-stone-800 mb-1">Traditional Moussaka</p>
+              <p class="text-stone-500">The classic with lamb →</p>
+            </a>
+            <a href="/greek-recipes/greek-vegetarian-vegan-recipes" class="block p-4 bg-white rounded-lg border border-violet-200 hover:border-violet-400 transition">
+              <p class="font-semibold text-stone-800 mb-1">More Vegan Greek</p>
+              <p class="text-stone-500">Full plant-based collection →</p>
+            </a>
+            <a href="/greek-recipes/greek-spanakopita-recipe" class="block p-4 bg-white rounded-lg border border-violet-200 hover:border-violet-400 transition">
+              <p class="font-semibold text-stone-800 mb-1">Spanakopita</p>
+              <p class="text-stone-500">Adaptable to vegan →</p>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</Layout>

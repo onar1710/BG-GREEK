@@ -1,0 +1,165 @@
+---
+---
+
+<script is:inline>
+  function initTOC() {
+    // Find the first h2 within the prose content
+    const proseContent = document.querySelector('.prose');
+    if (!proseContent) return;
+
+    const firstH2 = proseContent.querySelector('h2');
+    if (!firstH2) return;
+
+    // Create TOC wrapper
+    const tocWrapper = document.createElement('div');
+    tocWrapper.className = 'toc-wrapper';
+    tocWrapper.innerHTML = `
+      <button id="toc-toggle" class="toc-toggle-btn" aria-expanded="false">
+        <span class="toc-toggle-icon">▼</span>
+        <span class="toc-toggle-text">Table of Contents</span>
+      </button>
+      <div id="toc-content" class="toc-content collapsed">
+        <ul class="toc-list" id="toc-list"></ul>
+      </div>
+    `;
+
+    // Insert TOC before the first h2 in prose
+    firstH2.parentNode?.insertBefore(tocWrapper, firstH2);
+
+    // Add styles
+    const style = document.createElement('style');
+    style.textContent = `
+      .toc-wrapper {
+        margin: 2rem 0;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        background: white;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+      .toc-toggle-btn {
+        width: 100%;
+        padding: 1rem 1.5rem;
+        background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        color: white;
+        border: none;
+        border-radius: 8px 8px 0 0;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: background 0.2s;
+      }
+      .toc-toggle-btn:hover {
+        background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      }
+      .toc-toggle-icon {
+        transition: transform 0.3s;
+      }
+      .toc-toggle-btn[aria-expanded="false"] .toc-toggle-icon {
+        transform: rotate(-90deg);
+      }
+      .toc-content {
+        padding: 1rem 1.5rem;
+      }
+      .toc-content.collapsed {
+        display: none;
+      }
+      .toc-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .toc-list li {
+        margin-bottom: 0.5rem;
+      }
+      .toc-link {
+        display: block;
+        padding: 0.5rem 0.75rem;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: all 0.2s;
+        font-size: 0.9rem;
+        line-height: 1.4;
+      }
+      .toc-link.toc-h2 {
+        color: #1f2937;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      .toc-link.toc-h2:hover {
+        background-color: #eff6ff;
+        color: #1e40af;
+      }
+      .toc-link.toc-h3 {
+        color: #374151;
+        font-weight: 500;
+        font-size: 0.85rem;
+        padding-left: 1.5rem;
+        margin-left: 0.5rem;
+        background-color: #f9fafb;
+        border-left: 3px solid #d1d5db;
+      }
+      .toc-link.toc-h3:hover {
+        background-color: #dbeafe;
+        border-left-color: #3b82f6;
+        color: #1e40af;
+      }
+    `;
+    document.head.appendChild(style);
+
+    const tocList = document.getElementById('toc-list');
+    const tocToggle = document.getElementById('toc-toggle');
+    const tocContent = document.getElementById('toc-content');
+    
+    if (!tocList || !tocToggle || !tocContent) return;
+
+    // Get all headings from main
+    const mainContent = document.querySelector('main');
+    if (!mainContent) return;
+
+    const headings = mainContent.querySelectorAll('h2, h3');
+    if (headings.length === 0) {
+      tocWrapper.style.display = 'none';
+      return;
+    }
+
+    // Generate TOC
+    headings.forEach((heading, index) => {
+      if (!heading.id) {
+        heading.id = `heading-${index}`;
+      }
+
+      const level = parseInt(heading.tagName.charAt(1));
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      
+      a.href = `#${heading.id}`;
+      a.textContent = heading.textContent;
+      a.className = `toc-link toc-h${level}`;
+      
+      li.appendChild(a);
+      tocList.appendChild(li);
+
+      // Smooth scroll
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // Toggle functionality
+    tocToggle.addEventListener('click', () => {
+      const isExpanded = tocToggle.getAttribute('aria-expanded') === 'true';
+      tocToggle.setAttribute('aria-expanded', String(!isExpanded));
+      tocContent.classList.toggle('collapsed', isExpanded);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTOC);
+  } else {
+    initTOC();
+  }
+</script>

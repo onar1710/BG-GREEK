@@ -1,0 +1,432 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-gyro-recipe.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Authentic Greek Gyro Recipe",
+    "description": "Traditional Greek gyro recipe with marinated lamb and beef, homemade tzatziki, and warm pita. Includes three cooking methods: oven meatloaf, skillet patties, and rotisserie-style.",
+    "image": "/images/greek-gyro-recipe.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT30M",
+    "cookTime": "PT1H",
+    "totalTime": "PT1H30M",
+    "recipeYield": "8 gyros",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "gyro recipe, greek gyro recipe, homemade gyro meat, gyro meat recipe, greek recipes with pita bread",
+    "recipeIngredient": [
+      "1 lb ground lamb",
+      "1 lb ground beef (80/20)",
+      "1 medium onion, finely grated",
+      "4 cloves garlic, minced",
+      "2 tablespoons olive oil",
+      "1 tablespoon dried oregano",
+      "1 teaspoon ground cumin",
+      "1 teaspoon dried thyme",
+      "1/2 teaspoon ground coriander",
+      "1/2 teaspoon paprika",
+      "1/4 teaspoon ground cinnamon",
+      "1 teaspoon salt",
+      "1/2 teaspoon black pepper",
+      "For tzatziki: 2 cups Greek yogurt",
+      "1 cucumber, grated and drained",
+      "2 cloves garlic, minced",
+      "1 tablespoon lemon juice",
+      "1 tablespoon fresh dill, chopped",
+      "Salt to taste",
+      "8 warm pita breads",
+      "Sliced tomatoes, red onion, lettuce for serving"
+    ],
+    "recipeInstruction": [
+      "Make the tzatziki first: Grate cucumber, sprinkle with salt, and let drain 10 minutes. Squeeze out excess water. Mix with yogurt, garlic, lemon juice, dill, and salt. Refrigerate.",
+      "For oven method: Combine lamb, beef, grated onion, garlic, olive oil, and all spices in a bowl. Mix gently with hands until just combined.",
+      "Shape meat mixture into a compact loaf on a foil-lined baking sheet. Press firmly to eliminate air pockets.",
+      "Bake at 375°F (190°C) for 45-50 minutes until internal temperature reaches 160°F (71°C). Let rest 10 minutes.",
+      "Slice the meatloaf thinly against the grain. For crispy edges, pan-fry slices in olive oil for 1-2 minutes per side.",
+      "Warm pita breads in a dry skillet or oven until soft and pliable.",
+      "Assemble: Spread tzatziki on pita, layer meat slices, top with tomato, onion, and lettuce. Wrap and serve immediately."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "580 calories per gyro",
+      "proteinContent": "32g protein",
+      "fiberContent": "3g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What meat is in a traditional Greek gyro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Traditional Greek gyros are made with pork or a combination of lamb and beef. In Greece, pork is actually the most common meat for gyros, though lamb-beef mixtures are popular in the United States. Chicken gyros exist but are modern variations. The key is the seasoning — oregano, thyme, cumin, and garlic — which gives gyro meat its distinctive flavor regardless of the protein used."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you pronounce gyro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Greek, gyro is pronounced 'YEE-roh' with a soft 'g' sound that doesn't exist in English. The word comes from the Greek word for 'turn' or 'circle,' referring to the rotating spit. In American English, 'YEE-roh' and 'JYE-roh' are both common, though 'YEE-roh' is closer to the original Greek pronunciation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you make gyro meat without a rotisserie?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Most home cooks make gyro meat as a meatloaf baked in the oven, then slice it thinly. This produces the same flavor as rotisserie-cooked gyro, though the texture is slightly different — more like meatloaf than the layered, crispy-edged restaurant version. For closer texture, pan-fry the slices after baking to create crispy edges."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between gyro and shawarma?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both are vertical rotisserie meats, but they come from different culinary traditions. Gyro is Greek, seasoned with oregano, thyme, and garlic, and served with tzatziki. Shawarma is Middle Eastern, seasoned with turmeric, cardamom, and cinnamon, and served with tahini or garlic sauce. The cooking method is similar, but the flavor profiles are distinct."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you keep gyro meat from drying out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use a mixture of lamb and beef rather than beef alone — lamb's higher fat content keeps the meat moist. Don't over-mix the meat, which can make it tough. Add grated onion to the mixture; it releases moisture during cooking. Finally, let the cooked meat rest 10 minutes before slicing to allow juices to redistribute."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Gyro Recipe: Authentic Homemade Gyros With Lamb & Beef"
+  description="Master authentic Greek gyros at home with lamb and beef, homemade tzatziki, and warm pita. Three cooking methods: oven meatloaf, skillet patties, and rotisserie-style. Complete guide with history, troubleshooting, and assembly tips."
+  keywords={["gyro recipe", "greek gyro recipe", "homemade gyro meat", "gyro meat recipe", "greek recipes with pita bread"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Authentic Greek gyros with sliced lamb beef meat, tzatziki, tomatoes, and onions wrapped in warm pita"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Street Food · Traditional · Essential</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Gyro Recipe</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">The rotating spit sandwich — made accessible for home kitchens</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="prose prose-lg max-w-none">
+
+        <div id="intro" class="bg-amber-50 border-l-4 border-amber-700 p-6 my-8 rounded-r-lg not-prose">
+          <p class="text-amber-900 leading-relaxed"><strong>The gyro is Greece's most successful culinary export.</strong> Walk through any American city and you will find it — rotating cones of meat on vertical spits, shaved into warm pita with tzatziki, tomatoes, and onions. But the gyro you encounter at food trucks and mall food courts is a pale imitation of the original. True <strong>Greek gyros</strong> — the kind served at roadside stands in Athens and Thessaloniki — rely on specific techniques, specific seasonings, and specific meats that most home cooks never attempt because they believe a vertical rotisserie is required. It is not. This guide presents three methods for making authentic-tasting gyros at home: the oven meatloaf method (most practical), the skillet patty method (fastest), and a rotisserie-style approach for those who want the full experience. Each produces the same flavor profile — the difference is texture and presentation. Understanding why the gyro exists, how it evolved from Turkish roots into a distinctly Greek dish, and what makes the seasoning blend work allows you to improvise while staying true to the essential character of the food.</p>
+        </div>
+
+        <h2 id="history">From Döner to Gyro: A Brief History</h2>
+        <p>The gyro's origin story is contested, politically loaded, and ultimately irrelevant to how good it tastes. Understanding it, however, helps explain why the dish works the way it does.</p>
+        <p>The vertical rotisserie — meat stacked on a rotating spit, cooked by radiant heat from the side — originated in the Ottoman Empire. The Turkish <em>döner kebab</em> (literally "rotating roast") is the direct ancestor. When Greek refugees from Turkey arrived in mainland Greece during the population exchanges of the 1920s, they brought the technique with them. But they changed it. The Turkish version uses different spices, different meats, and different sauces. The Greek adaptation — which became the gyro — developed its own identity through specific choices: oregano instead of sumac, tzatziki instead of tahini, pork as the primary meat instead of lamb.</p>
+        <p>The word <strong>gyro</strong> comes from the Greek word for "turn" or "circle" — a direct reference to the rotating spit. In Greece, the plural is <em>gyra</em> (γύρα), though English speakers use "gyros" for both singular and plural. The dish spread to the United States in the 1970s, where it became associated with lamb-beef mixtures rather than pork — a adaptation driven by American preferences and availability.</p>
+        <p>Today, authentic Greek gyros remain distinct from Turkish döner, Middle Eastern shawarma, and Lebanese shish taouk. The differences are in the seasoning, the sauce, and the bread — not the cooking method, which all four traditions share.</p>
+
+        <hr />
+
+        <h2 id="meat">The Meat Question: Lamb, Beef, or Pork</h2>
+        <p>The protein choice defines the character of your gyro. Each option produces a different result, and understanding these differences helps you choose.</p>
+
+        <h3>Pork (Traditional in Greece)</h3>
+        <p>In Greece, pork is the most common meat for gyros — particularly outside tourist areas. It is cheaper than lamb, widely available, and produces a lighter, less gamey flavor. Greek pork gyros are seasoned more simply, often with just oregano, salt, and pepper, letting the meat's natural sweetness carry the dish. If using pork, choose shoulder rather than loin — the higher fat content prevents dryness during the long cooking process.</p>
+
+        <h3>Lamb and Beef (Traditional in the US)</h3>
+        <p>The lamb-beef combination is what most Americans associate with gyros. The lamb provides distinctive flavor and fat; the beef adds structure and familiarity. The ratio matters: 50/50 produces the most balanced result, though 60/40 lamb-to-beef works for those who want more lamb character. Ground lamb can be difficult to find in some areas — a good butcher can grind it for you, or you can pulse lamb shoulder in a food processor.</p>
+
+        <h3>Chicken (Modern Variation)</h3>
+        <p>Chicken gyros are increasingly common, driven by health consciousness and cost. They work, but require different handling. Chicken breast dries out easily — thighs are better. The seasoning needs to be more aggressive to compensate for chicken's milder flavor. Marinate chicken pieces before cooking rather than mixing ground chicken with spices.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-amber-100">
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Meat</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Flavor Profile</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Fat Content</th>
+                <th class="text-left py-3 px-4 font-semibold text-amber-700">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-amber-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Pork shoulder</td>
+                <td class="py-3 px-4 text-stone-600">Mild, sweet, clean</td>
+                <td class="py-3 px-4 text-stone-600">High</td>
+                <td class="py-3 px-4 text-stone-600">Traditionalists, milder palates</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Lamb + beef (50/50)</td>
+                <td class="py-3 px-4 text-stone-600">Rich, gamey, complex</td>
+                <td class="py-3 px-4 text-stone-600">Medium-high</td>
+                <td class="py-3 px-4 text-stone-600">The classic American gyro experience</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Lamb only</td>
+                <td class="py-3 px-4 text-stone-600">Intensely gamey</td>
+                <td class="py-3 px-4 text-stone-600">Medium</td>
+                <td class="py-3 px-4 text-stone-600">Lamb lovers, adventurous eaters</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Chicken thighs</td>
+                <td class="py-3 px-4 text-stone-600">Mild, versatile</td>
+                <td class="py-3 px-4 text-stone-600">Medium</td>
+                <td class="py-3 px-4 text-stone-600">Health-conscious, budget-friendly</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr />
+
+        <h2 id="seasoning">The Essential Seasoning Blend</h2>
+        <p>Gyro seasoning is not mysterious. It is a specific combination of herbs and spices that, taken together, create a flavor profile distinct from other Mediterranean grilled meats.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Core seasoning blend (for 2 lbs meat)</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>1 tablespoon dried oregano (Greek if available)</li>
+            <li>1 teaspoon ground cumin</li>
+            <li>1 teaspoon dried thyme</li>
+            <li>1/2 teaspoon ground coriander</li>
+            <li>1/2 teaspoon paprika</li>
+            <li>1/4 teaspoon ground cinnamon</li>
+            <li>1 teaspoon salt</li>
+            <li>1/2 teaspoon black pepper</li>
+          </ul>
+        </div>
+
+        <h3>Why These Spices Work</h3>
+        <p><strong>Oregano</strong> is the dominant note — it provides the immediate "Greek" identification. Use Greek oregano if possible; it is more pungent than Italian or Turkish varieties. <strong>Cumin</strong> adds earthiness and depth, connecting the gyro to its Middle Eastern origins without making it taste like shawarma. <strong>Thyme</strong> provides subtle floral notes that complement the lamb. <strong>Coriander</strong> adds citrus brightness. <strong>Paprika</strong> contributes color and mild sweetness. <strong>Cinnamon</strong> — just a pinch — adds warmth without sweetness, a secret ingredient that most eaters cannot identify but would miss if absent.</p>
+        <p>The grated onion and garlic are not optional aromatics — they are structural ingredients. The onion releases moisture during cooking, keeping the meat tender. The garlic provides the sharp, pungent base note that defines the flavor.</p>
+
+        <hr />
+
+        <h2 id="methods">Three Cooking Methods</h2>
+        <p>Each method produces a different texture. Choose based on your equipment, time, and desired result.</p>
+
+        <h3>Method 1: Oven Meatloaf (Most Practical)</h3>
+        <p>This is how most home cooks make gyros. The meat is formed into a compact loaf, baked, then sliced thinly. The texture is meatloaf-like — tender, cohesive, easy to slice. The flavor is identical to rotisserie-cooked gyro; only the texture differs.</p>
+
+        <div class="space-y-3 my-6 not-prose">
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Mix</p>
+              <p class="text-sm text-stone-600">Combine lamb, beef, grated onion, garlic, olive oil, and all spices. Mix gently with hands until just combined — over-mixing makes the meat tough.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Shape</p>
+              <p class="text-sm text-stone-600">Form into a compact loaf on a foil-lined baking sheet. Press firmly to eliminate air pockets — this ensures even cooking and easier slicing.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Bake</p>
+              <p class="text-sm text-stone-600">375°F (190°C) for 45-50 minutes until internal temperature reaches 160°F (71°C). The loaf should feel firm to the touch.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+            <span class="bg-amber-700 text-white text-xs font-bold rounded-full w-7 h-7 flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <div>
+              <p class="font-semibold text-stone-800 text-sm">Rest and slice</p>
+              <p class="text-sm text-stone-600">Let rest 10 minutes before slicing thinly against the grain. For crispy edges, pan-fry slices in olive oil for 1-2 minutes per side.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Method 2: Skillet Patties (Fastest)</h3>
+        <p>For weeknight cooking when time is short. The meat is formed into thin patties and pan-fried. This produces a different texture — more like a burger than traditional gyro — but the flavor is correct. The crispy edges from pan-frying actually mimic the texture of rotisserie gyro better than the oven method.</p>
+        <p>Form the meat mixture into 12 small, thin patties (about 2-3 inches across). Heat olive oil in a large skillet over medium-high heat. Cook patties 3-4 minutes per side until browned and cooked through. The thinness is key — thick patties cook unevenly and don't develop the crispy exterior that defines good gyro texture.</p>
+
+        <h3>Method 3: Rotisserie-Style (Most Authentic)</h3>
+        <p>For those who own a vertical rotisserie or want to approximate one. This method requires special equipment but produces the closest result to restaurant gyros.</p>
+        <p>Press the meat mixture firmly onto a vertical spit, layering it to create a cone shape. Cook on the rotisserie according to manufacturer instructions, typically 45-60 minutes. As the outer layer cooks, slice it off in thin strips, allowing the next layer to cook. This continuous shaving creates the layered, crispy-edged texture that defines authentic gyro.</p>
+        <p>If you don't have a vertical rotisserie, you can approximate this by forming the meat around a horizontal rotisserie spit on a grill. The result is not identical but closer than the oven method.</p>
+
+        <hr />
+
+        <h2 id="tzatziki">Homemade Tzatziki: The Essential Sauce</h2>
+        <p>Gyros without tzatziki are incomplete. The cool, garlicky yogurt sauce provides temperature contrast, moisture, and the sharp brightness that cuts through the rich meat.</p>
+
+        <div class="bg-stone-50 border border-stone-200 rounded-lg p-5 my-6 not-prose">
+          <p class="text-xs text-stone-500 uppercase tracking-wider mb-2">Tzatziki ingredients</p>
+          <ul class="text-sm text-stone-700 space-y-1">
+            <li>2 cups Greek yogurt (full-fat for best texture)</li>
+            <li>1 cucumber, grated</li>
+            <li>2 cloves garlic, minced</li>
+            <li>1 tablespoon lemon juice</li>
+            <li>1 tablespoon fresh dill, chopped</li>
+            <li>1/2 teaspoon salt</li>
+          </ul>
+        </div>
+
+        <h3>The Cucumber Technique</h3>
+        <p>The most common tzatziki failure is watery sauce. Cucumbers are 95% water, and if you don't remove it, the yogurt thins and the sauce separates. The solution: grate the cucumber, sprinkle with salt, and let it drain in a colander for 10 minutes. Then squeeze the grated cucumber in a clean kitchen towel or paper towels until no more liquid comes out. This concentrates the cucumber flavor and prevents watery tzatziki.</p>
+
+        <h3>Make-Ahead Tips</h3>
+        <p>Tzatziki improves with time. Make it at least 2 hours before serving — overnight is better. The garlic mellows, the flavors meld, and the sauce thickens as the yogurt absorbs the cucumber's remaining moisture. Store refrigerated in an airtight container for up to 5 days.</p>
+
+        <hr />
+
+        <h2 id="assembly">Assembly and the Proper Wrap</h2>
+        <p>A gyro is not just ingredients stacked on bread — it is a specific construction that keeps everything together while you eat.</p>
+
+        <h3>The Component Order</h3>
+        <p><strong>1. Warm pita:</strong> The foundation must be <a href="/greek-recipes/greek-pita-bread-recipe">Greek pita</a> — soft, pocketless, and pliable. Warm it in a dry skillet or oven until soft and flexible. Cold pita tears; warm pita wraps.</p>
+        <p><strong>2. Tzatziki base:</strong> Spread a generous layer across the center of the pita. This anchors the meat and prevents the bread from getting soggy from meat juices.</p>
+        <p><strong>3. Meat:</strong> Layer sliced or crumbled gyro meat over the tzatziki. Don't overfill — 3-4 ounces is the right amount for a 6-inch pita.</p>
+        <p><strong>4. Vegetables:</strong> Thinly sliced red onion, diced tomato, and shredded lettuce. The onion provides sharpness, the tomato acidity, the lettuce crunch.</p>
+        <p><strong>5. More tzatziki:</strong> A final drizzle over the vegetables adds moisture and flavor.</p>
+
+        <h3>The Wrap Technique</h3>
+        <p>Place a sheet of parchment paper or foil on the counter. Lay the filled pita in the center. Fold the bottom third up over the filling, then fold one side over the center, then the other, creating a tight wrap with one open end. This is the traditional Greek presentation — the wrapped bottom prevents drips, the open top shows the filling.</p>
+        <p>For the full Greek experience, add French fries inside the wrap. This is how gyros are served in Greece — the fries absorb sauce and add starch to the protein-heavy sandwich.</p>
+
+        <hr />
+
+        <h2 id="troubleshooting">Common Problems and Solutions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My gyro meat is dry and crumbly"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Over-cooked, over-mixed, or too lean. <strong>Fix:</strong> Use 80/20 ground beef or add more lamb. Mix gently with hands — stop when ingredients are just combined. Cook only to 160°F internal temperature. Let rest before slicing to retain juices.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My tzatziki is watery"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Cucumber not drained properly. <strong>Fix:</strong> Grate cucumber, salt it, let drain 10 minutes, then squeeze in a towel until dry. Use full-fat Greek yogurt — low-fat versions are thinner and separate more easily.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "The flavor is bland"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Under-seasoned meat or insufficient marination. <strong>Fix:</strong> The seasoning blend should taste slightly aggressive before cooking — the meat will mellow it. Don't skip the cinnamon; even a small amount transforms the profile. Let the cooked meat rest in its juices before slicing.</p>
+          </div>
+          <div class="border border-red-200 bg-red-50 rounded-lg p-5">
+            <p class="font-semibold text-red-800 mb-1">❌ "My pita tears when I wrap it"</p>
+            <p class="text-sm text-red-700"><strong>Causes:</strong> Pita too cold or too stiff. <strong>Fix:</strong> Always warm pita before assembling. Use <a href="/greek-recipes/greek-pita-bread-recipe">Greek pocketless pita</a>, not Middle Eastern pocket pita — the texture is softer and more pliable. If using store-bought, wrap in foil and warm in a 350°F oven for 5 minutes.</p>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2>Make-Ahead and Storage</h2>
+
+        <h3>Gyro Meat</h3>
+        <p>Cooked gyro meat keeps refrigerated for 3-4 days. Store sliced meat in its cooking juices to prevent drying. Reheat in a skillet with a splash of water or olive oil — microwaving makes it tough. The meat also freezes well: slice, separate with parchment paper, and freeze up to 3 months. Thaw overnight in the refrigerator.</p>
+
+        <h3>Tzatziki</h3>
+        <p>Improves over 24-48 hours in the refrigerator. Store in an airtight container for up to 5 days. If water separates, simply stir to recombine.</p>
+
+        <h3>Complete Assembly</h3>
+        <p>Assembled gyros do not hold well — the pita becomes soggy, the vegetables wilt. Prep components separately and assemble just before eating. For meal prep, store meat, tzatziki, and vegetables in separate containers, warm the pita fresh, and build the gyro when ready to eat.</p>
+
+        <hr />
+
+        <h2>What to Serve With Gyros</h2>
+        <p>A gyro is a complete meal, but traditional Greek accompaniments elevate the experience:</p>
+        <ul>
+          <li><strong><a href="/greek-recipes/greek-vegetarian-vegan-recipes">Dolmades</a></strong> — stuffed grape leaves as a starter.</li>
+          <li><strong><a href="/greek-recipes/greek-spanakopita-recipe">Spanakopita</a></strong> — spinach pie for a pastry component.</li>
+          <li><strong>Pickled peppers or pepperoncini</strong> — the acidic heat cuts through the fat.</li>
+        </ul>
+
+        <hr />
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+
+        <div class="space-y-4 my-8 not-prose">
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What meat is in a traditional Greek gyro?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              In Greece, pork is the most traditional meat for gyros, particularly at local establishments outside tourist areas. In the United States, lamb-beef mixtures are more common. Chicken gyros are modern variations. The defining characteristic is not the meat but the seasoning — oregano, thyme, cumin, and garlic — which creates the distinctive gyro flavor regardless of protein choice.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>How do you pronounce gyro?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              In Greek, gyro is pronounced "YEE-roh" with a soft 'g' sound that doesn't exist in English. The word comes from the Greek word for "turn" or "circle," referring to the rotating spit. In American English, both "YEE-roh" and "JYE-roh" are common, though "YEE-roh" is closer to the original Greek pronunciation.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can you make gyro meat without a rotisserie?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Yes — and most home cooks do. The oven meatloaf method produces the same flavor as rotisserie-cooked gyro, though the texture is more like meatloaf than the layered, crispy-edged restaurant version. For closer texture, form the meat into thin patties and pan-fry, or slice the baked meatloaf and pan-fry the slices to create crispy edges.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>What is the difference between gyro and shawarma?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Both are vertical rotisserie meats, but they come from different traditions. Gyro is Greek, seasoned with oregano, thyme, and garlic, served with tzatziki. Shawarma is Middle Eastern, seasoned with turmeric, cardamom, and cinnamon, served with tahini or garlic sauce. The cooking method is similar; the flavor profiles are distinct.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>How do you keep gyro meat from drying out?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Use a mixture of lamb and beef rather than beef alone — lamb's higher fat content keeps the meat moist. Don't over-mix the meat, which can make it tough. Add grated onion to the mixture; it releases moisture during cooking. Cook only to 160°F internal temperature, then let rest 10 minutes before slicing to allow juices to redistribute.
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="flex justify-between items-center cursor-pointer px-5 py-4 font-semibold text-stone-800 hover:bg-stone-50 transition">
+              <span>Can I make gyros ahead of time?</span>
+              <span class="text-stone-400 group-open:rotate-180 transition-transform">▾</span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-stone-600 leading-relaxed">
+              Prep components separately and assemble just before serving. The meat can be cooked 3-4 days ahead and refrigerated, or frozen for up to 3 months. Tzatziki improves over 24 hours and keeps 5 days refrigerated. Vegetables should be sliced fresh. Warm pita just before assembly — cold pita tears, and pre-warmed pita becomes stiff if held too long.
+            </div>
+          </details>
+        </div>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+        <p>The gyro represents everything that makes Greek street food successful: bold flavors, simple construction, and the transformation of humble ingredients into something greater than the sum of their parts. The rotating spit — the <em>gyro</em> itself — is theater, but the essence of the dish is in the seasoning and the assembly.</p>
+        <p>Making gyros at home does not require special equipment. The oven meatloaf method produces flavor identical to restaurant versions; only the texture differs, and that difference is minimized by proper slicing and optional pan-frying. The skillet patty method trades tradition for speed without sacrificing taste. Even the rotisserie method is accessible to home cooks with the right equipment.</p>
+        <p>What matters is understanding the components: the lamb-beef mixture (or pork, or chicken), the oregano-cumin seasoning blend, the cool tzatziki against warm meat, the soft pita wrapping everything together. Master these elements and you have mastered the gyro — regardless of whether your meat came from a rotating cone or a baking sheet.</p>
+        <p>For the complete Greek meal, serve with <a href="/greek-recipes/greek-salad-recipe">Greek salad</a>, <a href="/greek-recipes/greek-pita-bread-recipe">homemade pita</a>, and <a href="/greek-recipes/greek-vegetarian-vegan-recipes">dolmades</a>. For more <a href="/greek-recipes">traditional Greek recipes</a>, explore the complete collection.</p>
+      </div>
+    </div>
+  </div>
+</Layout>

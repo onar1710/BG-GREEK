@@ -1,0 +1,80 @@
+---
+interface Props {
+	name: string;
+	rating: number;
+	ratingCount?: number;
+	url: string;
+	image: string;
+	badge?: string;
+}
+
+const { name, rating, ratingCount, url, image, badge = 'Top Pick' } = Astro.props;
+
+const ratingLabel = `${rating.toFixed(1)} out of 5`;
+const fullStars = Math.floor(rating);
+const hasHalf = rating - fullStars >= 0.5;
+const emptyStars = 5 - fullStars - (hasHalf ? 1 : 0);
+---
+
+<aside class="my-12">
+	<div class="bg-white border border-slate-200 rounded-3xl shadow-lg overflow-hidden">
+		<div class="grid grid-cols-1 md:grid-cols-[220px_1fr]">
+			<div class="bg-slate-50 p-6 flex items-center justify-center">
+				<img src={image} alt={name} class="w-full max-w-[180px] h-auto object-contain" loading="lazy" />
+			</div>
+
+			<div class="p-6 md:p-8">
+				<div class="flex items-center justify-between gap-4">
+					<div class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 border border-blue-100 px-3 py-1 rounded-full">
+						{badge}
+					</div>
+				</div>
+
+				<h3 class="mt-4 text-2xl font-extrabold text-slate-900 leading-tight">
+					{name}
+				</h3>
+
+				<div class="mt-3 flex items-center gap-3 text-sm text-slate-600">
+					<div class="flex items-center" aria-label={ratingLabel} title={ratingLabel}>
+						{Array.from({ length: fullStars }).map(() => (
+							<svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+								<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.955a1 1 0 00.95.69h4.156c.969 0 1.371 1.24.588 1.81l-3.362 2.444a1 1 0 00-.364 1.118l1.286 3.955c.3.921-.755 1.688-1.538 1.118l-3.362-2.444a1 1 0 00-1.176 0l-3.362 2.444c-.783.57-1.838-.197-1.538-1.118l1.286-3.955a1 1 0 00-.364-1.118L2.07 9.382c-.783-.57-.38-1.81.588-1.81h4.156a1 1 0 00.95-.69l1.286-3.955z" />
+							</svg>
+						))}
+						{hasHalf && (
+							<svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+								<path d="M10 2.27c.38 0 .72.24.84.6l1.29 3.95c.14.43.54.72.99.72h4.15c.86 0 1.22 1.1.53 1.6l-3.36 2.44c-.35.25-.49.7-.35 1.11l1.28 3.96c.27.83-.69 1.54-1.39 1.03L10 15.85V2.27z" />
+							</svg>
+						)}
+						{Array.from({ length: emptyStars }).map(() => (
+							<svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-300" viewBox="0 0 20 20" fill="currentColor">
+								<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.955a1 1 0 00.95.69h4.156c.969 0 1.371 1.24.588 1.81l-3.362 2.444a1 1 0 00-.364 1.118l1.286 3.955c.3.921-.755 1.688-1.538 1.118l-3.362-2.444a1 1 0 00-1.176 0l-3.362 2.444c-.783.57-1.838-.197-1.538-1.118l1.286-3.955a1 1 0 00-.364-1.118L2.07 9.382c-.783-.57-.38-1.81.588-1.81h4.156a1 1 0 00.95-.69l1.286-3.955z" />
+							</svg>
+						))}
+					</div>
+					<div class="font-semibold text-slate-900">{rating.toFixed(1)}</div>
+					{ratingCount != null && (
+						<div class="text-slate-500">({ratingCount.toLocaleString('en-US')} reviews)</div>
+					)}
+				</div>
+
+				<div class="mt-6 flex flex-col sm:flex-row gap-3">
+					<a
+						href={url}
+						rel="nofollow sponsored noopener noreferrer"
+						target="_blank"
+						class="inline-flex items-center justify-center bg-amber-500 text-slate-900 px-6 py-3 rounded-full font-extrabold hover:bg-amber-400 transition-colors"
+					>
+						Ver en Amazon
+						<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+						</svg>
+					</a>
+					<div class="text-xs text-slate-500 self-center">
+						Affiliate disclosure may apply.
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</aside>

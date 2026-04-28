@@ -1,0 +1,564 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-salmon-recipes.png";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Classic Greek Lemon Salmon",
+    "description": "Simple grilled or broiled salmon with lemon, olive oil, oregano, and garlic—the foundational Greek salmon recipe.",
+    "image": "/images/greek-salmon-recipes.png",
+    "author": { "@type": "Organization", "name": "BG Greek" },
+    "prepTime": "PT20M",
+    "cookTime": "PT10M",
+    "totalTime": "PT30M",
+    "recipeYield": "4 servings",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Greek",
+    "keywords": "greek salmon recipes, healthy greek recipes, mediterranean salmon, salmon with lemon and oregano",
+    "recipeIngredient": [
+      "4 salmon fillets (6 ounces each), skin-on",
+      "3 tablespoons extra-virgin olive oil",
+      "2 tablespoons fresh lemon juice",
+      "1 tablespoon lemon zest",
+      "3 garlic cloves, minced",
+      "1 teaspoon dried Greek oregano",
+      "½ teaspoon dried thyme",
+      "½ teaspoon salt",
+      "¼ teaspoon black pepper",
+      "1 tablespoon fresh dill, chopped",
+      "Lemon slices for garnish"
+    ],
+    "recipeInstruction": [
+      "Whisk the olive oil, lemon juice, zest, garlic, oregano, thyme, salt, and pepper in a shallow bowl.",
+      "Place the salmon fillets in a single layer in a baking dish and pour the marinade over them, turning to coat evenly.",
+      "Let the fish rest at room temperature for fifteen minutes—no longer, as the acid begins to 'cook' the surface.",
+      "Position an oven rack six inches from the broiler element and preheat on high. Line a sheet pan with foil and lightly oil it.",
+      "Place the fillets skin-side down and pour any remaining marinade over the top.",
+      "Broil for eight to ten minutes until the edges turn golden and the internal temperature reaches 145°F.",
+      "Garnish with fresh dill and lemon slices. Serve immediately alongside roasted potatoes or a simple Greek salad."
+    ],
+    "nutrition": {
+      "@type": "NutritionInformation",
+      "calories": "380-420 calories per serving",
+      "proteinContent": "34-38g protein",
+      "fiberContent": "1-2g fiber"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long should I marinate Greek salmon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fifteen to twenty minutes is ideal. The lemon juice begins to denature the proteins on the surface, which adds flavor but can make the texture mushy if left too long. Never marinate salmon in citrus for more than thirty minutes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use frozen salmon for these recipes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Thaw the fillets overnight in the refrigerator and pat them thoroughly dry before seasoning. Excess moisture prevents proper browning and dilutes the marinade. Frozen salmon works especially well in the sheet-pan and air fryer methods."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What temperature should Greek salmon be cooked to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The USDA recommends 145°F internal temperature. However, many chefs prefer 125-130°F for a medium result with a slightly translucent center. The salmon continues cooking from residual heat after you remove it from the oven or grill. Use an instant-read thermometer for accuracy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What side dishes go with Greek salmon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Traditional Greek sides complement salmon perfectly: roasted lemon potatoes, Greek salad, orzo with herbs, steamed green beans with olive oil and lemon, and warm pita bread with tzatziki. For lighter options, serve over mixed greens with a simple vinaigrette."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Greek salmon healthy for weight loss?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Absolutely. A 6-ounce serving of Greek-style salmon provides roughly 380 calories and 36 grams of protein, making it one of the most satiating meals per calorie. The omega-3 fatty acids support metabolic health, and the Mediterranean preparation style avoids calorie-dense sauces. Paired with vegetables, it creates a filling meal under 500 calories."
+        }
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Greek Salmon Recipes: Healthy Mediterranean Dinners Ready in 30 Minutes"
+  description="Discover the best Greek salmon recipes with lemon, herbs, and feta. From sheet-pan dinners to grilled fillets, these healthy Greek recipes bring Mediterranean flavor to your table in under 30 minutes."
+  keywords={["greek salmon recipes", "healthy greek recipes", "mediterranean salmon", "salmon with lemon and oregano", "shrimp greek recipes"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-blue-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img
+        src={heroImage}
+        alt="Greek salmon with lemon, herbs, and vegetables"
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+        loading="eager"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <p class="text-blue-300 text-sm mb-3 tracking-wider uppercase">Seafood · Healthy · Mediterranean</p>
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Salmon Recipes</h1>
+      <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">Healthy Mediterranean Dinners Ready in 30 Minutes</p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p>Salmon and Greek cuisine share something essential: both deliver extraordinary flavor through simplicity. When wild-caught fish meets olive oil, lemon, oregano, and garlic, the result is a meal that satisfies without heaviness—a dinner you can prepare on a Tuesday and serve with the confidence of a weekend feast.</p>
+
+        <p>Most Greek salmon recipes online give you a single preparation and call it done. This guide goes further. Below you will find seven distinct Greek salmon recipes—baked, grilled, sheet-pan, air fryer, en papillote, one-pot with orzo, and a shrimp-and-salmon skillet—each rooted in authentic Mediterranean technique. Every recipe includes exact temperatures, timing, and the kind of practical detail that eliminates guesswork. Whether you are searching for <a href="/greek-recipes/healthy-greek-recipes">healthy Greek recipes</a> to improve your weeknight rotation or shrimp Greek recipes that bring two proteins to the table, this collection covers it all.</p>
+
+        <hr />
+
+        <h2>Why Greek-Style Salmon Works So Well</h2>
+
+        <p>The Mediterranean approach to cooking fish follows a principle that Greek home cooks have practiced for centuries: enhance, never mask. Salmon's rich, buttery flesh responds beautifully to the bright acidity of lemon, the earthy warmth of oregano, and the peppery bite of extra-virgin olive oil. Unlike heavy cream-based preparations that weigh down the fish, Greek seasonings amplify what makes salmon exceptional in the first place.</p>
+
+        <p>There is also the nutritional alignment. Salmon provides omega-3 fatty acids, high-quality protein, and vitamin D. Greek pantry staples—olive oil, fresh herbs, garlic, tomatoes—add antioxidants and anti-inflammatory compounds without excess calories. Together, they create meals that fit naturally into a <a href="/greek-recipes/healthy-greek-recipes">healthy Greek recipes</a> lifestyle and the broader Mediterranean diet framework.</p>
+
+        <hr />
+
+        <h2>The Perfect Greek Marinade for Salmon</h2>
+
+        <p>Every recipe in this collection uses a variation of the same foundational marinade. Master this formula and you can improvise Greek salmon on any weeknight without consulting a recipe.</p>
+
+        <h3>The Base Ratio</h3>
+
+        <p>For every pound of salmon, combine three tablespoons of extra-virgin olive oil, two tablespoons of fresh lemon juice, one teaspoon of dried oregano, two minced garlic cloves, and a generous pinch of salt and black pepper. Whisk everything in a bowl and pour over the fish.</p>
+
+        <h3>The Science Behind It</h3>
+
+        <p>Olive oil carries fat-soluble flavors (oregano, garlic) into the salmon's surface while lemon juice's citric acid gently tenderizes the outer layer. This is why fifteen to twenty minutes is the sweet spot—long enough for flavor penetration, short enough to avoid a mushy texture from over-acidification.</p>
+
+        <h3>Variations That Work</h3>
+
+        <ul>
+          <li>Add one tablespoon of Dijon mustard for a sharper, more complex flavor (this is the secret in many restaurant-style Greek salmon recipes).</li>
+          <li>Swap lemon for orange juice and zest for a sweeter, Cretan-inspired profile.</li>
+          <li>Stir in one tablespoon of honey and a pinch of cinnamon for a glaze that caramelizes beautifully under the broiler.</li>
+          <li>Replace dried oregano with one tablespoon of fresh oregano leaves for a more aromatic, less concentrated herb flavor.</li>
+        </ul>
+
+        <h3>What to Avoid</h3>
+
+        <p>Never use bottled lemon juice—the preservatives create a metallic aftertaste. Never marinate longer than thirty minutes in citrus. And never reuse marinade that has touched raw fish unless you boil it for at least two minutes.</p>
+
+        <hr />
+
+        <h2>Essential Greek Pantry for Salmon Recipes</h2>
+
+        <p>Before diving into specific preparations, stock these ingredients. They appear across every recipe in this collection and form the backbone of Greek cooking:</p>
+
+        <ul>
+          <li><strong>Extra-virgin olive oil</strong> — Use the best quality you can afford. Greek EVOO has a fruity, slightly peppery character that doubles as both cooking fat and finishing drizzle.</li>
+          <li><strong>Fresh lemons</strong> — Bottled juice cannot replicate the brightness of freshly squeezed citrus. Buy organic when possible since you will use the zest.</li>
+          <li><strong>Dried oregano</strong> — Greek oregano (rigani) differs from Mexican oregano. Its flavor is more floral and less pungent. If you find it, buy it.</li>
+          <li><strong>Garlic</strong> — Fresh cloves, never pre-minced jars. The flavor difference is significant.</li>
+          <li><strong>Kalamata olives</strong> — Briny, meaty, and distinctly Greek. Pit them yourself for the best texture.</li>
+          <li><strong>Feta cheese</strong> — Authentic Greek feta made from sheep's milk. The tangy crumble transforms any salmon dish.</li>
+          <li><strong>Fresh herbs</strong> — Dill, parsley, and mint appear most often. Buy them the day you cook.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Classic Greek Lemon Salmon</h2>
+
+        <p>This is the foundational recipe—the one you memorize after making it twice. It relies on a simple marinade that penetrates the fish in fifteen minutes and creates a golden, aromatic crust under the broiler.</p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+          <li>4 salmon fillets (6 ounces each), skin-on</li>
+          <li>3 tablespoons extra-virgin olive oil</li>
+          <li>2 tablespoons fresh lemon juice</li>
+          <li>1 tablespoon lemon zest</li>
+          <li>3 garlic cloves, minced</li>
+          <li>1 teaspoon dried Greek oregano</li>
+          <li>½ teaspoon dried thyme</li>
+          <li>½ teaspoon salt</li>
+          <li>¼ teaspoon black pepper</li>
+          <li>1 tablespoon fresh dill, chopped</li>
+          <li>Lemon slices for garnish</li>
+        </ul>
+
+        <h3>Preparation</h3>
+
+        <p>Whisk the olive oil, lemon juice, zest, garlic, oregano, thyme, salt, and pepper in a shallow bowl. Place the salmon fillets in a single layer in a baking dish and pour the marinade over them, turning to coat evenly. Let the fish rest at room temperature for fifteen minutes—no longer, as the acid begins to "cook" the surface.</p>
+
+        <p>Position an oven rack six inches from the broiler element and preheat on high. Line a sheet pan with foil and lightly oil it. Place the fillets skin-side down and pour any remaining marinade over the top. Broil for eight to ten minutes until the edges turn golden and the internal temperature reaches 145°F. The flesh should flake easily when pressed with a fork.</p>
+
+        <p>Garnish with fresh dill and lemon slices. Serve immediately alongside roasted potatoes or a simple Greek salad.</p>
+
+        <hr />
+
+        <h2>Sheet-Pan Greek Salmon and Vegetables</h2>
+
+        <p>One pan. Minimal cleanup. Maximum flavor. This preparation borrows from the sheet-pan dinner trend but roots itself firmly in Greek tradition with the addition of bell peppers, red onion, cherry tomatoes, and Kalamata olives.</p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+          <li>4 salmon fillets (6 ounces each)</li>
+          <li>1 red bell pepper, cut into strips</li>
+          <li>1 yellow bell pepper, cut into strips</li>
+          <li>1 medium red onion, cut into wedges</li>
+          <li>1 cup cherry tomatoes, halved</li>
+          <li>½ cup Kalamata olives, pitted</li>
+          <li>3 tablespoons olive oil, divided</li>
+          <li>2 tablespoons lemon juice</li>
+          <li>2 teaspoons dried oregano</li>
+          <li>3 garlic cloves, minced</li>
+          <li>Salt and pepper to taste</li>
+          <li>½ cup crumbled feta cheese</li>
+          <li>Fresh parsley for garnish</li>
+        </ul>
+
+        <h3>Method</h3>
+
+        <p>Preheat the oven to 400°F. Toss the bell peppers, onion, tomatoes, and olives with two tablespoons of olive oil, one tablespoon of lemon juice, one teaspoon of oregano, salt, and pepper on a large sheet pan. Spread in a single layer and roast for ten minutes.</p>
+
+        <p>While the vegetables soften, combine the remaining olive oil, lemon juice, oregano, and garlic. Season the salmon fillets and place them on top of the partially roasted vegetables. Return to the oven and bake for twelve to fifteen minutes until the salmon is cooked through and the vegetables are tender with caramelized edges.</p>
+
+        <p>Remove from the oven and immediately scatter crumbled feta over the salmon and vegetables. The residual heat softens the cheese without melting it completely—this contrast between warm fish and cool, tangy feta defines the dish. Garnish with fresh parsley and serve straight from the pan.</p>
+
+        <hr />
+
+        <h2>Grilled Greek Salmon with Tzatziki</h2>
+
+        <p>Summer calls for the grill, and salmon responds to open flame magnificently. The smoky char pairs with a cool, creamy tzatziki sauce for a combination that works equally well for a weeknight dinner or a backyard gathering.</p>
+
+        <h3>Preparing the Salmon for the Grill</h3>
+
+        <p>Create a marinade with olive oil, lemon juice, minced garlic, oregano, and a pinch of red pepper flakes. Marinate the fillets for twenty minutes—no longer, as the acid breaks down the fish's texture over time.</p>
+
+        <p>Oil the grill grates generously. Heat the grill to medium-high (around 400°F). Place the salmon skin-side down and close the lid. Cook for four minutes without moving. The skin crisps and releases naturally from the grate when ready. Flip carefully and cook for three to four minutes more.</p>
+
+        <h3>Making the Tzatziki</h3>
+
+        <p>Combine one cup of thick Greek yogurt with half a grated cucumber (squeezed dry), two minced garlic cloves, one tablespoon of fresh lemon juice, one tablespoon of extra-virgin olive oil, one tablespoon of chopped fresh dill, and salt to taste. Refrigerate for at least thirty minutes before serving to allow the flavors to meld.</p>
+
+        <p>Serve the grilled salmon with a generous spoonful of tzatziki, warm <a href="/greek-recipes/greek-pita-bread-recipe">pita bread</a>, and a scattering of sliced cucumbers and tomatoes.</p>
+
+        <hr />
+
+        <h2>Greek Salmon with Orzo and Spinach</h2>
+
+        <p>This one-pot preparation transforms salmon into a complete meal. The orzo absorbs the lemony broth while spinach wilts into the pasta, creating a dish that feels both elegant and effortless.</p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+          <li>4 salmon fillets</li>
+          <li>1½ cups orzo pasta</li>
+          <li>3 cups low-sodium chicken or vegetable broth</li>
+          <li>4 cups fresh baby spinach</li>
+          <li>1 cup cherry tomatoes, halved</li>
+          <li>½ cup crumbled feta</li>
+          <li>¼ cup Kalamata olives, sliced</li>
+          <li>3 tablespoons olive oil</li>
+          <li>2 tablespoons lemon juice</li>
+          <li>2 garlic cloves, minced</li>
+          <li>1 teaspoon dried oregano</li>
+          <li>Salt and pepper</li>
+        </ul>
+
+        <h3>Cooking Process</h3>
+
+        <p>Season the salmon with olive oil, lemon juice, garlic, oregano, salt, and pepper. Sear in a hot skillet for three minutes per side until golden but still slightly undercooked in the center. Remove and set aside.</p>
+
+        <p>In the same skillet, add the orzo and toast for one minute, stirring constantly. Pour in the broth, bring to a boil, then reduce to a simmer. Cover and cook for eight to nine minutes, stirring occasionally to prevent sticking. When the orzo is al dente and most of the liquid is absorbed, fold in the spinach and tomatoes. The residual heat wilts the spinach in seconds.</p>
+
+        <p>Nestle the seared salmon fillets into the orzo, cover, and remove from heat. Let stand for three minutes. The gentle steam finishes the salmon without overcooking. Top with crumbled feta and sliced olives before serving.</p>
+
+        <hr />
+
+        <h2>Greek Shrimp Skillet with Salmon</h2>
+
+        <p>This surf-and-surf combination brings together two proteins that Greek cuisine celebrates. Shrimp and salmon share the same pan with tomatoes, garlic, and a splash of ouzo for a dish that tastes like a seaside taverna. For those searching specifically for shrimp Greek recipes, this preparation delivers both proteins in one stunning skillet.</p>
+
+        <h3>Ingredients</h3>
+
+        <ul>
+          <li>2 salmon fillets, cut into chunks</li>
+          <li>½ pound large shrimp, peeled and deveined</li>
+          <li>1 can (14 ounces) diced tomatoes</li>
+          <li>½ cup dry white wine</li>
+          <li>¼ cup olive oil</li>
+          <li>4 garlic cloves, sliced</li>
+          <li>1 small red onion, diced</li>
+          <li>¼ cup Kalamata olives, halved</li>
+          <li>2 tablespoons fresh oregano (or 1 teaspoon dried)</li>
+          <li>1 tablespoon ouzo or Pernod (optional)</li>
+          <li>Red pepper flakes to taste</li>
+          <li>Fresh parsley and crumbled feta for serving</li>
+        </ul>
+
+        <h3>Building the Skillet</h3>
+
+        <p>Heat olive oil in a large, deep skillet over medium heat. Sauté the onion until translucent, about four minutes. Add the garlic and red pepper flakes, cooking for thirty seconds until fragrant. Pour in the white wine and let it reduce by half.</p>
+
+        <p>Add the diced tomatoes, olives, and oregano. Simmer for ten minutes until the sauce thickens slightly. Season the salmon chunks and shrimp with salt and pepper, then nestle them into the sauce. If using ouzo, add it now—it creates an aromatic steam that infuses the seafood with anise undertones.</p>
+
+        <p>Cover and cook for six to seven minutes until the salmon is cooked through and the shrimp turn pink and curl into a C-shape. Avoid overcooking; carryover heat continues the process after you remove the pan from the stove.</p>
+
+        <p>Serve in shallow bowls with crusty bread for the sauce. Top with crumbled feta and torn parsley.</p>
+
+        <hr />
+
+        <h2>Baked Greek Salmon in Parchment (En Papillote)</h2>
+
+        <p>Cooking in parchment paper steams the salmon in its own juices alongside vegetables and herbs. The packet arrives at the table sealed, and opening it releases an aromatic cloud that makes the meal feel like an event.</p>
+
+        <h3>Assembling the Packets</h3>
+
+        <p>Cut four large sheets of parchment paper (about 15 inches square). Place a handful of thinly sliced zucchini, a few cherry tomatoes, and a couple of lemon rounds in the center of each sheet. Season a salmon fillet and place it on top of the vegetables. Drizzle with olive oil, sprinkle with oregano and minced garlic, and add a splash of white wine.</p>
+
+        <p>Fold the parchment over the salmon and crimp the edges tightly, creating a sealed half-moon. The packet must be airtight to trap the steam. Place on a sheet pan and bake at 400°F for fifteen minutes.</p>
+
+        <p>Serve the packets unopened on plates and let each diner tear into their own. The presentation requires zero effort and creates maximum impact.</p>
+
+        <hr />
+
+        <h2>Air Fryer Greek Salmon</h2>
+
+        <p>The air fryer produces a result remarkably close to broiling—crispy exterior, moist interior—in less time and with less cleanup. This method suits busy weeknights when you want Greek flavors without heating the entire oven.</p>
+
+        <h3>Quick Method</h3>
+
+        <p>Pat the salmon fillets dry and coat them with a mixture of olive oil, lemon zest, minced garlic, oregano, salt, and pepper. Place in the air fryer basket in a single layer, leaving space between fillets for air circulation. Cook at 400°F for eight to ten minutes depending on thickness. No flipping required.</p>
+
+        <p>The air fryer excels at creating texture contrast. The surface develops a light crust while the interior stays silky. Serve with a quick salad of diced cucumber, tomato, red onion, and feta dressed with lemon juice and olive oil.</p>
+
+        <hr />
+
+        <h2>Quick Reference: Greek Salmon Cooking Times and Temperatures</h2>
+
+        <p>Use this table as your go-to guide. All times are for fillets approximately one inch thick. Adjust up or down for thinner or thicker cuts.</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-blue-100">
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Method</th>
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Temperature</th>
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Time</th>
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Internal Temp</th>
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-blue-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Broil</td>
+                <td class="py-3 px-4 text-stone-600">High (500°F)</td>
+                <td class="py-3 px-4 text-stone-600">8-10 min</td>
+                <td class="py-3 px-4 text-stone-600">145°F</td>
+                <td class="py-3 px-4 text-stone-600">Crispy top, weeknight speed</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Bake</td>
+                <td class="py-3 px-4 text-stone-600">400°F</td>
+                <td class="py-3 px-4 text-stone-600">12-15 min</td>
+                <td class="py-3 px-4 text-stone-600">145°F</td>
+                <td class="py-3 px-4 text-stone-600">Sheet-pan meals, meal prep</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Grill</td>
+                <td class="py-3 px-4 text-stone-600">Medium-high (400°F)</td>
+                <td class="py-3 px-4 text-stone-600">4 min per side</td>
+                <td class="py-3 px-4 text-stone-600">145°F</td>
+                <td class="py-3 px-4 text-stone-600">Summer dinners, smoky flavor</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Air Fryer</td>
+                <td class="py-3 px-4 text-stone-600">400°F</td>
+                <td class="py-3 px-4 text-stone-600">8-10 min</td>
+                <td class="py-3 px-4 text-stone-600">145°F</td>
+                <td class="py-3 px-4 text-stone-600">Crispy texture, small batches</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">En Papillote</td>
+                <td class="py-3 px-4 text-stone-600">400°F</td>
+                <td class="py-3 px-4 text-stone-600">15 min</td>
+                <td class="py-3 px-4 text-stone-600">145°F</td>
+                <td class="py-3 px-4 text-stone-600">Elegant presentation, no cleanup</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Pan-Sear</td>
+                <td class="py-3 px-4 text-stone-600">Medium-high</td>
+                <td class="py-3 px-4 text-stone-600">3 min per side</td>
+                <td class="py-3 px-4 text-stone-600">145°F</td>
+                <td class="py-3 px-4 text-stone-600">Golden crust, one-pot dishes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>Pro tip:</strong> Pull salmon from heat at 140°F and let it rest for three to five minutes. Carryover cooking brings it to the safe 145°F without overcooking the center. This single technique separates good salmon from great salmon.</p>
+
+        <hr />
+
+        <h2>Nutritional Benefits of Greek Salmon Dinners</h2>
+
+        <p>Each serving of Greek-style salmon (using a 6-ounce fillet with olive oil and seasonings) provides approximately:</p>
+
+        <div class="overflow-x-auto my-8">
+          <table class="min-w-full text-sm">
+            <thead>
+              <tr class="bg-blue-100">
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Nutrient</th>
+                <th class="text-left py-3 px-4 font-semibold text-blue-700">Amount</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-blue-200">
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Calories</td>
+                <td class="py-3 px-4 text-stone-600">380-420</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Protein</td>
+                <td class="py-3 px-4 text-stone-600">34-38g</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Healthy Fats</td>
+                <td class="py-3 px-4 text-stone-600">22-26g</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Omega-3 Fatty Acids</td>
+                <td class="py-3 px-4 text-stone-600">2.5-3.0g</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Carbohydrates</td>
+                <td class="py-3 px-4 text-stone-600">2-6g (without sides)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-medium text-stone-800">Fiber</td>
+                <td class="py-3 px-4 text-stone-600">1-2g</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The combination of omega-3s from salmon and polyphenols from olive oil creates a synergistic anti-inflammatory effect that neither ingredient achieves alone. Research consistently links this dietary pattern to reduced cardiovascular risk, improved cognitive function, and better metabolic health.</p>
+
+        <p>For those following specific dietary approaches, Greek salmon recipes adapt easily:</p>
+
+        <ul>
+          <li><strong>Keto/Low-carb:</strong> All recipes above work without modification. Skip the orzo and serve over cauliflower rice.</li>
+          <li><strong>Paleo:</strong> Omit feta and orzo. Increase vegetables and use coconut aminos if desired.</li>
+          <li><strong>Whole30:</strong> Remove dairy and grains. Focus on the grilled and baked preparations with compliant seasonings.</li>
+          <li><strong>Gluten-free:</strong> Every recipe is naturally gluten-free except the orzo version. Substitute gluten-free pasta or rice.</li>
+        </ul>
+
+        <hr />
+
+        <h2>Tips for Selecting the Best Salmon</h2>
+
+        <p>The quality of your salmon determines the quality of your dish. No amount of Greek seasoning can rescue a poor fillet.</p>
+
+        <h3>Wild vs. Farmed</h3>
+
+        <p>Wild-caught Pacific salmon (sockeye, king, coho) offers superior flavor and a more favorable omega-3 to omega-6 ratio. Farmed Atlantic salmon is milder and more affordable but may contain higher levels of contaminants. If budget allows, choose wild.</p>
+
+        <h3>Fresh vs. Frozen</h3>
+
+        <p>Flash-frozen salmon often arrives at your grocery store in better condition than the "fresh" fish sitting on ice. Frozen-at-sea fillets retain texture and nutrients effectively. Thaw overnight in the refrigerator, never at room temperature.</p>
+
+        <h3>Skin-on vs. Skinless</h3>
+
+        <p>Keep the skin on for grilling and pan-searing—it protects the flesh from overcooking and provides a crispy bonus. Remove it for baking in parchment or when the recipe calls for cubing the fish.</p>
+
+        <h3>Thickness Matters</h3>
+
+        <p>Uniform thickness ensures even cooking. If one end of the fillet is significantly thinner, fold it under and secure with a toothpick. Aim for fillets between one and one-and-a-half inches thick.</p>
+
+        <hr />
+
+        <h2>Meal Prep and Storage</h2>
+
+        <p>Greek salmon recipes work well for meal preparation with a few adjustments:</p>
+
+        <h3>Make Ahead</h3>
+
+        <p>Prepare the marinades and chop vegetables up to two days in advance. Store separately in airtight containers in the refrigerator.</p>
+
+        <h3>Cooking for the Week</h3>
+
+        <p>Bake or air-fry four fillets on Sunday. Refrigerate and use throughout the week in salads, grain bowls, or wraps with <a href="/greek-recipes/greek-pita-bread-recipe">pita bread</a>.</p>
+
+        <h3>Storage</h3>
+
+        <p>Cooked salmon keeps for three days in the refrigerator. Store in airtight containers. Reheat gently at 275°F for ten minutes or enjoy cold over salads. Avoid microwaving, which dries out the fish and creates an unpleasant odor.</p>
+
+        <h3>Freezing</h3>
+
+        <p>Cooked salmon freezes for up to two months. Wrap individual portions tightly in plastic wrap, then foil. Thaw in the refrigerator overnight.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How long should I marinate Greek salmon?</h3>
+
+        <p>Fifteen to twenty minutes is ideal. The lemon juice begins to denature the proteins on the surface, which adds flavor but can make the texture mushy if left too long. Never marinate salmon in citrus for more than thirty minutes.</p>
+
+        <h3>Can I use frozen salmon for these recipes?</h3>
+
+        <p>Yes. Thaw the fillets overnight in the refrigerator and pat them thoroughly dry before seasoning. Excess moisture prevents proper browning and dilutes the marinade. Frozen salmon works especially well in the sheet-pan and air fryer methods.</p>
+
+        <h3>What temperature should Greek salmon be cooked to?</h3>
+
+        <p>The USDA recommends 145°F internal temperature. However, many chefs prefer 125-130°F for a medium result with a slightly translucent center. The salmon continues cooking from residual heat after you remove it from the oven or grill. Use an instant-read thermometer for accuracy.</p>
+
+        <h3>What side dishes go with Greek salmon?</h3>
+
+        <p>Traditional Greek sides complement salmon perfectly: roasted lemon potatoes, Greek salad, orzo with herbs, steamed green beans with olive oil and lemon, and warm <a href="/greek-recipes/greek-pita-bread-recipe">pita bread</a> with tzatziki. For lighter options, serve over mixed greens with a simple vinaigrette.</p>
+
+        <h3>Is Greek salmon healthy for weight loss?</h3>
+
+        <p>Absolutely. A 6-ounce serving of Greek-style salmon provides roughly 380 calories and 36 grams of protein, making it one of the most satiating meals per calorie. The omega-3 fatty acids support metabolic health, and the Mediterranean preparation style avoids calorie-dense sauces. Paired with vegetables, it creates a filling meal under 500 calories.</p>
+
+        <h3>Can I substitute another fish for salmon?</h3>
+
+        <p>Greek preparations work with any firm, fatty fish. Try swordfish steaks, sea bass fillets, or even thick-cut tuna. For a more affordable option, Arctic char offers a similar flavor profile. Adjust cooking times based on thickness—thinner fillets need less time under the broiler or on the grill.</p>
+
+        <h3>How do I prevent salmon from sticking to the grill?</h3>
+
+        <p>Three steps prevent sticking: oil the grates generously while they are hot (use a paper towel dipped in vegetable oil held with tongs), ensure the grill is at proper temperature before adding the fish, and do not move the fillets until the skin crisps and releases naturally. If the fish resists when you try to flip it, give it another minute.</p>
+
+        <h3>What is the best way to reheat cooked salmon?</h3>
+
+        <p>The oven at 275°F for ten to fifteen minutes preserves moisture and texture. Place the salmon on a foil-lined baking sheet and cover loosely. Avoid the microwave, which unevenly heats the fish and creates a rubbery texture. Cold salmon over salads is often the best leftover option.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>Greek salmon recipes represent the intersection of simplicity, nutrition, and flavor that defines the best of Mediterranean cooking. Whether you choose a quick weeknight broil with lemon and oregano, a showstopping sheet-pan dinner with roasted vegetables and feta, or a fragrant shrimp-and-salmon skillet that transports you to a Greek island, these preparations share a common thread: quality ingredients, honest technique, and the understanding that great food does not require complexity.</p>
+
+        <p>The versatility of these recipes means you can return to this collection throughout the week without repetition. Monday's broiled fillet with dill becomes Tuesday's cold salmon salad, Wednesday's orzo bowl, and Thursday's pita wrap. Each variation honors the Greek tradition of letting ingredients speak for themselves while keeping your dinner rotation fresh and your health goals on track.</p>
+
+        <p>Start with the classic lemon salmon—it teaches the fundamental technique that every other recipe builds upon. From there, explore the sheet-pan method for busy nights, the grilled version for weekends, and the parchment packets when you want dinner to feel like an occasion. Your kitchen becomes a Greek kitchen, and your table becomes a place where eating well is effortless.</p>
+
+      </div>
+    </div>
+  </div>
+</Layout>

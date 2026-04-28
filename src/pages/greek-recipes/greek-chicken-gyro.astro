@@ -1,0 +1,452 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const heroImage = "/images/greek-chicken-gyro.png";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Chicken Gyro",
+  "description": "Juicy, charred chicken gyro made at home without a spit. Yogurt-based marinade with a custom spice blend, served in warm pita with homemade tzatziki. Better than takeout.",
+  "image": "/images/greek-chicken-gyro.png",
+  "author": {
+    "@type": "Organization",
+    "name": "BG Greek"
+  },
+  "prepTime": "PT20M",
+  "cookTime": "PT15M",
+  "totalTime": "PT35M",
+  "recipeYield": "6 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": "chicken greek recipes, greek recipes with chicken, greek chicken gyro, chicken gyro recipe",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "390 calories",
+    "proteinContent": "38g",
+    "fatContent": "16g",
+    "carbohydrateContent": "24g"
+  },
+  "recipeIngredient": [
+    "2 pounds boneless, skinless chicken thighs",
+    "1/2 cup whole milk Greek yogurt",
+    "3 tablespoons olive oil",
+    "6 cloves garlic, minced",
+    "2 tablespoons lemon juice",
+    "1 teaspoon lemon zest",
+    "1 tablespoon yellow mustard",
+    "1.5 teaspoons ground cumin",
+    "1.5 teaspoons dried oregano",
+    "1 teaspoon sweet paprika",
+    "1/2 teaspoon turmeric",
+    "1/2 teaspoon ground coriander",
+    "1/4 teaspoon cinnamon",
+    "1/4 teaspoon allspice",
+    "2 teaspoons kosher salt",
+    "1/2 teaspoon black pepper",
+    "6 pita breads or flatbreads",
+    "1 cup tzatziki sauce",
+    "1 tomato, sliced",
+    "1/2 red onion, thinly sliced",
+    "Fresh parsley for garnish"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Combine yogurt, olive oil, garlic, lemon juice, lemon zest, mustard, and all spices in a bowl. Mix well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pound chicken thighs to even thickness. Coat thoroughly with marinade. Refrigerate 4-12 hours."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a cast-iron skillet over medium-high heat. Cook chicken 4-5 minutes per side until charred and internal temperature reaches 180°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rest 5 minutes, then slice thinly. Serve in warm pita with tzatziki, tomato, red onion, and parsley."
+    }
+  ]
+};
+---
+
+<Layout 
+  title="Greek Chicken Gyro - Juicy, Charred, Better Than Takeout"
+  description="The best Greek chicken gyro recipe with yogurt marinade, custom spice blend, and multiple cooking methods. Learn the difference between gyro, souvlaki, and shawarma."
+  keywords={["chicken greek recipes", "greek recipes with chicken", "greek chicken gyro", "chicken gyro recipe", "homemade gyro meat"]}
+  showTOC={true}
+  jsonLd={jsonLd}
+>
+  <div class="bg-red-800 text-white py-20 relative overflow-hidden">
+    {heroImage && (
+      <img 
+        src={heroImage} 
+        alt="Greek Chicken Gyro with Tzatziki and Fresh Vegetables" 
+        class="absolute inset-0 w-full h-full object-cover opacity-30"
+      />
+    )}
+    <div class="container mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight">Greek Chicken Gyro</h1>
+      <p class="text-xl md:text-2xl text-red-100 max-w-3xl mx-auto leading-relaxed">
+        Juicy, Charred, and Better Than Any Takeout
+      </p>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12">
+    <div class="max-w-4xl mx-auto">
+      <div class="prose prose-lg max-w-none">
+
+        <p>A real <strong>Greek chicken gyro</strong> should have juicy, deeply seasoned meat with charred edges, wrapped in warm pita with creamy tzatziki, crisp vegetables, and a squeeze of lemon. Most homemade versions fall flat because they skip the yogurt marinade, use bland seasoning, or cook the chicken at too low a temperature.</p>
+
+        <p>This recipe fixes all of that. You get a yogurt-based marinade that tenderizes the meat while carrying bold spice flavors deep into every fiber, a cast-iron technique that recreates the charred edges of a real rotisserie, and clear guidance on how to build the wrap so every bite has the right balance of meat, sauce, and crunch.</p>
+
+        <p>This page also clears up a question that confuses many home cooks: what exactly is the difference between a <strong>gyro</strong>, <a href="/greek-recipes/chicken-souvlaki-recipe">souvlaki</a>, shawarma, and döner? Once you understand that, you will know why the technique and spice profile for each one is distinct. If you are exploring more <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a>, this is one of the most rewarding to master.</p>
+
+        <hr />
+
+        <h2>Gyro vs Souvlaki vs Shawarma vs Döner</h2>
+
+        <p>These four dishes share DNA but differ in meat preparation, cooking method, and flavor profile. Confusing them is one of the most common mistakes in food content online. Here is the definitive breakdown.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Gyro</th>
+              <th>Souvlaki</th>
+              <th>Shawarma</th>
+              <th>Döner</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Origin</strong></td>
+              <td>Greece</td>
+              <td>Greece</td>
+              <td>Levant (Lebanon, Turkey, Middle East)</td>
+              <td>Turkey</td>
+            </tr>
+            <tr>
+              <td><strong>Meat Cut</strong></td>
+              <td>Thin slices stacked on vertical spit</td>
+              <td>Cubed pieces on horizontal skewers</td>
+              <td>Thin slices stacked on vertical spit</td>
+              <td>Ground or sliced meat compressed on vertical spit</td>
+            </tr>
+            <tr>
+              <td><strong>Cooking Method</strong></td>
+              <td>Vertical rotisserie, shaved</td>
+              <td>Grilled on skewers</td>
+              <td>Vertical rotisserie, shaved</td>
+              <td>Vertical rotisserie, shaved</td>
+            </tr>
+            <tr>
+              <td><strong>Spice Profile</strong></td>
+              <td>Oregano, cumin, paprika, garlic, yogurt</td>
+              <td>Lemon, oregano, garlic, olive oil</td>
+              <td>Cumin, turmeric, coriander, cardamom, cinnamon</td>
+              <td>Paprika, cumin, onion, garlic</td>
+            </tr>
+            <tr>
+              <td><strong>Served In</strong></td>
+              <td>Pita with tzatziki</td>
+              <td>On skewers or in pita with tzatziki</td>
+              <td>Flatbread with tahini or garlic sauce</td>
+              <td>Bread or plate with yogurt sauce</td>
+            </tr>
+            <tr>
+              <td><strong>Signature Texture</strong></td>
+              <td>Juicy interior, crispy shaved edges</td>
+              <td>Chunky, juicy pieces with char</td>
+              <td>Tender, thinly shaved, slightly crispy</td>
+              <td>Compressed, sliceable, slightly dense</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>The key takeaway: <strong>gyro</strong> and <a href="/greek-recipes/chicken-souvlaki-recipe">souvlaki</a> are both Greek, but they use completely different cooking techniques. Gyro meat is stacked and shaved; souvlaki is cubed and skewered. Shawarma and gyro share the vertical spit technique, but the spice blends diverge sharply. This recipe targets the gyro profile with its yogurt marinade and warm spice blend.</p>
+
+        <hr />
+
+        <h2>Why the Yogurt Marinade Changes Everything</h2>
+
+        <p>Yogurt is not just another liquid in this marinade. It is the single ingredient that separates a restaurant-quality gyro from dry, bland chicken. Here is why.</p>
+
+        <h3>How Yogurt Tenderizes</h3>
+
+        <p>Yogurt contains lactic acid, which breaks down muscle fibers more gently than citrus juice or vinegar. Where lemon juice can make the surface of chicken mushy if left too long, yogurt works slowly and evenly. The result is meat that is tender throughout, not just on the outside.</p>
+
+        <h3>How Yogurt Carries Flavor</h3>
+
+        <p>The fat and protein in yogurt create a paste-like consistency that clings to the chicken during cooking. Thin, watery marinades drip off in the pan. Yogurt stays put, which means the spice blend, garlic, and lemon all stay in contact with the meat as it cooks. This is why every bite of a properly marinated gyro tastes deeply seasoned.</p>
+
+        <h3>How Yogurt Affects Browning</h3>
+
+        <p>The sugars and proteins in yogurt promote the Maillard reaction, which is the chemical process that creates browning and complex flavor on the surface of cooked meat. A yogurt-marinated chicken thigh will develop a darker, more flavorful crust than one marinated in oil alone.</p>
+
+        <h3>Marinating Time Limits</h3>
+
+        <p>Yogurt is forgiving but not unlimited. The sweet spot is <strong>4 to 12 hours</strong>. Beyond 24 hours, the lactic acid begins to break down the surface proteins too aggressively, creating a mushy texture. Thirty minutes is the absolute minimum for noticeable flavor improvement, but the longer marination makes a significant difference.</p>
+
+        <hr />
+
+        <h2>The Complete Recipe</h2>
+
+        <h3>Ingredients</h3>
+
+        <p><strong>For the Chicken:</strong></p>
+        <ul>
+          <li>2 pounds boneless, skinless chicken thighs</li>
+        </ul>
+
+        <p><strong>For the Marinade:</strong></p>
+        <ul>
+          <li>1/2 cup whole milk Greek yogurt (full fat preferred)</li>
+          <li>3 tablespoons olive oil</li>
+          <li>6 cloves garlic, finely minced</li>
+          <li>2 tablespoons fresh lemon juice</li>
+          <li>1 teaspoon lemon zest</li>
+          <li>1 tablespoon yellow mustard</li>
+        </ul>
+
+        <p><strong>For the Spice Blend:</strong></p>
+        <ul>
+          <li>1.5 teaspoons ground cumin</li>
+          <li>1.5 teaspoons dried oregano</li>
+          <li>1 teaspoon sweet paprika</li>
+          <li>1/2 teaspoon turmeric</li>
+          <li>1/2 teaspoon ground coriander</li>
+          <li>1/4 teaspoon cinnamon</li>
+          <li>1/4 teaspoon allspice</li>
+          <li>2 teaspoons kosher salt</li>
+          <li>1/2 teaspoon black pepper</li>
+        </ul>
+
+        <p><strong>For Assembly:</strong></p>
+        <ul>
+          <li>6 pita breads or flatbreads</li>
+          <li>1 cup homemade or store-bought tzatziki</li>
+          <li>1 large tomato, sliced</li>
+          <li>1/2 red onion, thinly sliced</li>
+          <li>Fresh parsley, chopped</li>
+          <li>Lemon wedges for serving</li>
+        </ul>
+
+        <h3>Understanding Each Spice</h3>
+
+        <p>Every spice in this blend has a specific role. This is not a random combination; it is calibrated to produce the exact flavor profile you find in a Greek grill house.</p>
+
+        <ul>
+          <li><strong>Cumin:</strong> Provides the warm, earthy backbone that defines gyro meat. This is the dominant note.</li>
+          <li><strong>Dried oregano:</strong> The signature Greek herb. It adds a slightly bitter, aromatic quality that connects this recipe to the broader family of <a href="/greek-recipes">Greek recipes</a>.</li>
+          <li><strong>Sweet paprika:</strong> Contributes color and a mild sweetness without heat. Smoked paprika works as a substitute if you want a deeper, smokier flavor.</li>
+          <li><strong>Turmeric:</strong> Adds the golden-yellow color characteristic of gyro meat and a subtle earthy undertone.</li>
+          <li><strong>Coriander:</strong> Provides a bright, slightly citrusy note that lifts the heavier spices and prevents the blend from tasting flat.</li>
+          <li><strong>Cinnamon:</strong> Used in small quantity, it adds warmth and depth without making the dish taste sweet. This is a common technique in Middle Eastern and Greek spice blends.</li>
+          <li><strong>Allspice:</strong> Bridges the gap between sweet and savory, adding complexity. If unavailable, substitute with a tiny pinch of ground cloves or nutmeg.</li>
+          <li><strong>Mustard:</strong> Not a spice in the traditional sense, but essential. It acts as a binder that helps the spice paste adhere to the chicken, and adds a tangy sharpness that cuts through the richness of the yogurt.</li>
+        </ul>
+
+        <h3>Step-by-Step Method</h3>
+
+        <p><strong>Step 1: Prepare the Marinade</strong></p>
+        <p>In a large bowl, combine the Greek yogurt, olive oil, garlic, lemon juice, lemon zest, and yellow mustard. Whisk until smooth. Add all the spices and stir until the mixture forms a thick, uniform paste.</p>
+
+        <p><strong>Step 2: Prepare the Chicken</strong></p>
+        <p>Place each chicken thigh between two sheets of parchment paper. Using a meat mallet or rolling pin, pound to an even thickness of about 1/2 inch. This step is critical for even cooking and maximizing the surface area that absorbs the marinade.</p>
+
+        <p><strong>Step 3: Marinate</strong></p>
+        <p>Add the pounded chicken to the marinade and toss until every piece is fully coated. Cover the bowl tightly and refrigerate for at least 4 hours, ideally overnight. Remove from the refrigerator 30 minutes before cooking to bring the meat closer to room temperature.</p>
+
+        <p><strong>Step 4: Cook</strong></p>
+        <p>Choose your preferred method below. Regardless of method, the target internal temperature is 180°F for thighs. This is higher than the standard 165°F safety threshold, but thighs contain more collagen and fat, and the higher temperature breaks down the collagen for a more tender result without drying out.</p>
+
+        <p><strong>Step 5: Rest and Slice</strong></p>
+        <p>Transfer cooked chicken to a cutting board and rest for 5 minutes. This allows the juices to redistribute. Slice thinly against the grain for maximum tenderness.</p>
+
+        <p><strong>Step 6: Assemble</strong></p>
+        <p>Warm the pita bread. Spread tzatziki down the center. Layer sliced chicken, tomato, red onion, and fresh parsley. Fold or roll and serve immediately with lemon wedges.</p>
+
+        <hr />
+
+        <h2>Cooking Methods Compared</h2>
+
+        <h3>Cast-Iron Skillet (Recommended for Home Cooks)</h3>
+
+        <p>This is the best method for recreating the charred edges of a real gyro without specialized equipment. Heat a cast-iron skillet over medium-high heat until it is smoking hot. Add a thin film of oil. Place the chicken pieces in a single layer without crowding. Cook undisturbed for 4-5 minutes until the bottom develops a deep golden-brown crust. Flip and cook another 4-5 minutes until the internal temperature reaches 180°F.</p>
+
+        <p>Do not move the chicken during the initial sear. The yogurt and spice coating will adhere to the pan surface and create the characteristic charred bits that define great gyro meat.</p>
+
+        <h3>Outdoor Grill</h3>
+
+        <p>Preheat the grill to medium-high (400-450°F). Oil the grates well. Grill the pounded thighs for 5-6 minutes per side. The grill adds smoky flavor that the skillet cannot replicate, but you lose some of the concentrated char that comes from direct contact with a hot pan.</p>
+
+        <h3>Air Fryer</h3>
+
+        <p>Preheat the air fryer to 400°F. Arrange chicken in a single layer in the basket. Cook for 10-12 minutes, flipping halfway through. The air fryer produces surprisingly good results with excellent browning and less hands-on attention required. This method works especially well for weeknight cooking.</p>
+
+        <h3>Vertical Spit at Home</h3>
+
+        <p>If you own a vertical gyro spit pan, you can stack the marinated thighs on the spit and roast at 425°F for 75-90 minutes, rotating the pan every 30 minutes. The chicken should reach 180°F at the thickest point. Cover the top piece with foil to prevent burning. This method produces the most authentic texture with the juiciest interior and the crispiest shaved edges.</p>
+
+        <p>If you do not own a spit pan, you can create a makeshift version: cut a large potato in half, place it cut-side down on a sheet pan, and insert two bamboo skewers vertically into the potato. Stack the chicken onto the skewers. This works for one or two uses, but a dedicated pan is more reliable. Note: the potato-onion hack popularized online tends to collapse as the base softens during cooking, according to reader feedback.</p>
+
+        <hr />
+
+        <h2>Why Chicken Thighs Beat Chicken Breast for Gyros</h2>
+
+        <p>Most Greek grill houses use chicken thighs for a reason. Understanding why helps you make better choices across all <strong>greek recipes with chicken</strong>.</p>
+
+        <h3>Fat Content and Moisture</h3>
+
+        <p>Chicken thighs contain approximately 8-10 grams of fat per 4-ounce serving, compared to 3-4 grams in breast. This fat renders during cooking, basting the meat from within and keeping it juicy even when cooked to the higher temperatures needed for proper caramelization.</p>
+
+        <h3>Forgiveness Factor</h3>
+
+        <p>Thighs remain tender when cooked to 180-185°F because the higher collagen content melts into gelatin at these temperatures. Breast meat, by contrast, begins to dry out above 165°F. For a recipe that requires aggressive browning at high heat, thighs are far more forgiving.</p>
+
+        <h3>Flavor Absorption</h3>
+
+        <p>The slightly looser muscle structure of thigh meat allows the yogurt marinade to penetrate more deeply than in breast meat. The result is more uniformly seasoned meat throughout.</p>
+
+        <h3>If You Must Use Chicken Breast</h3>
+
+        <p>Butterfly the breast and pound it to even thickness before marinating. Reduce cooking time and monitor the internal temperature carefully, pulling the meat at 160°F to allow carryover cooking to reach 165°F. The marinade time should not exceed 6 hours, as the yogurt will make the lean surface mushy. The texture will be different but still good.</p>
+
+        <hr />
+
+        <h2>Building the Perfect Gyro Wrap</h2>
+
+        <p>The wrap technique matters more than most people realize. A poorly assembled gyro falls apart, gets soggy, or delivers uneven bites. Here is how to do it right.</p>
+
+        <h3>Choose Your Bread</h3>
+
+        <ul>
+          <li><strong>Pita flatbread:</strong> The standard choice. Warm it in a dry skillet for 30 seconds per side or directly over a gas flame for a few seconds. This makes it pliable and prevents cracking when you fold it.</li>
+          <li><strong>Naan:</strong> Thicker and fluffier than pita. Works well but absorbs more moisture, so eat quickly.</li>
+          <li><strong>Gyro bread:</strong> A cross between pita and naan, available at some specialty stores. Ideal if you can find it.</li>
+          <li><strong>Lettuce wraps:</strong> For a low-carb option. Use large romaine or butter lettuce leaves.</li>
+        </ul>
+
+        <h3>Layering Order</h3>
+
+        <p>The order of ingredients affects structural integrity and flavor distribution:</p>
+
+        <ol>
+          <li>Spread tzatziki across the lower third of the bread (not the center)</li>
+          <li>Layer the sliced chicken on top of the tzatziki</li>
+          <li>Add tomato slices</li>
+          <li>Add red onion</li>
+          <li>Sprinkle fresh parsley</li>
+          <li>Squeeze lemon over everything</li>
+        </ol>
+
+        <h3>Wrapping Technique</h3>
+
+        <p>Lay a sheet of parchment paper or aluminum foil under the bread before assembling. After adding the fillings, fold the bottom of the bread up, then fold one side over and roll tightly. The parchment or foil holds everything together and makes it possible to eat without losing ingredients. This is how street vendors in Athens serve it.</p>
+
+        <hr />
+
+        <h2>Common Mistakes and How to Avoid Them</h2>
+
+        <h3>Skipping the Yogurt</h3>
+
+        <p>An oil-only or lemon-only marinade will not produce the same tender, deeply flavored result. Yogurt is non-negotiable for a proper gyro. Use full-fat Greek yogurt for the best texture and flavor carry.</p>
+
+        <h3>Not Pounding the Chicken</h3>
+
+        <p>Uneven thickness means uneven cooking. The thin parts dry out before the thick parts reach temperature. Take the extra two minutes to pound the thighs flat. It is the single most impactful prep step.</p>
+
+        <h3>Overcrowding the Pan</h3>
+
+        <p>When too many pieces of chicken hit the skillet at once, the temperature drops and the meat steams instead of searing. Cook in batches if necessary. Each piece should have direct contact with the hot surface.</p>
+
+        <h3>Skipping the Rest</h3>
+
+        <p>Slicing immediately after cooking releases the juices onto the cutting board instead of keeping them in the meat. Five minutes of resting makes a visible difference in juiciness.</p>
+
+        <h3>Using Cold Pita</h3>
+
+        <p>Cold pita cracks when folded and has a stale, cardboard-like texture. Thirty seconds per side in a hot skillet transforms it. Do not skip this step.</p>
+
+        <h3>Drowning in Tzatziki</h3>
+
+        <p>Tzatziki should complement the chicken, not mask it. A thin, even layer is enough. If you want more sauce, serve it on the side for dipping.</p>
+
+        <hr />
+
+        <h2>Meal Prep and Storage</h2>
+
+        <h3>Weekly Meal Prep Strategy</h3>
+
+        <p>This recipe is ideal for batch cooking. Marinate 4-6 pounds of chicken on Sunday evening. Cook it Monday night and portion into containers. The cooked chicken stays fresh in the refrigerator for 4 days and can be used in wraps, salads, bowls, and rice plates throughout the week.</p>
+
+        <h3>Freezing</h3>
+
+        <p>Uncooked chicken in yogurt marinade freezes well for up to 3 months. Place the marinated chicken in freezer bags, press flat to remove air, and freeze. As it thaws, the marinade continues to penetrate the meat. Once thawed, cook within 24 hours.</p>
+
+        <p>Cooked chicken can also be frozen for up to 3 months. Slice it before freezing for easier portioning and faster reheating.</p>
+
+        <h3>Reheating</h3>
+
+        <p>For best results, reheat sliced gyro meat in a hot skillet for 2-3 minutes. This reactivates the charred edges. The microwave works in a pinch but makes the meat rubbery. The air fryer at 375°F for 3-4 minutes is a good middle ground.</p>
+
+        <hr />
+
+        <h2>What to Serve with Greek Chicken Gyros</h2>
+
+        <p>A gyro wrap is a complete meal on its own, but these sides elevate it into a full spread:</p>
+
+        <ul>
+          <li><strong>Loaded Greek fries:</strong> Crispy fries topped with crumbled feta, dried oregano, and a drizzle of olive oil</li>
+          <li><strong>Horiatiki salad:</strong> Classic Greek village salad with tomatoes, cucumbers, olives, and feta</li>
+          <li><strong>Greek lemon potatoes:</strong> Roasted potatoes with lemon, olive oil, and oregano</li>
+          <li><strong>Rice pilaf:</strong> Fluffy lemon-herb rice to serve alongside the sliced gyro meat</li>
+          <li><strong>Spanakorizo:</strong> Greek spinach rice, a traditional side that pairs naturally with chicken</li>
+        </ul>
+
+        <p>For a complete Greek dinner party, pair this with <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a> as an appetizer and finish with a dessert from the main <a href="/greek-recipes">Greek recipes</a> collection.</p>
+
+        <hr />
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What is the difference between a gyro and souvlaki?</h3>
+
+        <p>Gyro meat is seasoned, stacked on a vertical spit, and shaved off in thin slices as it cooks. <a href="/greek-recipes/chicken-souvlaki-recipe">Souvlaki</a> consists of cubed meat marinated and grilled on horizontal skewers. Both are Greek, but the cooking techniques and resulting textures are fundamentally different. Gyro is shaved and tender; souvlaki is chunky and charred.</p>
+
+        <h3>Can I make gyro without a vertical spit?</h3>
+
+        <p>Yes. A cast-iron skillet produces excellent results with charred edges that mimic the rotisserie. An air fryer or outdoor grill also work well. The vertical spit produces the most authentic texture, but the skillet method is the most practical for home cooking.</p>
+
+        <h3>How long should I marinate the chicken?</h3>
+
+        <p>A minimum of 30 minutes for noticeable improvement. Four to twelve hours is ideal for deep flavor penetration and maximum tenderness. Do not exceed 24 hours, as the yogurt will begin to break down the surface proteins too aggressively.</p>
+
+        <h3>Can I use chicken breast instead of thighs?</h3>
+
+        <p>Yes, but the results will differ. Butterfly the breast and pound it flat. Reduce marinating time to a maximum of 6 hours and pull the meat at 160°F internal temperature. Thighs are preferred for their higher fat content and greater forgiveness during cooking.</p>
+
+        <h3>Is gyro the same as shawarma?</h3>
+
+        <p>No. While both use vertical rotisserie cooking, gyro is Greek and uses a yogurt-based marinade with Mediterranean herbs like oregano and cumin. Shawarma is Levantine and uses a more complex spice blend with turmeric, cardamom, and coriander. The sauces also differ: gyro pairs with tzatziki, while shawarma pairs with tahini or garlic sauce.</p>
+
+        <h3>What pita bread is best for gyros?</h3>
+
+        <p>Large, thin pita flatbreads work best because they fold without cracking and do not overpower the filling with bread. Pocket-style pita can be used but tends to be thicker. Always warm the bread before assembling. If you cannot find good pita, naan or homemade flatbread are acceptable alternatives.</p>
+
+        <hr />
+
+        <h2>Conclusion</h2>
+
+        <p>A <strong>Greek chicken gyro</strong> made at home with the right yogurt marinade, a well-calibrated spice blend, and proper cooking technique will outperform most takeout versions. The yogurt tenderizes the meat while carrying bold flavors deep into every fiber, and the high-heat sear creates the charred edges that define a great gyro.</p>
+
+        <p>The difference between an average gyro and an exceptional one comes down to three decisions: using chicken thighs instead of breast, marinating long enough for the yogurt to work, and cooking at high enough heat to develop real browning. Nail those three things, and the rest is assembly.</p>
+
+        <p>For more chicken-based Greek dishes, explore the complete collection of <a href="/greek-recipes/greek-chicken-recipes">Greek chicken recipes</a>, including <a href="/greek-recipes/chicken-souvlaki-recipe">chicken souvlaki</a> and <a href="/greek-recipes/greek-lemon-chicken">Greek lemon chicken</a>, or visit the main <a href="/greek-recipes">Greek recipes</a> hub for dozens of authentic Mediterranean dishes.</p>
+      </div>
+    </div>
+  </div>
+</Layout>
